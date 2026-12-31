@@ -2422,6 +2422,96 @@
     body:not(.dark-mode) #mobile-bottom-nav .mob-nav-btn { color: #354B1D !important; }
     body:not(.dark-mode) #mobile-bottom-nav .mob-nav-btn.active { background: #445E27 !important; color: #F9FAF2 !important; }
 
+  
+    .topbar-shell { transition: transform 0.26s cubic-bezier(0.22,1,0.36,1), opacity 0.22s ease; will-change: transform, opacity; }
+    .topbar-shell.topbar-hidden { transform: translateY(-130%) !important; opacity: 0 !important; pointer-events: none !important; }
+    body.zen-mode #tet-petals-canvas, body.zen-auto-quiet #tet-petals-canvas, body.zen-mode #snow-canvas, body.zen-auto-quiet #snow-canvas { display: none !important; opacity: 0 !important; }
+    body.zen-mode #topbar-zen-btn { background: #354B1D !important; color: #FFFFFF !important; border-color: #354B1D !important; }
+  
+    /* ===== MOBILE UX OPTIMIZATION (iPhone / Android <= 640px) ===== */
+    @media (max-width: 640px) {
+      html, body {
+        overflow-x: hidden;
+        -webkit-text-size-adjust: 100%;
+      }
+      main, #main-view {
+        padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)) !important;
+      }
+      .bento-card {
+        padding: 14px !important;
+        border-radius: 18px !important;
+      }
+      .kanji-card {
+        padding: 14px !important;
+        border-radius: 18px !important;
+      }
+      .kanji-card > .flex.items-start.justify-between.gap-2 {
+        flex-direction: column-reverse !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+      }
+      .kanji-card > .flex.items-start.justify-between.gap-2 > .shrink-0 {
+        align-self: flex-end !important;
+      }
+      .kanji-card > .flex.items-start.justify-between.gap-2 > .flex-1 {
+        width: 100% !important;
+        font-size: 0.94rem !important;
+        line-height: 1.65 !important;
+        padding: 12px 13px !important;
+      }
+      .kanji-card button.w-full.text-left {
+        min-height: 44px;
+        padding: 10px 12px !important;
+        font-size: 0.92rem !important;
+        line-height: 1.5 !important;
+      }
+      .personal-note-box {
+        justify-content: flex-start !important;
+        padding-top: 4px;
+      }
+      .personal-note-box button {
+        padding: 4px 2px;
+      }
+      .tab-btn {
+        padding: 6px 11px !important;
+        font-size: 11.5px !important;
+      }
+      #ld-admin-modal > div,
+      #ld-auth-modal > div,
+      [id^="modal-"] > div {
+        max-width: 96vw !important;
+        max-height: 92dvh !important;
+        border-radius: 20px !important;
+      }
+    }
+  
+    /* Light Mode synchronization for v35-dark-panel & v35-arena-banner */
+    body:not(.dark-mode) .v35-dark-panel {
+      background: linear-gradient(155deg, #FFFFFF 0%, #F5F8EC 62%, #EEF3E0 100%) !important;
+      color: #1F261A !important;
+      border: 1px solid rgba(68, 94, 39, 0.22) !important;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 18px 38px -18px rgba(45, 68, 22, 0.22) !important;
+    }
+    body:not(.dark-mode) .v35-dark-panel .text-white { color: #1F261A !important; }
+    body:not(.dark-mode) .v35-dark-panel .text-\[\#CBE3AE\] { color: #445E27 !important; }
+    body:not(.dark-mode) .v35-dark-panel .text-\[\#EEF1DC\] { color: #2B3722 !important; }
+    body:not(.dark-mode) .v35-dark-panel .text-emerald-300 { color: #15803D !important; }
+    body:not(.dark-mode) .v35-dark-panel .text-rose-300 { color: #BE123C !important; }
+    body:not(.dark-mode) .v35-dark-panel .text-sky-200 { color: #0369A1 !important; }
+    body:not(.dark-mode) .v35-dark-panel .text-purple-200 { color: #6D28D9 !important; }
+    body:not(.dark-mode) .v35-dark-panel .bg-white\/5 { background-color: rgba(68, 94, 39, 0.065) !important; border: 1px solid rgba(68, 94, 39, 0.12); }
+    body:not(.dark-mode) .v35-dark-panel .bg-white\/10 { background-color: rgba(22, 163, 74, 0.1) !important; border-color: rgba(22, 163, 74, 0.28) !important; }
+    body:not(.dark-mode) .v35-dark-panel svg circle[stroke*="rgba(255,255,255"] { stroke: rgba(68, 94, 39, 0.15) !important; }
+    body:not(.dark-mode) .v35-arena-banner,
+    body:not(.dark-mode) section[class*="from-[#172318]"] {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F4F7E9 55%, #EAF2D8 100%) !important;
+      border: 1.5px solid rgba(68, 94, 39, 0.24) !important;
+      color: #1F261A !important;
+    }
+    body:not(.dark-mode) section[class*="from-[#172318]"] .text-white { color: #1F261A !important; }
+    body:not(.dark-mode) section[class*="from-[#172318]"] .text-\[\#CBE3AE\] { color: #4A5A3E !important; }
+    body:not(.dark-mode) section[class*="from-[#172318]"] .text-amber-300,
+    body:not(.dark-mode) section[class*="from-[#172318]"] .text-amber-200 { color: #92400E !important; }
   </style>
 </head>
 <body class="antialiased selection:bg-emerald-200 selection:text-emerald-950">
@@ -2744,6 +2834,9 @@
               <span id="topbar-member-label" class="truncate">Nhập tên học viên</span>
             </button>
             <button id="topbar-tet-btn" type="button" onclick="toggleTetMode()" class="pill-btn px-2.5 py-1.5 text-xs font-extrabold bg-white/90 hover:bg-white text-[#1F261A] border border-[#445E27]/20 flex items-center gap-1" title="Bật / Tắt giao diện Tết (Hoa đào, Hoa mai &amp; Pháo hoa)"><span aria-hidden="true">🌸</span><span class="hidden xl:inline">Tết</span></button>
+            <button id="topbar-eco-btn" type="button" onclick="openEcosystemHubModal()" class="pill-btn px-2.5 py-1.5 text-xs font-extrabold bg-[#EEF1DC] hover:bg-[#dfe6c2] text-[#283A18] border border-[#445E27]/25 inline-flex items-center gap-1" title="Mở Kho Công Cụ Nâng Cấp (Từ dễ nhầm • Bảng chữ cái • Game • Lộ trình • Phòng thi • Nghe Chōkai)"><span aria-hidden="true">✨</span><span class="hidden xl:inline">Mở rộng</span></button>
+            <button id="topbar-passive-btn" type="button" onclick="openPassiveAudioPlayer()" class="pill-btn px-2.5 py-1.5 text-xs font-extrabold bg-white/90 hover:bg-white text-[#1F261A] border border-[#445E27]/20 inline-flex items-center gap-1" title="Nghe Thụ Động Hands-Free (Neural HD)"><span aria-hidden="true">🎧</span><span class="hidden xl:inline">Nghe</span></button>
+            <button id="topbar-zen-btn" type="button" onclick="toggleZenMode()" class="pill-btn px-2.5 py-1.5 text-xs font-extrabold bg-white/90 hover:bg-white text-[#1F261A] border border-[#445E27]/20 inline-flex items-center gap-1" title="Chế độ Tập trung (Zen Mode)"><span aria-hidden="true">🧘</span></button>
             <button id="topbar-theme-btn" type="button" onclick="toggleDarkMode()" class="pill-btn px-3 py-1.5 text-xs font-extrabold bg-white/90 hover:bg-white text-[#1F261A] border border-[#445E27]/20 flex items-center gap-1.5" title="Chuyển đổi giao diện Sáng / Ban đêm dịu mắt">
               <span id="topbar-theme-icon" class="inline-flex items-center text-[#445E27]" aria-hidden="true">
                 <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
@@ -12910,6 +13003,7 @@
       const vp = document.getElementById('app-viewport');
       if (!vp) return;
       if (uiState.route === 'home') renderHomeView(vp);
+      else if (uiState.route === 'roadmap') renderN1Roadmap6mView(vp);
       else if (uiState.route === 'sec1') renderSec1View(vp);
       else if (uiState.route === 'sec2') renderSec2View(vp);
       else if (uiState.route === 'sec3') renderSec3View(vp);
@@ -12920,6 +13014,27 @@
     }
 
     
+    function openStudyRoadmap6M() {
+      navigateTo('roadmap');
+    }
+    window.openStudyRoadmap6M = openStudyRoadmap6M;
+
+    function renderN1Roadmap6mView(container) {
+      if (!container) return;
+      if (window.StudyRoadmap6M && typeof window.StudyRoadmap6M.mount === 'function') {
+        window.StudyRoadmap6M.mount(container);
+        return;
+      }
+      container.innerHTML = `<div class="bento-card p-8 text-center text-sm font-extrabold">⏳ Đang tải Lộ trình 6 tháng JLPT N1...</div>`;
+      let sc = document.getElementById('study-roadmap-6m-script');
+      if (sc) sc.remove();
+      sc = document.createElement('script');
+      sc.id = 'study-roadmap-6m-script';
+      sc.src = './data/study_roadmap_6m.js?v=2';
+      sc.onload = function () { if (window.StudyRoadmap6M) window.StudyRoadmap6M.mount(container); };
+      document.body.appendChild(sc);
+    }
+
     function isKanjiWritingAdminAllowed() {
       if (window.LamDangAuthGuard && typeof window.LamDangAuthGuard.isAdmin === 'function' && window.LamDangAuthGuard.isAdmin()) return true;
       const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
@@ -12961,7 +13076,7 @@
       if (sc) sc.remove();
       sc = document.createElement('script');
       sc.id = 'kanji-writing-studio-script';
-      sc.src = './data/kanji_writing_studio.js?v=3';
+      sc.src = './data/kanji_writing_studio.js?v=10';
       sc.onload = function () { if (window.KanjiWritingStudio && typeof window.KanjiWritingStudio.mount === 'function') window.KanjiWritingStudio.mount(); };
       document.body.appendChild(sc);
     }
@@ -13051,7 +13166,7 @@
                   <span>HỆ THỐNG TỰ HỌC &amp; LUYỆN THI JLPT N1</span>
                 </span>
                 <h1 class="text-2xl sm:text-[32px] font-extrabold text-[#1F261A] tracking-tight leading-tight">
-                  Chào mừng trở lại, <span class="v35-serif-accent">${escapeHtml(memberDisplay)}</span>
+                  ${(() => { const h = new Date().getHours(); return (h >= 5 && h < 11) ? 'おはようございます' : (h >= 11 && h < 18) ? 'こんにちは' : 'こんばんは'; })()} <span class="v35-serif-accent">${escapeHtml(memberDisplay)}</span>
                 </h1>
                 <p class="text-xs sm:text-sm text-[#525E48] leading-relaxed">
                   Lộ trình 31 bài nền tảng N2, chuyên đề bổ trợ &amp; kho đề thực chiến FSRS-6.
@@ -13149,7 +13264,10 @@
                     <button type="button" onclick="saveQuickExamDate()" class="pill-btn px-2.5 py-1 text-[11px] font-extrabold forest-pill-btn">Lưu</button>
                   </div>
                 ` : `
-                  <div class="text-[11px] font-extrabold text-emerald-700">✦ Giữ nhịp mỗi ngày!</div>
+                  <button type="button" onclick="openStudyRoadmap6M()" class="w-full pill-btn px-3 py-1.5 text-[11px] font-extrabold bg-[#EEF1DC] hover:bg-[#e1e8c6] text-[#283A18] border border-[#445E27]/25 inline-flex items-center justify-center gap-1.5">
+                    <span>📅 Lộ trình 6 tháng N1</span>
+                    <span class="px-1.5 py-0.2 rounded bg-amber-200/80 text-amber-950 text-[9px] font-black">VIP 6T+</span>
+                  </button>
                 `}
               </div>
             </section>
@@ -13625,13 +13743,50 @@
               </div>
             </div>
           </div>
-          <div class="flex flex-wrap items-center gap-2.5">
-            <select aria-label="Chọn bài học hoặc chương" onchange="uiState.sec1Lesson=Number(this.value); uiState.sec1Page=1; uiState.flashcardIndex=0; uiState.flashcardFlipped=false; renderCurrentRoute(false);" class="px-4 py-2 rounded-2xl bg-white border-2 border-[#445E27] text-xs sm:text-sm font-extrabold text-[#1F261A] focus:outline-none">
-              ${isJlenVocab ? [...Array.from({ length: 92 }, (_, i) => i + 1).map((num) => { const cnt = (allMap?.[num] || []).length; const note = (num === 72 || num === 76) ? ' — Không có từ mới' : ''; return `<option value="${num}" ${lesson === num ? 'selected' : ''}>Chương ${num} (${cnt} từ${note})</option>`; }), `<option value="0" ${lesson === 0 ? 'selected' : ''}>Từ lõi bổ sung (${(allMap?.[0] || []).length} từ không trùng)</option>`].join('') : Array.from({ length: 31 }, (_, i) => i + 1).map((num) => { const cnt = (allMap?.[num] || []).length; return `<option value="${num}" ${lesson === num ? 'selected' : ''}>Bài ${num} (${cnt} ${secMeta.unit})</option>`; }).join('')}
-            </select>
-            ${renderStudyModeSelectorBar(viewMode, 'setSec1ViewMode', filtered.length, 'sec1', secMeta.subLabel)}
-            ${isJlenVocab ? `<span class="px-3 py-1.5 rounded-full bg-amber-100/90 text-amber-950 text-[11px] font-extrabold border border-amber-300/60">Nguồn: Jlen • 7.246 từ (90/92 chương có từ)</span>` : ''}
-          </div>
+          ${isJlenVocab ? (() => {
+            const groups = [
+              { id: 1, label: 'Tập 1 • Chương 1–10', chs: [1,2,3,4,5,6,7,8,9,10] },
+              { id: 2, label: 'Tập 2 • Chương 11–20', chs: [11,12,13,14,15,16,17,18,19,20] },
+              { id: 3, label: 'Tập 3 • Chương 21–30', chs: [21,22,23,24,25,26,27,28,29,30] },
+              { id: 4, label: 'Tập 4 • Chương 31–40', chs: [31,32,33,34,35,36,37,38,39,40] },
+              { id: 5, label: 'Tập 5 • Chương 41–50', chs: [41,42,43,44,45,46,47,48,49,50] },
+              { id: 6, label: 'Tập 6 • Chương 51–60', chs: [51,52,53,54,55,56,57,58,59,60] },
+              { id: 7, label: 'Tập 7 • Chương 61–70', chs: [61,62,63,64,65,66,67,68,69,70] },
+              { id: 8, label: 'Tập 8 • Chương 71–80', chs: [71,73,74,75,77,78,79,80] },
+              { id: 9, label: 'Tập 9 • Chương 81–92', chs: [81,82,83,84,85,86,87,88,89,90,91,92] },
+              { id: 0, label: 'Tập 0 • Từ lõi bổ sung (56 từ)', chs: [0] }
+            ];
+            const activeGrp = groups.find((g) => g.chs.includes(lesson)) || groups[0];
+            return `
+              <div class="space-y-2.5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <select aria-label="Chọn Tập từ vựng N1" onchange="const firstCh=[0,1,11,21,31,41,51,61,71,81][Number(this.value)]; uiState.sec1Lesson=(Number(this.value)===0?0:firstCh); uiState.sec1Page=1; uiState.flashcardIndex=0; uiState.flashcardFlipped=false; renderCurrentRoute(false);" class="px-4 py-2 rounded-2xl bg-white border-2 border-[#445E27] text-xs sm:text-sm font-extrabold text-[#1F261A] focus:outline-none">
+                    ${groups.map((g) => {
+                      const gCnt = g.chs.reduce((s, c) => s + (allMap?.[c]?.length || 0), 0);
+                      return `<option value="${g.id}" ${activeGrp.id === g.id ? 'selected' : ''}>${g.label} (${gCnt} từ)</option>`;
+                    }).join('')}
+                  </select>
+                  ${renderStudyModeSelectorBar(viewMode, 'setSec1ViewMode', filtered.length, 'sec1', secMeta.subLabel)}
+                </div>
+                ${activeGrp.chs.length > 1 ? `
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    ${activeGrp.chs.map((num) => {
+                      const cnt = (allMap?.[num] || []).length;
+                      const active = lesson === num;
+                      return `<button type="button" onclick="uiState.sec1Lesson=${num}; uiState.sec1Page=1; uiState.flashcardIndex=0; uiState.flashcardFlipped=false; renderCurrentRoute(false);" class="px-3 py-1 rounded-full text-xs font-extrabold border transition ${active ? 'bg-[#445E27] text-white border-[#354B1D] shadow-xs' : 'bg-white hover:bg-[#EEF1DC] text-[#1F261A] border-[#445E27]/20'}">Ch.${num} <span class="opacity-75 text-[10px]">(${cnt})</span></button>`;
+                    }).join('')}
+                  </div>
+                ` : ''}
+              </div>
+            `;
+          })() : `
+            <div class="flex flex-wrap items-center gap-2.5">
+              <select aria-label="Chọn bài học" onchange="uiState.sec1Lesson=Number(this.value); uiState.sec1Page=1; uiState.flashcardIndex=0; uiState.flashcardFlipped=false; renderCurrentRoute(false);" class="px-4 py-2 rounded-2xl bg-white border-2 border-[#445E27] text-xs sm:text-sm font-extrabold text-[#1F261A] focus:outline-none">
+                ${Array.from({ length: 31 }, (_, i) => i + 1).map((num) => { const cnt = (allMap?.[num] || []).length; return `<option value="${num}" ${lesson === num ? 'selected' : ''}>Bài ${num} (${cnt} ${secMeta.unit})</option>`; }).join('')}
+              </select>
+              ${renderStudyModeSelectorBar(viewMode, 'setSec1ViewMode', filtered.length, 'sec1', secMeta.subLabel)}
+            </div>
+          `}
 
           <!-- Search Box -->
           <div class="relative">
@@ -13661,6 +13816,53 @@
 
     function renderSec2View(container) {
       const tab = uiState.sec2Tab || 'skill';
+      const renderSec2TopNav = () => `
+        <div class="bento-card p-5 space-y-3 mb-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h1 class="text-xl font-extrabold text-[#1F261A]">2. Kiến thức bổ trợ &amp; Phân tích sắc thái N1</h1>
+            <div class="flex flex-wrap gap-1.5">
+              ${[
+                ['skill', `2.1 Chiến lược N1 (${(store.sec2?.skill?.length || 0) + (store.customSec2?.skill?.length || 0)})`],
+                ['affix', `2.2 Tiền/Hậu tố (${(store.sec2?.affix?.length || 0) + (store.customSec2?.affix?.length || 0)})`],
+                ['keigo', `2.3 Kính ngữ (${(store.sec2?.keigo?.length || 0) + (store.customSec2?.keigo?.length || 0)})`],
+                ['conj', `2.4 Liên từ (${(store.sec2?.conj?.length || 0) + (store.customSec2?.conj?.length || 0)})`],
+                ['dokkai_n1', '2.5 Đọc hiểu Triết học N1'],
+                ['confusable_n1', '2.6 Từ dễ nhầm & Đồng âm N1'],
+                ['grammar18_n1', '2.7 Ngữ pháp N1 Chuyên sâu (18 Bài)']
+              ].map(([k, lbl]) => `
+                <button onclick="uiState.sec2Tab=${jsSingleQuote(k)}; uiState.sec2Group='ALL'; uiState.sec2LogicFilter='ALL'; uiState.sec2Search=''; uiState.sec2Page=1; renderCurrentRoute(false);" class="tab-btn px-3.5 py-1.5 text-xs font-extrabold ${tab === k ? 'active' : 'bg-white border border-[#445E27]/20'}">${lbl}</button>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+      if (tab === 'dokkai_n1' || tab === 'confusable_n1' || tab === 'grammar18_n1') {
+        container.innerHTML = `${renderSec2TopNav()}<div id="sec2-dynamic-host"></div>`;
+        const host = document.getElementById('sec2-dynamic-host');
+        if (tab === 'dokkai_n1') {
+          if (window.N1DokkaiMastery) return window.N1DokkaiMastery.mount(host);
+          host.innerHTML = `<div class="bento-card p-8 text-center text-sm font-extrabold">⏳ Đang tải 2.5 Đọc hiểu Triết học &amp; Bình luận N1...</div>`;
+          let sc = document.getElementById('n1-dokkai-mastery-script'); if (sc) sc.remove();
+          sc = document.createElement('script'); sc.id = 'n1-dokkai-mastery-script'; sc.src = './data/n1_dokkai_mastery.js?v=1';
+          sc.onload = () => { if (window.N1DokkaiMastery) window.N1DokkaiMastery.mount(host); };
+          document.body.appendChild(sc);
+        } else if (tab === 'grammar18_n1') {
+          if (window.N1Grammar18View) return window.N1Grammar18View.mount(host);
+          host.innerHTML = `<div class="bento-card p-8 text-center text-sm font-extrabold">⏳ Đang tải 2.7 Ngữ pháp N1 Chuyên sâu (18 Bài • 126 Mẫu)...</div>`;
+          let sc = document.getElementById('n1-grammar18-script'); if (sc) sc.remove();
+          sc = document.createElement('script'); sc.id = 'n1-grammar18-script'; sc.src = './data/n1_grammar_18_view.js?v=1';
+          sc.onload = () => { if (window.N1Grammar18View) window.N1Grammar18View.mount(host); };
+          document.body.appendChild(sc);
+        } else {
+          if (window.ConfusableWords) return window.ConfusableWords.mount(host);
+          host.innerHTML = `<div class="bento-card p-8 text-center text-sm font-extrabold">⏳ Đang tải 2.6 Bản đồ Từ dễ nhầm &amp; Đồng âm N1...</div>`;
+          let sc = document.getElementById('confusable-words-script'); if (sc) sc.remove();
+          sc = document.createElement('script'); sc.id = 'confusable-words-script'; sc.src = './data/confusable_words.js?v=2';
+          sc.onload = () => { if (window.ConfusableWords) window.ConfusableWords.mount(host); };
+          document.body.appendChild(sc);
+        }
+        return;
+      }
       const customList = (store.customSec2 && Array.isArray(store.customSec2[tab])) ? store.customSec2[tab] : [];
       const baseList = store.sec2?.[tab] || [];
       const list = [...customList, ...baseList];
@@ -13776,7 +13978,9 @@
                 ['skill', `2.1 Chiến lược làm bài thi JLPT-N1 (${(store.sec2?.skill?.length || 0) + (store.customSec2?.skill?.length || 0)})`],
                 ['affix', `2.2 Tiền tố / Hậu tố (${(store.sec2?.affix?.length || 0) + (store.customSec2?.affix?.length || 0)})`],
                 ['keigo', `2.3 Kính ngữ (${(store.sec2?.keigo?.length || 0) + (store.customSec2?.keigo?.length || 0)})`],
-                ['conj', `2.4 Liên từ & Bổ trợ (${(store.sec2?.conj?.length || 0) + (store.customSec2?.conj?.length || 0)})`]
+                ['conj', `2.4 Liên từ & Bổ trợ (${(store.sec2?.conj?.length || 0) + (store.customSec2?.conj?.length || 0)})`],
+                ['dokkai_n1', '2.5 Đọc hiểu Triết học N1'],
+                ['confusable_n1', '2.6 Từ dễ nhầm & Đồng âm N1']
               ].map(([k, lbl]) => `
                 <button onclick="uiState.sec2Tab=${jsSingleQuote(k)}; uiState.sec2Group='ALL'; uiState.sec2LogicFilter='ALL'; uiState.sec2Search=''; uiState.sec2Page=1; uiState.flashcardIndex=0; uiState.flashcardFlipped=false; renderCurrentRoute(false);" class="tab-btn px-3.5 py-1.5 text-xs font-extrabold ${tab === k ? 'active' : 'bg-white border border-[#445E27]/20'}">
                   ${lbl}
@@ -14069,6 +14273,12 @@
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
               <span>4.6 Sách luyện đề (${typeof getPracticeBooksTotalCount === 'function' ? getPracticeBooksTotalCount() : 200})</span>
             </button>
+            <button onclick="uiState.sec4Tab='exam_room'; renderCurrentRoute(false);" class="tab-btn px-3.5 py-1.5 text-xs font-extrabold ${tab === 'exam_room' ? 'active' : 'bg-amber-50 text-amber-950 border border-amber-300/80'}">
+              🏆 4.7 Phòng thi chuẩn N1 (100/180đ)
+            </button>
+            <button onclick="uiState.sec4Tab='choukai'; renderCurrentRoute(false);" class="tab-btn px-3.5 py-1.5 text-xs font-extrabold ${tab === 'choukai' ? 'active' : 'bg-teal-50 text-teal-950 border border-teal-300/80'}">
+              🎧 4.8 Nghe hiểu Chōkai
+            </button>
           </div>
         </div>
         <div id="sec4-sub-content"></div>
@@ -14080,6 +14290,36 @@
       else if (tab === 'mistakes') renderSec4Mistakes(sub);
       else if (tab === 'daily') renderSec4DailyTasks(sub);
       else if (tab === 'drill') renderSec4PracticeBooks(sub);
+      else if (tab === 'exam_room') {
+        const mountExam = () => { if (window.JlptExamRoom) window.JlptExamRoom.mount(sub); };
+        const ensureDokkaiThenExam = () => {
+          if (window.JlptExamRoom) return mountExam();
+          sub.innerHTML = `<div class="bento-card p-8 text-center text-sm font-extrabold">⏳ Đang mở 4.7 Phòng Thi Chuẩn JLPT N1 (100/180đ)...</div>`;
+          let sc = document.getElementById('jlpt-exam-room-script'); if (sc) sc.remove();
+          sc = document.createElement('script'); sc.id = 'jlpt-exam-room-script'; sc.src = './data/jlpt_exam_room.js?v=3';
+          sc.onload = mountExam;
+          document.body.appendChild(sc);
+        };
+        if (!window.N1DokkaiMastery) {
+          let dsc = document.getElementById('n1-dokkai-mastery-script'); if (dsc) dsc.remove();
+          dsc = document.createElement('script'); dsc.id = 'n1-dokkai-mastery-script'; dsc.src = './data/n1_dokkai_mastery.js?v=1';
+          dsc.onload = ensureDokkaiThenExam;
+          dsc.onerror = ensureDokkaiThenExam;
+          document.body.appendChild(dsc);
+        } else {
+          ensureDokkaiThenExam();
+        }
+      }
+      else if (tab === 'choukai') {
+        if (window.ChoukaiStudio) window.ChoukaiStudio.mount(sub);
+        else {
+          sub.innerHTML = `<div class="bento-card p-8 text-center text-sm font-extrabold">⏳ Đang mở 4.8 Phòng Luyện Nghe Chōkai...</div>`;
+          let sc = document.getElementById('choukai-studio-script'); if (sc) sc.remove();
+          sc = document.createElement('script'); sc.id = 'choukai-studio-script'; sc.src = './data/choukai_studio.js?v=2';
+          sc.onload = () => { if (window.ChoukaiStudio) window.ChoukaiStudio.mount(sub); };
+          document.body.appendChild(sc);
+        }
+      }
       else renderSec4MockAndRapid(sub);
     }
 
@@ -21607,7 +21847,7 @@
           <div class="flex items-center gap-1.5 shrink-0">
             ${renderBookmarkBtn(`dt_${task.id}_q${qIdx + 1}`, q.prompt || '', '', q.options?.[q.answerIndex] || '', task.title || 'Bài tập ngày')}
             <button type="button" onclick="speakJapanese(${jsSingleQuote(q.prompt || '')})" class="tts-btn px-2.5 py-1 rounded-xl bg-[#EEF1DC] border border-[#445E27]/20 text-xs font-bold">🔊</button>
-            <button type="button" onclick="toggleDailyFlag(${jsSingleQuote(task.id)}, ${qIdx})" class="pill-btn px-2.5 py-1 text-xs font-extrabold ${isFl ? 'bg-amber-400 text-amber-950' : 'bg-white text-[#525E48] border border-[#445E27]/20'}">${isFl ? '★' : '☆'}</button>
+            <button type="button" onclick="toggleDailyFlag(${jsSingleQuote(task.id)}, ${qIdx})" class="pill-btn px-2.5 py-1 text-xs font-extrabold ${isFl ? 'bg-amber-400 text-amber-950' : 'bg-white text-[#525E48] border border-[#445E27]/20'}">${isFl ? '🚩' : '⚑'}</button>
           </div>
         `;
         return `
@@ -24381,7 +24621,7 @@
                   <div class="flex items-center gap-1.5 shrink-0">
                     ${renderBookmarkBtn(noteKey, cleanSpeech, q.options?.[q.answerIndex] || '', q.explanation || '', section.shortName)}
                     <button type="button" onclick="speakJapanese(${jsSingleQuote(cleanSpeech)})" class="tts-btn px-2.5 py-1 rounded-xl bg-[#EEF1DC] border border-[#445E27]/20 text-xs font-bold">🔊</button>
-                    <button type="button" onclick="toggleDrillFlag(${jsSingleQuote(sessionKey)}, ${qIdx})" class="pill-btn px-2.5 py-1 text-xs font-extrabold ${isFl ? 'bg-amber-400 text-amber-950' : 'bg-white text-[#525E48] border border-[#445E27]/20'}">${isFl ? '★' : '☆'}</button>
+                    <button type="button" onclick="toggleDrillFlag(${jsSingleQuote(sessionKey)}, ${qIdx})" class="pill-btn px-2.5 py-1 text-xs font-extrabold ${isFl ? 'bg-amber-400 text-amber-950' : 'bg-white text-[#525E48] border border-[#445E27]/20'}">${isFl ? '🚩' : '⚑'}</button>
                   </div>
                 `;
                 return `
@@ -28803,6 +29043,118 @@
   }
 })();
 </script>
-  <script src="./data/auth_guard.js?v=7"></script>
+  <script src="./data/auth_guard.js?v=8"></script>
+
+  <script>
+  (function initEcosystemUpgradeV2() {
+    window.openPassiveAudioPlayer = function(opts) {
+      opts = opts || {};
+      if (window.PassiveAudioPlayer && typeof window.PassiveAudioPlayer.open === "function") { window.PassiveAudioPlayer.open(opts); return; }
+      var sc = document.getElementById("passive-audio-player-script"); if (sc) sc.remove();
+      sc = document.createElement("script"); sc.id = "passive-audio-player-script"; sc.src = "./data/passive_audio_player.js?v=2";
+      sc.onload = function(){ if (window.PassiveAudioPlayer) window.PassiveAudioPlayer.open(opts); };
+      document.body.appendChild(sc);
+    };
+    var WQ_KEY = "lamdang_writing_queue_v1_jlpt-n1";
+    window.getWritingQueue = function(){
+      if (typeof store !== "undefined" && Array.isArray(store.writingQueue)) return store.writingQueue;
+      try { var p = JSON.parse(localStorage.getItem(WQ_KEY) || "[]"); if (typeof store !== "undefined") store.writingQueue = Array.isArray(p) ? p : []; return Array.isArray(p) ? p : []; } catch(_) { return []; }
+    };
+    window.isInWritingQueue = function(id){ return !!id && window.getWritingQueue().some(function(x){ return x && x.id === id; }); };
+    window.toggleWritingQueueItem = function(id, jp, reading, meaning, source){
+      if (!id || !jp) return;
+      var list = window.getWritingQueue();
+      var idx = list.findIndex(function(x){ return x && x.id === id; });
+      if (idx >= 0) { list.splice(idx, 1); if (typeof showToast === "function") showToast("Đã gỡ khỏi Danh sách chờ luyện viết.", "info"); }
+      else { list.push({ id: id, jp: String(jp).trim(), reading: String(reading||"").trim(), meaning: String(meaning||"").trim(), source: String(source||"").trim(), addedAt: new Date().toISOString() }); if (typeof showToast === "function") showToast("📌 Đã thêm vào Danh sách chờ luyện viết (" + list.length + " chữ)!", "success"); }
+      if (typeof store !== "undefined") store.writingQueue = list;
+      try { localStorage.setItem(WQ_KEY, JSON.stringify(list)); } catch(_) {}
+      if (typeof saveStore === "function") saveStore();
+    };
+    window.clearDoneWritingQueue = function(){
+      var wp = (typeof store !== "undefined" && store.writingProgress) ? store.writingProgress : {};
+      var comp = wp.completed || {}; var list = window.getWritingQueue();
+      var kept = list.filter(function(x){ return !x || !comp[x.id]; });
+      var rem = list.length - kept.length;
+      if (rem > 0) { if (typeof store !== "undefined") store.writingQueue = kept; try { localStorage.setItem(WQ_KEY, JSON.stringify(kept)); } catch(_) {} }
+      return rem;
+    };
+    window.openWritingForItem = function(id, jp, reading, meaning, source){
+      if (typeof isKanjiWritingAdminAllowed === "function" && !isKanjiWritingAdminAllowed()) return;
+      window._pendingWritingLaunch = { returnRoute: (typeof uiState !== "undefined" && uiState.route) || "home", item: { id: id || ("custom_" + jp), jp: String(jp||"").trim(), reading: String(reading||"").trim(), meaning: String(meaning||"").trim(), source: String(source||"Luyện viết trực tiếp") } };
+      if (typeof openKanjiWritingStudioAdmin === "function") openKanjiWritingStudioAdmin();
+    };
+    window.toggleZenMode = function(){
+      var on = document.body.classList.toggle("zen-mode");
+      try { localStorage.setItem("jlpt_zen_mode_v1", on ? "1" : "0"); } catch(_) {}
+      if (typeof showToast === "function") showToast(on ? "🧘 Đã bật Chế độ Tập trung." : "🌸 Đã tắt Chế độ Tập trung.", "info");
+    };
+    try { if (localStorage.getItem("jlpt_zen_mode_v1") === "1") document.body.classList.add("zen-mode"); } catch(_) {}
+    // Auto-hide topbar across iPad, Tablet, Desktop & Mobile
+    var _ly = 0, _acc = 0;
+    window.addEventListener("scroll", function(){
+      var ts = document.querySelector(".topbar-shell"); if (!ts) return;
+      var y = window.scrollY || document.documentElement.scrollTop || 0;
+      var dy = y - _ly;
+      if (Math.abs(dy) >= 2) { if ((dy > 0 && _acc < 0) || (dy < 0 && _acc > 0)) _acc = dy; else _acc += dy; }
+      if (y > 90 && _acc > 20) ts.classList.add("topbar-hidden");
+      else if (_acc < -36 || y <= 32) ts.classList.remove("topbar-hidden");
+      _ly = y;
+    }, { passive: true });
+    window.addEventListener("load", function(){
+      if ("serviceWorker" in navigator && /^https?:$/.test(window.location.protocol)) { navigator.serviceWorker.register("./sw.js").catch(function(){}); }
+      setTimeout(function(){
+        if (!document.getElementById("tap-lookup-reader-script")) {
+          var s = document.createElement("script"); s.id = "tap-lookup-reader-script"; s.src = "./data/tap_lookup_reader.js?v=2"; document.body.appendChild(s);
+        }
+      }, 900);
+    });
+  })();
+  </script>
+
+  <script>
+  (function initEcosystemHubModal(){
+    function loadAndMount(scriptId, src, globalName){
+      var m = document.getElementById("eco-hub-overlay"); if (m) m.remove();
+      var vp = document.getElementById("app-viewport"); if (!vp) return;
+      if (window[globalName] && typeof window[globalName].mount === "function") { window[globalName].mount(vp); return; }
+      vp.innerHTML = "<div class=\"v35-card p-8 text-center text-sm font-extrabold\">⏳ Đang tải mô-đun...</div>";
+      var sc = document.getElementById(scriptId); if (sc) sc.remove();
+      sc = document.createElement("script"); sc.id = scriptId; sc.src = src;
+      sc.onload = function(){ if (window[globalName] && typeof window[globalName].mount === "function") window[globalName].mount(vp); };
+      document.body.appendChild(sc);
+    }
+    window.openEcoModule = function(key){
+      if (key === "passive") { var m = document.getElementById("eco-hub-overlay"); if (m) m.remove(); if (typeof openPassiveAudioPlayer === "function") openPassiveAudioPlayer(); return; }
+      if (key === "confusable") return loadAndMount("confusable-words-script", "./data/confusable_words.js?v=1", "ConfusableWords");
+      if (key === "alphabet") return loadAndMount("alphabet-vocab-script", "./data/alphabet_vocab.js?v=5", "AlphabetVocab");
+      if (key === "space") return loadAndMount("space-vocab-script", "./data/space_vocab_shooter.js?v=5", "SpaceVocabShooter");
+      if (key === "shinobi") return loadAndMount("shinobi-battle-script", "./data/shinobi_battle.js?v=8", "ShinobiBattle");
+      if (key === "roadmap") return loadAndMount("study-roadmap-6m-script", "./data/study_roadmap_6m.js?v=1", "StudyRoadmap6M");
+      if (key === "exam") return loadAndMount("jlpt-exam-room-script", "./data/jlpt_exam_room.js?v=2", "JlptExamRoom");
+      if (key === "choukai") return loadAndMount("choukai-studio-script", "./data/choukai_studio.js?v=2", "ChoukaiStudio");
+    };
+    window.openEcosystemHubModal = function(){
+      var old = document.getElementById("eco-hub-overlay"); if (old) { old.remove(); return; }
+      var isAdm = typeof isKanjiWritingAdminAllowed === "function" && isKanjiWritingAdminAllowed();
+      var el = document.createElement("div"); el.id = "eco-hub-overlay";
+      el.style.cssText = "position:fixed;inset:0;z-index:1220;background:rgba(15,22,13,0.68);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:12px;";
+      el.onclick = function(e){ if (e.target === el) el.remove(); };
+      el.innerHTML = "<div class=\"w-full max-w-xl rounded-3xl bg-[#F9FAF2] dark:bg-[#141E15] border border-[#445E27]/25 p-5 space-y-4 shadow-2xl\">" +
+        "<div class=\"flex items-center justify-between\"><div class=\"text-base font-black text-[#1F261A] dark:text-white\">✨ Kho Tính Năng Mở Rộng (Đồng bộ Hệ sinh thái)</div><button type=\"button\" onclick=\"document.getElementById('eco-hub-overlay').remove()\" class=\"px-2.5 py-1 rounded-full bg-black/5 text-xs font-black\">✕</button></div>" +
+        "<div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2.5\">" +
+          "<button type=\"button\" onclick=\"openEcoModule('passive')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">🎧 Nghe Thụ Động Neural HD</div><div class=\"text-[11px] opacity-75\">Hands-Free Kiểu A • MediaSession</div></button>" +
+          "<button type=\"button\" onclick=\"openEcoModule('confusable')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">⚖️ Từ Dễ Nhầm &amp; Đồng Âm</div><div class=\"text-[11px] opacity-75\">Tự gom đồng âm &amp; Kanji gần nét</div></button>" +
+          "<button type=\"button\" onclick=\"openEcoModule('roadmap')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">📅 Lộ Trình 6 Tháng (VIP 6T+)</div><div class=\"text-[11px] opacity-75\">26 tuần cá nhân hóa &amp; nhiệm vụ ngày</div></button>" +
+          "<button type=\"button\" onclick=\"openEcoModule('exam')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">📝 Phòng Thi Chuẩn 180đ</div><div class=\"text-[11px] opacity-75\">Bấm giờ • OMR • Chấm điểm liệt</div></button>" +
+          "<button type=\"button\" onclick=\"openEcoModule('choukai')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">🎧 Luyện Nghe Chōkai (30 bài)</div><div class=\"text-[11px] opacity-75\">5 Mondai • Neural HD • Mini Test</div></button>" +
+          (isAdm ? "<button type=\"button\" onclick=\"openEcoModule('alphabet')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">あ Bảng Chữ Cái Gojūon</div><div class=\"text-[11px] opacity-75\">Lọc từ vựng Hira/Kata (Admin)</div></button>" +
+          "<button type=\"button\" onclick=\"openEcoModule('space')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">🚀 Phi Thuyền Bắn Từ</div><div class=\"text-[11px] opacity-75\">Game phản xạ FSRS-6 (Admin)</div></button>" +
+          "<button type=\"button\" onclick=\"openEcoModule('shinobi')\" class=\"p-3.5 rounded-2xl text-left bg-white dark:bg-white/5 border border-[#445E27]/20 hover:border-[#445E27]/60\"><div class=\"text-sm font-black\">⚔️ Nhẫn Giả Đấu Trí 1-1</div><div class=\"text-[11px] opacity-75\">Đối kháng từ vựng (Admin)</div></button>" : "") +
+        "</div></div>";
+      document.body.appendChild(el);
+    };
+  })();
+  </script>
 </body>
 </html>

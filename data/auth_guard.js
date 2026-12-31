@@ -7,7 +7,7 @@
 
   // 1. CẤU HÌNH SUPABASE (Điền 2 thông số này từ Supabase Dashboard -> Project Settings -> API)
   const CONFIG = {
-    COURSE_ID: 'N1',
+    COURSE_ID: 'N2',
     SUPABASE_URL: 'https://cegggiwhkumtoriqkkzu.supabase.co',
     SUPABASE_ANON_KEY: 'sb_publishable_PYvYKoh2I2pkgQQ9OAvCFg_8vTk0lH7',
     TRIAL_MINUTES: 10,
@@ -508,6 +508,25 @@
       alert('Chỉ tài khoản Admin mới được truy cập bảng phân quyền này.');
       return;
     }
+    // Ưu tiên mở Trung tâm Quản trị & Báo cáo Admin toàn diện (admin_control_center.js)
+    if (window.LamDangAdminCenter && typeof window.LamDangAdminCenter.open === 'function') {
+      return window.LamDangAdminCenter.open(state.sb);
+    }
+    try {
+      await new Promise((resolve, reject) => {
+        const old = document.getElementById('ld-admin-center-script');
+        if (old) old.remove();
+        const sc = document.createElement('script');
+        sc.id = 'ld-admin-center-script';
+        sc.src = './data/admin_control_center.js?v=1';
+        sc.onload = resolve;
+        sc.onerror = reject;
+        document.body.appendChild(sc);
+      });
+      if (window.LamDangAdminCenter && typeof window.LamDangAdminCenter.open === 'function') {
+        return window.LamDangAdminCenter.open(state.sb);
+      }
+    } catch (_) {}
     const { data: rows, error } = await state.sb
       .from('profiles')
       .select('id, email, display_name, legacy_name, role, allowed_levels, vip_until, max_devices, is_banned, active_devices, created_at')

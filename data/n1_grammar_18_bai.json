@@ -1,0 +1,5539 @@
+{
+  "khoa_hoc": "Ngữ pháp N1",
+  "tong_so_bai": 18,
+  "bai_hoc": [
+    {
+      "bai": 1,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～を機に",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N を機に",
+              "Vる / Vた + のを機に"
+            ],
+            "y_nghia": "Nhân dịp..., (bắt đầu thay đổi)",
+            "cach_dung": [
+              "Lấy một sự kiện đáng kể (tốt nghiệp, kết hôn, chuyển việc) làm mốc; vế sau là việc mới hoặc thay đổi."
+            ],
+            "vi_du": [
+              {
+                "cau": "就職を機に、一人暮らしを始めた。",
+                "furigana": "{就職|しゅうしょく}を{機|き}に、{一人暮|ひとりぐ}らしを{始|はじ}めた。",
+                "to_dam": "を機に",
+                "ban_dich": "Nhân dịp đi làm, tôi bắt đầu sống riêng."
+              },
+              {
+                "cau": "入院したのを機に、お酒をやめた。",
+                "furigana": "{入院|にゅういん}したのを{機|き}に、お{酒|さけ}をやめた。",
+                "to_dam": "のを機に",
+                "ban_dich": "Nhân lần nằm viện, tôi đã bỏ rượu."
+              },
+              {
+                "cau": "創立十周年を機に、ロゴを変更した。",
+                "furigana": "{創立十周年|そうりつじっしゅうねん}を{機|き}に、ロゴを{変更|へんこう}した。",
+                "to_dam": "を機に",
+                "ban_dich": "Nhân kỷ niệm 10 năm thành lập, công ty đổi logo."
+              }
+            ],
+            "sac_thai": "Trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "～をきっかけに",
+                "khac": "Dùng được trong văn nói, kể cả chuyện tình cờ."
+              },
+              {
+                "mau": "～を契機に",
+                "khac": "Cứng hơn, hay nói về biến đổi của xã hội, tổ chức."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～かというと",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / A (thể thường) + かというと",
+              "N / Aな + (なの)かというと",
+              "どうして / なぜ + ～かというと、～からだ"
+            ],
+            "y_nghia": "Nếu nói là... thì / Nói đến lý do vì sao",
+            "cach_dung": [
+              "Đi với 「どうして」「なぜ」. Cuối câu thường là 「からだ」「ためだ」.",
+              "Vế sau thường là 「そうでもない」「そうとは限らない」「～わけではない」."
+            ],
+            "vi_du": [
+              {
+                "cau": "なぜ早起きするかというと、朝のほうが集中できるからだ。",
+                "furigana": "なぜ{早起|はやお}きするかというと、{朝|あさ}のほうが{集中|しゅうちゅう}できるからだ。",
+                "to_dam": "かというと",
+                "ban_dich": "Sở dĩ tôi dậy sớm là vì buổi sáng dễ tập trung hơn."
+              },
+              {
+                "cau": "日本に住めば日本語が上手になるかというと、そうとは限らない。",
+                "furigana": "{日本|にほん}に{住|す}めば{日本語|にほんご}が{上手|じょうず}になるかというと、そうとは{限|かぎ}らない。",
+                "to_dam": "かというと",
+                "ban_dich": "Cứ sống ở Nhật là giỏi tiếng Nhật ư? Chưa chắc."
+              },
+              {
+                "cau": "料理が嫌いかというと、そういうわけでもない。",
+                "furigana": "{料理|りょうり}が{嫌|きら}いかというと、そういうわけでもない。",
+                "to_dam": "かというと",
+                "ban_dich": "Nói là tôi ghét nấu ăn thì cũng không hẳn."
+              }
+            ],
+            "sac_thai": "Dùng được cả văn nói lẫn văn viết. Giúp dẫn dắt khi giải thích.",
+            "phan_biet": [
+              {
+                "mau": "～といっても",
+                "khac": "Nghĩa là \"tuy nói là... nhưng\": giới hạn điều vừa nói. 「かというと」 đặt vấn đề dưới dạng câu hỏi."
+              },
+              {
+                "mau": "どちらかというと",
+                "khac": "Cụm cố định: \"nói đúng hơn thì, nghiêng về phía\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～限り",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V ている / V ない + 限り（は）",
+              "Aい / Aな + 限り",
+              "N である + 限り",
+              "Aい / Aな + 限りだ (cảm xúc)"
+            ],
+            "y_nghia": "Chừng nào còn... / Trong phạm vi... / Vô cùng...",
+            "cach_dung": [
+              "Điều kiện còn thì kết quả còn. 「ない限り」 nghĩa là \"trừ phi\".",
+              "Hay gặp: 「私の知る限り」「見た限り」.",
+              "Đi với 「うれしい」「うらやましい」「心細い」."
+            ],
+            "vi_du": [
+              {
+                "cau": "体が元気な限り、働き続けたい。",
+                "furigana": "{体|からだ}が{元気|げんき}な{限|かぎ}り、{働|はたら}き{続|つづ}けたい。",
+                "to_dam": "限り",
+                "ban_dich": "Chừng nào còn khỏe, tôi còn muốn làm việc."
+              },
+              {
+                "cau": "本人が謝らない限り、許すつもりはない。",
+                "furigana": "{本人|ほんにん}が{謝|あやま}らない{限|かぎ}り、{許|ゆる}すつもりはない。",
+                "to_dam": "ない限り",
+                "ban_dich": "Trừ phi chính người đó xin lỗi, tôi không định tha thứ."
+              },
+              {
+                "cau": "私の知る限り、彼は一度も遅刻したことがない。",
+                "furigana": "{私|わたし}の{知|し}る{限|かぎ}り、{彼|かれ}は{一度|いちど}も{遅刻|ちこく}したことがない。",
+                "to_dam": "限り",
+                "ban_dich": "Theo tôi biết, anh ấy chưa đi muộn lần nào."
+              }
+            ],
+            "sac_thai": "Hơi trang trọng. 「～限りだ」 chỉ cảm xúc của người nói.",
+            "phan_biet": [
+              {
+                "mau": "～うちは",
+                "khac": "\"Trong lúc còn\", thiên về khoảng thời gian, dùng trong văn nói."
+              },
+              {
+                "mau": "～に限り",
+                "khac": "\"Chỉ riêng\": 会員に限り = chỉ dành cho hội viên."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～ゆえ（に）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N (の) + ゆえ（に）",
+              "V / Aい (thể thường) + (が)ゆえ（に）",
+              "N / Aな + である(が)ゆえ（に）",
+              "～ゆえの + N"
+            ],
+            "y_nghia": "Vì... nên",
+            "cach_dung": [
+              "Vế sau thường là kết quả khó tránh hoặc nhận định. 「それゆえ」 = vì vậy.",
+              "「若さゆえの失敗」 = thất bại do tuổi trẻ."
+            ],
+            "vi_du": [
+              {
+                "cau": "貧しさゆえに、進学をあきらめた人もいる。",
+                "furigana": "{貧|まず}しさゆえに、{進学|しんがく}をあきらめた{人|ひと}もいる。",
+                "to_dam": "ゆえに",
+                "ban_dich": "Cũng có người vì nghèo mà phải từ bỏ việc học lên."
+              },
+              {
+                "cau": "それは若さゆえの過ちだった。",
+                "furigana": "それは{若|わか}さゆえの{過|あやま}ちだった。",
+                "to_dam": "ゆえの",
+                "ban_dich": "Đó là sai lầm do tuổi trẻ."
+              },
+              {
+                "cau": "相手を思うがゆえに、厳しいことを言った。",
+                "furigana": "{相手|あいて}を{思|おも}うがゆえに、{厳|きび}しいことを{言|い}った。",
+                "to_dam": "がゆえに",
+                "ban_dich": "Vì nghĩ cho đối phương nên tôi mới nói lời nghiêm khắc."
+              }
+            ],
+            "sac_thai": "Rất trang trọng, hiếm dùng khi nói chuyện thường ngày.",
+            "phan_biet": [
+              {
+                "mau": "～ので / ～から",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～だけに",
+                "khac": "\"Chính vì... nên càng\": nhấn mạnh mức độ tương xứng."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "果たして",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "果たして + ～だろうか / ～のか",
+              "果たして + ～た"
+            ],
+            "y_nghia": "Liệu có thật... / Quả nhiên",
+            "cach_dung": [
+              "Cuối câu: 「だろうか」「のだろうか」「か」. Đây là cách dùng phổ biến nhất.",
+              "Văn viết, gần nghĩa 「やはり」."
+            ],
+            "vi_du": [
+              {
+                "cau": "この計画は果たして成功するのだろうか。",
+                "furigana": "この{計画|けいかく}は{果|は}たして{成功|せいこう}するのだろうか。",
+                "to_dam": "果たして",
+                "ban_dich": "Liệu kế hoạch này có thật sự thành công không?"
+              },
+              {
+                "cau": "便利な生活は、果たして人を幸せにするだろうか。",
+                "furigana": "{便利|べんり}な{生活|せいかつ}は、{果|は}たして{人|ひと}を{幸|しあわ}せにするだろうか。",
+                "to_dam": "果たして",
+                "ban_dich": "Cuộc sống tiện nghi liệu có thật làm con người hạnh phúc?"
+              },
+              {
+                "cau": "果たして誰が優勝するのか。",
+                "furigana": "{果|は}たして{誰|だれ}が{優勝|ゆうしょう}するのか。",
+                "to_dam": "果たして",
+                "ban_dich": "Rốt cuộc ai sẽ vô địch đây?"
+              }
+            ],
+            "sac_thai": "Văn viết, bình luận; hay gặp trong đọc hiểu khi tác giả nêu vấn đề.",
+            "phan_biet": [
+              {
+                "mau": "いったい",
+                "khac": "Nhấn mạnh sự thắc mắc: \"rốt cuộc là\"."
+              },
+              {
+                "mau": "案の定",
+                "khac": "\"Y như rằng\", thường cho việc không hay."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～だろうと/～であろうと",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / Aな + だろうと / であろうと",
+              "疑問詞 + ～だろうと / であろうと",
+              "A だろうと B だろうと"
+            ],
+            "y_nghia": "Dù là... thì cũng",
+            "cach_dung": [
+              "「誰であろうと」「何だろうと」「どこであろうと」.",
+              "「雨だろうと雪だろうと」."
+            ],
+            "vi_du": [
+              {
+                "cau": "相手が誰であろうと、私は意見を変えない。",
+                "furigana": "{相手|あいて}が{誰|だれ}であろうと、{私|わたし}は{意見|いけん}を{変|か}えない。",
+                "to_dam": "であろうと",
+                "ban_dich": "Dù đối phương là ai, tôi cũng không đổi ý kiến."
+              },
+              {
+                "cau": "雨だろうと雪だろうと、試合は行われる。",
+                "furigana": "{雨|あめ}だろうと{雪|ゆき}だろうと、{試合|しあい}は{行|おこな}われる。",
+                "to_dam": "だろうと",
+                "ban_dich": "Dù mưa hay tuyết, trận đấu vẫn diễn ra."
+              },
+              {
+                "cau": "たとえ社長であろうと、規則は守らなければならない。",
+                "furigana": "たとえ{社長|しゃちょう}であろうと、{規則|きそく}は{守|まも}らなければならない。",
+                "to_dam": "であろうと",
+                "ban_dich": "Dù là giám đốc cũng phải tuân thủ quy định."
+              }
+            ],
+            "sac_thai": "Giọng quả quyết. 「であろうと」 trang trọng hơn 「だろうと」.",
+            "phan_biet": [
+              {
+                "mau": "～ようと（も）",
+                "khac": "Dùng với động từ: 何を言われようと. Tính từ い: 高かろうと."
+              },
+              {
+                "mau": "～でも",
+                "khac": "Cách nói thông thường, giọng nhẹ hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～をもって",
+          "ghi_chu_ten": "kết thúc",
+          "chi_tiet": {
+            "cau_truc": [
+              "N (thời điểm / sự việc) + をもって",
+              "これ / 以上 + をもちまして (lịch sự)"
+            ],
+            "y_nghia": "Đến... là kết thúc / Kể từ...",
+            "cach_dung": [
+              "Hay đi với 「本日」「今月末」「今回」. Vế sau: 「閉店する」「終了する」「引退する」."
+            ],
+            "vi_du": [
+              {
+                "cau": "当店は本日をもって閉店いたします。",
+                "furigana": "{当店|とうてん}は{本日|ほんじつ}をもって{閉店|へいてん}いたします。",
+                "to_dam": "をもって",
+                "ban_dich": "Cửa hàng chúng tôi sẽ đóng cửa kể từ hết hôm nay."
+              },
+              {
+                "cau": "これをもちまして、閉会とさせていただきます。",
+                "furigana": "これをもちまして、{閉会|へいかい}とさせていただきます。",
+                "to_dam": "をもちまして",
+                "ban_dich": "Đến đây, chúng tôi xin phép bế mạc."
+              },
+              {
+                "cau": "今月末をもって退職することになりました。",
+                "furigana": "{今月末|こんげつまつ}をもって{退職|たいしょく}することになりました。",
+                "to_dam": "をもって",
+                "ban_dich": "Tôi sẽ nghỉ việc kể từ cuối tháng này."
+              }
+            ],
+            "sac_thai": "Rất trang trọng, dùng trong thông báo, phát biểu. Không dùng cho việc riêng hằng ngày.",
+            "phan_biet": [
+              {
+                "mau": "～を限りに",
+                "khac": "\"Từ nay sẽ không còn nữa\": 今日を限りにタバコをやめる. Dùng được cho quyết tâm cá nhân."
+              },
+              {
+                "mau": "～をもって (phương tiện)",
+                "khac": "\"Bằng\": 誠意をもって. Xem bài 4."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 2,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～を受けて",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N を受けて"
+            ],
+            "y_nghia": "Trước tình hình..., nhằm đáp lại...",
+            "cach_dung": [
+              "Vế trước là sự việc, yêu cầu; vế sau là hành động ứng phó."
+            ],
+            "vi_du": [
+              {
+                "cau": "住民の要望を受けて、公園が整備された。",
+                "furigana": "{住民|じゅうみん}の{要望|ようぼう}を{受|う}けて、{公園|こうえん}が{整備|せいび}された。",
+                "to_dam": "を受けて",
+                "ban_dich": "Theo nguyện vọng của cư dân, công viên đã được tu sửa."
+              },
+              {
+                "cau": "台風の接近を受けて、休校が決まった。",
+                "furigana": "{台風|たいふう}の{接近|せっきん}を{受|う}けて、{休校|きゅうこう}が{決|き}まった。",
+                "to_dam": "を受けて",
+                "ban_dich": "Do bão đang đến gần, trường quyết định nghỉ học."
+              },
+              {
+                "cau": "売り上げの減少を受けて、方針を見直す。",
+                "furigana": "{売|う}り{上|あ}げの{減少|げんしょう}を{受|う}けて、{方針|ほうしん}を{見直|みなお}す。",
+                "to_dam": "を受けて",
+                "ban_dich": "Trước việc doanh số giảm, công ty xem lại phương châm."
+              }
+            ],
+            "sac_thai": "Văn tin tức, công việc.",
+            "phan_biet": [
+              {
+                "mau": "～に応じて",
+                "khac": "Thay đổi tương ứng theo mức độ, không phải ứng phó một sự việc."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～からには",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + からには",
+              "N / Aな + である + からには"
+            ],
+            "y_nghia": "Một khi đã... thì",
+            "cach_dung": [
+              "Vế sau là quyết tâm, nghĩa vụ, yêu cầu, suy đoán chắc chắn."
+            ],
+            "vi_du": [
+              {
+                "cau": "引き受けたからには、最後までやります。",
+                "furigana": "{引|ひ}き{受|う}けたからには、{最後|さいご}までやります。",
+                "to_dam": "からには",
+                "ban_dich": "Đã nhận thì tôi sẽ làm đến cùng."
+              },
+              {
+                "cau": "試合に出るからには、勝ちたい。",
+                "furigana": "{試合|しあい}に{出|で}るからには、{勝|か}ちたい。",
+                "to_dam": "からには",
+                "ban_dich": "Đã ra sân thì tôi muốn thắng."
+              },
+              {
+                "cau": "学生であるからには、勉強を第一にすべきだ。",
+                "furigana": "{学生|がくせい}であるからには、{勉強|べんきょう}を{第一|だいいち}にすべきだ。",
+                "to_dam": "からには",
+                "ban_dich": "Đã là học sinh thì nên đặt việc học lên đầu."
+              }
+            ],
+            "sac_thai": "Giọng quyết đoán.",
+            "phan_biet": [
+              {
+                "mau": "～以上は",
+                "khac": "Gần như thay thế được; 以上 cứng hơn một chút."
+              },
+              {
+                "mau": "～から",
+                "khac": "Chỉ nêu lý do thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～以上（は）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + 以上（は）",
+              "N / Aな + である + 以上（は）"
+            ],
+            "y_nghia": "Một khi đã..., đã... thì đương nhiên",
+            "cach_dung": [
+              "Vế sau là nghĩa vụ, sự đương nhiên hoặc quyết tâm."
+            ],
+            "vi_du": [
+              {
+                "cau": "約束した以上、守らなければならない。",
+                "furigana": "{約束|やくそく}した{以上|いじょう}、{守|まも}らなければならない。",
+                "to_dam": "以上",
+                "ban_dich": "Đã hứa thì phải giữ lời."
+              },
+              {
+                "cau": "給料をもらっている以上は、責任がある。",
+                "furigana": "{給料|きゅうりょう}をもらっている{以上|いじょう}は、{責任|せきにん}がある。",
+                "to_dam": "以上は",
+                "ban_dich": "Đã nhận lương thì phải có trách nhiệm."
+              },
+              {
+                "cau": "証拠がない以上、彼を疑えない。",
+                "furigana": "{証拠|しょうこ}がない{以上|いじょう}、{彼|かれ}を{疑|うたが}えない。",
+                "to_dam": "以上",
+                "ban_dich": "Không có bằng chứng thì không thể nghi ngờ anh ấy."
+              }
+            ],
+            "sac_thai": "Lập luận chặt chẽ.",
+            "phan_biet": [
+              {
+                "mau": "～上は",
+                "khac": "Rất trang trọng, thường kèm quyết tâm lớn."
+              },
+              {
+                "mau": "～からには",
+                "khac": "Thiên về cảm xúc, ý chí."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～ようと（も）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V thể ý chí + と（も）",
+              "Aい bỏ い + かろうと（も）",
+              "V ようが V まいが"
+            ],
+            "y_nghia": "Dù có... thì cũng",
+            "cach_dung": [
+              "Vế trước thế nào cũng không ảnh hưởng vế sau.",
+              "Hay đi với từ để hỏi."
+            ],
+            "vi_du": [
+              {
+                "cau": "誰に何を言われようと、私は行く。",
+                "furigana": "{誰|だれ}に{何|なに}を{言|い}われようと、{私|わたし}は{行|い}く。",
+                "to_dam": "ようと",
+                "ban_dich": "Dù ai nói gì tôi cũng đi."
+              },
+              {
+                "cau": "どんなに高かろうと、必要な物は買う。",
+                "furigana": "どんなに{高|たか}かろうと、{必要|ひつよう}な{物|もの}は{買|か}う。",
+                "to_dam": "かろうと",
+                "ban_dich": "Dù đắt đến đâu, đồ cần thiết tôi vẫn mua."
+              },
+              {
+                "cau": "雨が降ろうが降るまいが、出発する。",
+                "furigana": "{雨|あめ}が{降|ふ}ろうが{降|ふ}るまいが、{出発|しゅっぱつ}する。",
+                "to_dam": "ろうが",
+                "ban_dich": "Mưa hay không cũng khởi hành."
+              }
+            ],
+            "sac_thai": "Giọng kiên quyết.",
+            "phan_biet": [
+              {
+                "mau": "～ても",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～であろうと",
+                "khac": "Dùng cho danh từ, tính từ な."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～なくはない/～なくもない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ない → V なくはない / なくもない",
+              "Aい → Aくなくはない",
+              "N / Aな + で(は)なくはない"
+            ],
+            "y_nghia": "Không phải là không...",
+            "cach_dung": [
+              "Phủ định hai lần để khẳng định dè dặt."
+            ],
+            "vi_du": [
+              {
+                "cau": "納豆は食べられなくはないが、好きではない。",
+                "furigana": "{納豆|なっとう}は{食|た}べられなくはないが、{好|す}きではない。",
+                "to_dam": "なくはない",
+                "ban_dich": "Natto không phải tôi không ăn được, nhưng không thích."
+              },
+              {
+                "cau": "君の気持ちは分からなくもない。",
+                "furigana": "{君|きみ}の{気持|きも}ちは{分|わ}からなくもない。",
+                "to_dam": "なくもない",
+                "ban_dich": "Không phải tôi không hiểu cảm giác của cậu."
+              },
+              {
+                "cau": "行きたくなくはないが、時間がない。",
+                "furigana": "{行|い}きたくなくはないが、{時間|じかん}がない。",
+                "to_dam": "なくはない",
+                "ban_dich": "Không phải không muốn đi, nhưng không có thời gian."
+              }
+            ],
+            "sac_thai": "Ngập ngừng, giữ ý.",
+            "phan_biet": [
+              {
+                "mau": "～ないことはない",
+                "khac": "Nghĩa gần như nhau, phổ biến hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "一切～ない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "一切 + V ない",
+              "一切の + N + ない"
+            ],
+            "y_nghia": "Hoàn toàn không...",
+            "cach_dung": [
+              "Phủ định tuyệt đối, hay dùng trong quy định."
+            ],
+            "vi_du": [
+              {
+                "cau": "この件については一切知りません。",
+                "furigana": "この{件|けん}については{一切|いっさい}{知|し}りません。",
+                "to_dam": "一切",
+                "ban_dich": "Về việc này tôi hoàn toàn không biết."
+              },
+              {
+                "cau": "返品は一切受け付けません。",
+                "furigana": "{返品|へんぴん}は{一切|いっさい}{受|う}け{付|つ}けません。",
+                "to_dam": "一切",
+                "ban_dich": "Tuyệt đối không nhận trả hàng."
+              },
+              {
+                "cau": "彼は一切の援助を受けなかった。",
+                "furigana": "{彼|かれ}は{一切|いっさい}の{援助|えんじょ}を{受|う}けなかった。",
+                "to_dam": "一切の",
+                "ban_dich": "Anh ấy không nhận bất cứ sự giúp đỡ nào."
+              }
+            ],
+            "sac_thai": "Dứt khoát, trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "全然～ない",
+                "khac": "Văn nói."
+              },
+              {
+                "mau": "何一つ～ない",
+                "khac": "Nhấn mạnh không có dù chỉ một thứ."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～ならでは",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N ならではの + N",
+              "N ならではだ"
+            ],
+            "y_nghia": "Chỉ có ở..., đặc trưng của...",
+            "cach_dung": [
+              "Khen nét độc đáo mà nơi khác, người khác không có."
+            ],
+            "vi_du": [
+              {
+                "cau": "京都ならではの風景を楽しんだ。",
+                "furigana": "{京都|きょうと}ならではの{風景|ふうけい}を{楽|たの}しんだ。",
+                "to_dam": "ならではの",
+                "ban_dich": "Tôi đã ngắm phong cảnh chỉ Kyoto mới có."
+              },
+              {
+                "cau": "これはプロならではの技だ。",
+                "furigana": "これはプロならではの{技|わざ}だ。",
+                "to_dam": "ならではの",
+                "ban_dich": "Đây là kỹ thuật chỉ dân chuyên mới có."
+              },
+              {
+                "cau": "この味は手作りならではだ。",
+                "furigana": "この{味|あじ}は{手作|てづく}りならではだ。",
+                "to_dam": "ならでは",
+                "ban_dich": "Hương vị này đúng là chỉ đồ làm tay mới có."
+              }
+            ],
+            "sac_thai": "Đánh giá tích cực.",
+            "phan_biet": [
+              {
+                "mau": "～らしい",
+                "khac": "Chỉ tính chất điển hình, không hàm ý \"chỉ riêng\"."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 3,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～かと思いきや",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / A (thể thường) + かと思いきや",
+              "N / Aな + (だ) + と思いきや"
+            ],
+            "y_nghia": "Cứ tưởng... ai ngờ",
+            "cach_dung": [
+              "Kết quả trái hẳn dự đoán, gây bất ngờ."
+            ],
+            "vi_du": [
+              {
+                "cau": "雨がやんだかと思いきや、また降り出した。",
+                "furigana": "{雨|あめ}がやんだかと{思|おも}いきや、また{降|ふ}り{出|だ}した。",
+                "to_dam": "かと思いきや",
+                "ban_dich": "Cứ tưởng tạnh mưa, ai ngờ lại đổ tiếp."
+              },
+              {
+                "cau": "難しいかと思いきや、簡単だった。",
+                "furigana": "{難|むずか}しいかと{思|おも}いきや、{簡単|かんたん}だった。",
+                "to_dam": "かと思いきや",
+                "ban_dich": "Cứ tưởng khó, hóa ra lại dễ."
+              },
+              {
+                "cau": "今年は合格と思いきや、また不合格だった。",
+                "furigana": "{今年|ことし}は{合格|ごうかく}と{思|おも}いきや、また{不合格|ふごうかく}だった。",
+                "to_dam": "と思いきや",
+                "ban_dich": "Cứ tưởng năm nay đỗ, ai ngờ lại trượt."
+              }
+            ],
+            "sac_thai": "Không dùng cho ý chí, mệnh lệnh ở vế sau.",
+            "phan_biet": [
+              {
+                "mau": "～と思ったら",
+                "khac": "Trung tính hơn, văn nói."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～のみならず",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N のみならず",
+              "V / Aい (thể thường) + のみならず",
+              "N / Aな + である + のみならず"
+            ],
+            "y_nghia": "Không chỉ... mà còn",
+            "cach_dung": [
+              "Vế sau thường có 「も」."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は英語のみならず、中国語も話せる。",
+                "furigana": "{彼|かれ}は{英語|えいご}のみならず、{中国語|ちゅうごくご}も{話|はな}せる。",
+                "to_dam": "のみならず",
+                "ban_dich": "Anh ấy không chỉ nói được tiếng Anh mà cả tiếng Trung."
+              },
+              {
+                "cau": "この店は安いのみならず、味もいい。",
+                "furigana": "この{店|みせ}は{安|やす}いのみならず、{味|あじ}もいい。",
+                "to_dam": "のみならず",
+                "ban_dich": "Quán này không chỉ rẻ mà còn ngon."
+              },
+              {
+                "cau": "彼女は医者であるのみならず、作家でもある。",
+                "furigana": "{彼女|かのじょ}は{医者|いしゃ}であるのみならず、{作家|さっか}でもある。",
+                "to_dam": "のみならず",
+                "ban_dich": "Cô ấy không chỉ là bác sĩ mà còn là nhà văn."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～だけでなく",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～はおろか",
+                "khac": "\"Đừng nói..., ngay cả...\", vế sau phủ định hoặc tiêu cực."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～あっての",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N1 あっての N2"
+            ],
+            "y_nghia": "Có N1 mới có N2",
+            "cach_dung": [
+              "Nhấn mạnh N2 tồn tại được là nhờ N1, thường kèm lòng biết ơn."
+            ],
+            "vi_du": [
+              {
+                "cau": "お客様あっての商売です。",
+                "furigana": "お{客様|きゃくさま}あっての{商売|しょうばい}です。",
+                "to_dam": "あっての",
+                "ban_dich": "Có khách hàng mới có việc buôn bán."
+              },
+              {
+                "cau": "健康あっての人生だ。",
+                "furigana": "{健康|けんこう}あっての{人生|じんせい}だ。",
+                "to_dam": "あっての",
+                "ban_dich": "Có sức khỏe mới có cuộc đời."
+              },
+              {
+                "cau": "皆様の支援あっての成功です。",
+                "furigana": "{皆様|みなさま}の{支援|しえん}あっての{成功|せいこう}です。",
+                "to_dam": "あっての",
+                "ban_dich": "Thành công này là nhờ sự ủng hộ của quý vị."
+              }
+            ],
+            "sac_thai": "Trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "～があってこそ",
+                "khac": "Nghĩa tương tự, nối thành cả câu."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～なくして（は）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N なくして（は） + phủ định"
+            ],
+            "y_nghia": "Nếu không có... thì không thể",
+            "cach_dung": [
+              "Nêu điều kiện không thể thiếu."
+            ],
+            "vi_du": [
+              {
+                "cau": "努力なくして成功はない。",
+                "furigana": "{努力|どりょく}なくして{成功|せいこう}はない。",
+                "to_dam": "なくして",
+                "ban_dich": "Không nỗ lực thì không có thành công."
+              },
+              {
+                "cau": "家族の協力なくしては、続けられなかった。",
+                "furigana": "{家族|かぞく}の{協力|きょうりょく}なくしては、{続|つづ}けられなかった。",
+                "to_dam": "なくしては",
+                "ban_dich": "Không có gia đình giúp thì tôi đã không theo được."
+              },
+              {
+                "cau": "信頼なくして、いいチームは作れない。",
+                "furigana": "{信頼|しんらい}なくして、いいチームは{作|つく}れない。",
+                "to_dam": "なくして",
+                "ban_dich": "Không có lòng tin thì không thể lập đội tốt."
+              }
+            ],
+            "sac_thai": "Văn viết, diễn thuyết.",
+            "phan_biet": [
+              {
+                "mau": "～ないことには",
+                "khac": "Đi với động từ, văn nói được."
+              },
+              {
+                "mau": "～なしに",
+                "khac": "\"Mà không...\", nói về việc làm thiếu một bước."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～もさることながら",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N もさることながら"
+            ],
+            "y_nghia": "... thì đã đành, nhưng... còn hơn",
+            "cach_dung": [
+              "Công nhận vế trước, nhấn mạnh vế sau."
+            ],
+            "vi_du": [
+              {
+                "cau": "この映画は内容もさることながら、音楽がすばらしい。",
+                "furigana": "この{映画|えいが}は{内容|ないよう}もさることながら、{音楽|おんがく}がすばらしい。",
+                "to_dam": "もさることながら",
+                "ban_dich": "Phim này nội dung đã hay, âm nhạc còn tuyệt hơn."
+              },
+              {
+                "cau": "味もさることながら、見た目も美しい。",
+                "furigana": "{味|あじ}もさることながら、{見|み}た{目|め}も{美|うつく}しい。",
+                "to_dam": "もさることながら",
+                "ban_dich": "Vị ngon đã đành, trình bày cũng đẹp."
+              },
+              {
+                "cau": "才能もさることながら、彼の努力には驚かされる。",
+                "furigana": "{才能|さいのう}もさることながら、{彼|かれ}の{努力|どりょく}には{驚|おどろ}かされる。",
+                "to_dam": "もさることながら",
+                "ban_dich": "Tài năng đã đành, sự nỗ lực của anh ấy càng đáng nể."
+              }
+            ],
+            "sac_thai": "Thường để khen.",
+            "phan_biet": [
+              {
+                "mau": "～はもちろん",
+                "khac": "Chỉ liệt kê điều hiển nhiên, ít nhấn vế sau."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～べく",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + べく（する → すべく）"
+            ],
+            "y_nghia": "Để..., nhằm...",
+            "cach_dung": [
+              "Nêu mục đích; vế sau là hành động có ý chí."
+            ],
+            "vi_du": [
+              {
+                "cau": "夢を実現すべく、留学した。",
+                "furigana": "{夢|ゆめ}を{実現|じつげん}すべく、{留学|りゅうがく}した。",
+                "to_dam": "すべく",
+                "ban_dich": "Tôi đã du học để thực hiện ước mơ."
+              },
+              {
+                "cau": "真相を明らかにするべく、調査が始まった。",
+                "furigana": "{真相|しんそう}を{明|あき}らかにするべく、{調査|ちょうさ}が{始|はじ}まった。",
+                "to_dam": "べく",
+                "ban_dich": "Cuộc điều tra bắt đầu nhằm làm rõ sự thật."
+              },
+              {
+                "cau": "締め切りに間に合わせるべく、徹夜した。",
+                "furigana": "{締|し}め{切|き}りに{間|ま}に{合|あ}わせるべく、{徹夜|てつや}した。",
+                "to_dam": "べく",
+                "ban_dich": "Tôi thức trắng đêm để kịp hạn."
+              }
+            ],
+            "sac_thai": "Văn viết; vế sau không dùng mệnh lệnh, nhờ vả.",
+            "phan_biet": [
+              {
+                "mau": "～ために",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～べからず",
+                "khac": "\"Cấm...\", nghĩa hoàn toàn khác."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～ばこそ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ば / Aければ + こそ",
+              "N / Aな + であればこそ"
+            ],
+            "y_nghia": "Chính vì...",
+            "cach_dung": [
+              "Nhấn mạnh lý do tích cực; câu hay kết bằng 「のだ」."
+            ],
+            "vi_du": [
+              {
+                "cau": "君のことを思えばこそ、注意するのだ。",
+                "furigana": "{君|きみ}のことを{思|おも}えばこそ、{注意|ちゅうい}するのだ。",
+                "to_dam": "ばこそ",
+                "ban_dich": "Chính vì nghĩ cho em nên anh mới nhắc."
+              },
+              {
+                "cau": "健康であればこそ、旅行も楽しめる。",
+                "furigana": "{健康|けんこう}であればこそ、{旅行|りょこう}も{楽|たの}しめる。",
+                "to_dam": "ばこそ",
+                "ban_dich": "Chính nhờ khỏe mạnh mới tận hưởng được chuyến đi."
+              },
+              {
+                "cau": "忙しければこそ、休みがうれしい。",
+                "furigana": "{忙|いそが}しければこそ、{休|やす}みがうれしい。",
+                "to_dam": "ばこそ",
+                "ban_dich": "Chính vì bận nên ngày nghỉ mới vui."
+              }
+            ],
+            "sac_thai": "Trang trọng, giàu tình cảm.",
+            "phan_biet": [
+              {
+                "mau": "～からこそ",
+                "khac": "Văn nói thông thường."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 4,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～てまで",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + まで"
+            ],
+            "y_nghia": "Đến mức phải..., thậm chí...",
+            "cach_dung": [
+              "Nói về việc làm cực đoan, phải trả giá để đạt điều gì.",
+              "Vế sau hay là 「～たくない」「～必要はない」."
+            ],
+            "vi_du": [
+              {
+                "cau": "借金をしてまで、車を買いたくない。",
+                "furigana": "{借金|しゃっきん}をしてまで、{車|くるま}を{買|か}いたくない。",
+                "to_dam": "てまで",
+                "ban_dich": "Tôi không muốn mua xe đến mức phải vay nợ."
+              },
+              {
+                "cau": "徹夜してまで、ゲームをする必要はない。",
+                "furigana": "{徹夜|てつや}してまで、ゲームをする{必要|ひつよう}はない。",
+                "to_dam": "してまで",
+                "ban_dich": "Không cần thức trắng đêm để chơi game."
+              },
+              {
+                "cau": "家族を犠牲にしてまで、出世したいとは思わない。",
+                "furigana": "{家族|かぞく}を{犠牲|ぎせい}にしてまで、{出世|しゅっせ}したいとは{思|おも}わない。",
+                "to_dam": "にしてまで",
+                "ban_dich": "Tôi không muốn thăng tiến đến mức hy sinh gia đình."
+              }
+            ],
+            "sac_thai": "Thường hàm ý không tán thành hoặc ngạc nhiên trước quyết tâm.",
+            "phan_biet": [
+              {
+                "mau": "～さえ",
+                "khac": "Nêu ví dụ cực đoan (\"ngay cả\"), không mang nghĩa trả giá để đạt mục đích."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "今でこそ～が",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "今でこそ + thể thường + が / けれど"
+            ],
+            "y_nghia": "Bây giờ thì..., chứ trước đây...",
+            "cach_dung": [
+              "So sánh hiện tại với quá khứ trái ngược."
+            ],
+            "vi_du": [
+              {
+                "cau": "今でこそ有名だが、昔は誰も彼を知らなかった。",
+                "furigana": "{今|いま}でこそ{有名|ゆうめい}だが、{昔|むかし}は{誰|だれ}も{彼|かれ}を{知|し}らなかった。",
+                "to_dam": "今でこそ",
+                "ban_dich": "Giờ thì nổi tiếng, chứ ngày xưa chẳng ai biết anh ấy."
+              },
+              {
+                "cau": "今でこそ笑って話せるが、当時は本当につらかった。",
+                "furigana": "{今|いま}でこそ{笑|わら}って{話|はな}せるが、{当時|とうじ}は{本当|ほんとう}につらかった。",
+                "to_dam": "今でこそ",
+                "ban_dich": "Giờ thì cười mà kể được, chứ lúc đó thực sự khổ."
+              },
+              {
+                "cau": "今でこそ丈夫だけれど、子供の頃はよく熱を出した。",
+                "furigana": "{今|いま}でこそ{丈夫|じょうぶ}だけれど、{子供|こども}の{頃|ころ}はよく{熱|ねつ}を{出|だ}した。",
+                "to_dam": "今でこそ",
+                "ban_dich": "Giờ thì khỏe, chứ hồi nhỏ tôi hay sốt."
+              }
+            ],
+            "sac_thai": "Hồi tưởng.",
+            "phan_biet": [
+              {
+                "mau": "～からこそ",
+                "khac": "Nhấn mạnh lý do, không so sánh thời gian."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～をもって",
+          "ghi_chu_ten": "phương tiện",
+          "chi_tiet": {
+            "cau_truc": [
+              "N をもって"
+            ],
+            "y_nghia": "Bằng..., với...",
+            "cach_dung": [
+              "Chỉ phương tiện, cách thức trong văn trang trọng."
+            ],
+            "vi_du": [
+              {
+                "cau": "試験の結果は書面をもってお知らせします。",
+                "furigana": "{試験|しけん}の{結果|けっか}は{書面|しょめん}をもってお{知|し}らせします。",
+                "to_dam": "をもって",
+                "ban_dich": "Kết quả thi sẽ được thông báo bằng văn bản."
+              },
+              {
+                "cau": "誠意をもって対応いたします。",
+                "furigana": "{誠意|せいい}をもって{対応|たいおう}いたします。",
+                "to_dam": "をもって",
+                "ban_dich": "Chúng tôi sẽ xử lý với tất cả thành ý."
+              },
+              {
+                "cau": "彼の実力をもってすれば、優勝も夢ではない。",
+                "furigana": "{彼|かれ}の{実力|じつりょく}をもってすれば、{優勝|ゆうしょう}も{夢|ゆめ}ではない。",
+                "to_dam": "をもってすれば",
+                "ban_dich": "Với thực lực của anh ấy, vô địch không phải là mơ."
+              }
+            ],
+            "sac_thai": "Rất trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "～で",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～をもって (kết thúc)",
+                "khac": "Đi với mốc thời gian, xem bài 1."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～にあって",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N にあって（は / も）"
+            ],
+            "y_nghia": "Trong hoàn cảnh..., ở vào thời...",
+            "cach_dung": [
+              "Nêu tình huống, lập trường đặc biệt.",
+              "「にあっても」: dù ở trong hoàn cảnh đó."
+            ],
+            "vi_du": [
+              {
+                "cau": "この非常時にあって、冷静な判断が求められる。",
+                "furigana": "この{非常時|ひじょうじ}にあって、{冷静|れいせい}な{判断|はんだん}が{求|もと}められる。",
+                "to_dam": "にあって",
+                "ban_dich": "Trong lúc khẩn cấp này, cần phán đoán bình tĩnh."
+              },
+              {
+                "cau": "逆境にあっても、彼女は希望を失わなかった。",
+                "furigana": "{逆境|ぎゃっきょう}にあっても、{彼女|かのじょ}は{希望|きぼう}を{失|うしな}わなかった。",
+                "to_dam": "にあっても",
+                "ban_dich": "Dù trong nghịch cảnh, cô ấy không mất hy vọng."
+              },
+              {
+                "cau": "首相という立場にあっては、軽い発言はできない。",
+                "furigana": "{首相|しゅしょう}という{立場|たちば}にあっては、{軽|かる}い{発言|はつげん}はできない。",
+                "to_dam": "にあっては",
+                "ban_dich": "Ở cương vị thủ tướng thì không thể phát ngôn tùy tiện."
+              }
+            ],
+            "sac_thai": "Văn viết, cứng.",
+            "phan_biet": [
+              {
+                "mau": "～において",
+                "khac": "Chỉ nơi chốn, lĩnh vực một cách trung tính."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～かのごとく",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / A (thể thường) + かのごとく",
+              "N / Aな + である + かのごとく",
+              "～かのごとき + N",
+              "N のごとく"
+            ],
+            "y_nghia": "Cứ như thể là...",
+            "cach_dung": [
+              "Ví von điều thực tế không phải vậy."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は何も知らないかのごとく振る舞った。",
+                "furigana": "{彼|かれ}は{何|なに}も{知|し}らないかのごとく{振|ふ}る{舞|ま}った。",
+                "to_dam": "かのごとく",
+                "ban_dich": "Anh ta cư xử như thể không biết gì."
+              },
+              {
+                "cau": "まだ三月なのに、初夏であるかのごとく暑い。",
+                "furigana": "まだ{三月|さんがつ}なのに、{初夏|しょか}であるかのごとく{暑|あつ}い。",
+                "to_dam": "かのごとく",
+                "ban_dich": "Mới tháng Ba mà nóng như đầu hè."
+              },
+              {
+                "cau": "氷のごとく冷たい態度だった。",
+                "furigana": "{氷|こおり}のごとく{冷|つめ}たい{態度|たいど}だった。",
+                "to_dam": "のごとく",
+                "ban_dich": "Đó là thái độ lạnh như băng."
+              }
+            ],
+            "sac_thai": "Văn chương.",
+            "phan_biet": [
+              {
+                "mau": "～かのように",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～ごとき",
+                "khac": "Đi sau người, vật còn có thể tỏ ý coi thường (bài 10)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～といったところだ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / V る + といったところだ"
+            ],
+            "y_nghia": "Chỉ cỡ..., cùng lắm là...",
+            "cach_dung": [
+              "Ước lượng mức độ không cao."
+            ],
+            "vi_du": [
+              {
+                "cau": "睡眠時間は五時間といったところだ。",
+                "furigana": "{睡眠時間|すいみんじかん}は{五時間|ごじかん}といったところだ。",
+                "to_dam": "といったところだ",
+                "ban_dich": "Thời gian ngủ chỉ cỡ 5 tiếng."
+              },
+              {
+                "cau": "時給は千円から千二百円といったところです。",
+                "furigana": "{時給|じきゅう}は{千円|せんえん}から{千二百円|せんにひゃくえん}といったところです。",
+                "to_dam": "といったところ",
+                "ban_dich": "Lương giờ tầm 1000 đến 1200 yên."
+              },
+              {
+                "cau": "休日は近所を散歩するといったところだ。",
+                "furigana": "{休日|きゅうじつ}は{近所|きんじょ}を{散歩|さんぽ}するといったところだ。",
+                "to_dam": "といったところだ",
+                "ban_dich": "Ngày nghỉ cùng lắm là đi dạo quanh nhà."
+              }
+            ],
+            "sac_thai": "Không dùng cho con số được xem là lớn.",
+            "phan_biet": [
+              {
+                "mau": "～というところだ",
+                "khac": "Gần như cùng nghĩa."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～なり",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + なり"
+            ],
+            "y_nghia": "Vừa... thì liền...",
+            "cach_dung": [
+              "Một người làm xong hành động này thì ngay lập tức làm việc khác, thường bất ngờ."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は部屋に入るなり、窓を開けた。",
+                "furigana": "{彼|かれ}は{部屋|へや}に{入|はい}るなり、{窓|まど}を{開|あ}けた。",
+                "to_dam": "なり",
+                "ban_dich": "Anh ấy vừa vào phòng đã mở cửa sổ."
+              },
+              {
+                "cau": "母は手紙を読むなり、泣き出した。",
+                "furigana": "{母|はは}は{手紙|てがみ}を{読|よ}むなり、{泣|な}き{出|だ}した。",
+                "to_dam": "なり",
+                "ban_dich": "Mẹ vừa đọc thư đã bật khóc."
+              },
+              {
+                "cau": "一口食べるなり、彼は顔をしかめた。",
+                "furigana": "{一口|ひとくち}{食|た}べるなり、{彼|かれ}は{顔|かお}をしかめた。",
+                "to_dam": "なり",
+                "ban_dich": "Vừa ăn một miếng, anh ấy đã nhăn mặt."
+              }
+            ],
+            "sac_thai": "Không nói về chính mình, không dùng mệnh lệnh ở vế sau.",
+            "phan_biet": [
+              {
+                "mau": "～や否や",
+                "khac": "Ngay sau đó; chủ ngữ hai vế có thể khác nhau."
+              },
+              {
+                "mau": "Vた + なり",
+                "khac": "Nghĩa khác: \"cứ để nguyên như thế\" (出かけたなり帰らない)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 5,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～につけ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + につけ",
+              "何か / 何事 + につけ",
+              "A につけ B につけ"
+            ],
+            "y_nghia": "Cứ mỗi khi..., dù... hay...",
+            "cach_dung": [
+              "Vế sau thường là cảm xúc, suy nghĩ tự nhiên nảy ra."
+            ],
+            "vi_du": [
+              {
+                "cau": "この写真を見るにつけ、学生時代を思い出す。",
+                "furigana": "この{写真|しゃしん}を{見|み}るにつけ、{学生時代|がくせいじだい}を{思|おも}い{出|だ}す。",
+                "to_dam": "につけ",
+                "ban_dich": "Cứ nhìn tấm ảnh này tôi lại nhớ thời sinh viên."
+              },
+              {
+                "cau": "彼は何かにつけ文句を言う。",
+                "furigana": "{彼|かれ}は{何|なに}かにつけ{文句|もんく}を{言|い}う。",
+                "to_dam": "につけ",
+                "ban_dich": "Hễ có chuyện gì anh ta cũng phàn nàn."
+              },
+              {
+                "cau": "いいにつけ悪いにつけ、親の影響は大きい。",
+                "furigana": "いいにつけ{悪|わる}いにつけ、{親|おや}の{影響|えいきょう}は{大|おお}きい。",
+                "to_dam": "につけ",
+                "ban_dich": "Dù tốt hay xấu, ảnh hưởng của cha mẹ rất lớn."
+              }
+            ],
+            "sac_thai": "Văn viết, giàu cảm xúc.",
+            "phan_biet": [
+              {
+                "mau": "～たびに",
+                "khac": "Mỗi lần, dùng được cho cả việc khách quan."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～ことなく",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + ことなく"
+            ],
+            "y_nghia": "Mà không...",
+            "cach_dung": [
+              "Không làm điều lẽ ra hoặc thường xảy ra, rồi tiếp tục việc khác."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は休むことなく働き続けた。",
+                "furigana": "{彼|かれ}は{休|やす}むことなく{働|はたら}き{続|つづ}けた。",
+                "to_dam": "ことなく",
+                "ban_dich": "Anh ấy làm việc liên tục không nghỉ."
+              },
+              {
+                "cau": "失敗を恐れることなく、挑戦してほしい。",
+                "furigana": "{失敗|しっぱい}を{恐|おそ}れることなく、{挑戦|ちょうせん}してほしい。",
+                "to_dam": "ことなく",
+                "ban_dich": "Mong bạn thử thách mà không sợ thất bại."
+              },
+              {
+                "cau": "その店は一度も値上げすることなく、十年続いた。",
+                "furigana": "その{店|みせ}は{一度|いちど}も{値上|ねあ}げすることなく、{十年|じゅうねん}{続|つづ}いた。",
+                "to_dam": "ことなく",
+                "ban_dich": "Quán đó tồn tại 10 năm mà không tăng giá lần nào."
+              }
+            ],
+            "sac_thai": "Trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "～ないで / ～ずに",
+                "khac": "Cách nói thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～ほどのことではない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + ほどのことではない",
+              "V る + ほどのことでもない"
+            ],
+            "y_nghia": "Chưa đến mức phải...",
+            "cach_dung": [
+              "Đánh giá sự việc nhỏ, không cần làm quá."
+            ],
+            "vi_du": [
+              {
+                "cau": "軽い風邪だから、病院へ行くほどのことではない。",
+                "furigana": "{軽|かる}い{風邪|かぜ}だから、{病院|びょういん}へ{行|い}くほどのことではない。",
+                "to_dam": "ほどのことではない",
+                "ban_dich": "Cảm nhẹ thôi, chưa đến mức phải đi viện."
+              },
+              {
+                "cau": "わざわざ電話するほどのことでもない。",
+                "furigana": "わざわざ{電話|でんわ}するほどのことでもない。",
+                "to_dam": "ほどのことでもない",
+                "ban_dich": "Cũng chẳng đến mức phải gọi điện."
+              },
+              {
+                "cau": "そんなに怒るほどのことではないだろう。",
+                "furigana": "そんなに{怒|おこ}るほどのことではないだろう。",
+                "to_dam": "ほどのことではない",
+                "ban_dich": "Đâu đến mức phải giận thế."
+              }
+            ],
+            "sac_thai": "Trấn an hoặc hạ thấp mức độ.",
+            "phan_biet": [
+              {
+                "mau": "～までもない",
+                "khac": "\"Hiển nhiên nên không cần\" (bài 12)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～ではあるまいし",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N ではあるまいし",
+              "V る / V た + のではあるまいし"
+            ],
+            "y_nghia": "Đâu phải là... mà",
+            "cach_dung": [
+              "Phủ định tiền đề rồi phê phán, khuyên răn."
+            ],
+            "vi_du": [
+              {
+                "cau": "子供ではあるまいし、自分のことは自分でしなさい。",
+                "furigana": "{子供|こども}ではあるまいし、{自分|じぶん}のことは{自分|じぶん}でしなさい。",
+                "to_dam": "ではあるまいし",
+                "ban_dich": "Đâu phải trẻ con, việc của mình thì tự làm đi."
+              },
+              {
+                "cau": "神様ではあるまいし、未来なんて分からない。",
+                "furigana": "{神様|かみさま}ではあるまいし、{未来|みらい}なんて{分|わ}からない。",
+                "to_dam": "ではあるまいし",
+                "ban_dich": "Tôi đâu phải thần thánh mà biết tương lai."
+              },
+              {
+                "cau": "二度と会えないのではあるまいし、そんなに泣かないで。",
+                "furigana": "{二度|にど}と{会|あ}えないのではあるまいし、そんなに{泣|な}かないで。",
+                "to_dam": "のではあるまいし",
+                "ban_dich": "Đâu phải không bao giờ gặp lại, đừng khóc thế."
+              }
+            ],
+            "sac_thai": "Văn nói, có ý trách; khi thân mật thành 「じゃあるまいし」. Không hợp với người trên.",
+            "phan_biet": [
+              {
+                "mau": "～わけではないし",
+                "khac": "Nhẹ nhàng hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～ものを",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + ものを",
+              "Aな な + ものを",
+              "～ば / ～たら + よかったものを"
+            ],
+            "y_nghia": "Vậy mà..., giá mà...",
+            "cach_dung": [
+              "Tiếc nuối hoặc trách vì kết quả đã không như nên thế."
+            ],
+            "vi_du": [
+              {
+                "cau": "早く言ってくれれば手伝ったものを。",
+                "furigana": "{早|はや}く{言|い}ってくれれば{手伝|てつだ}ったものを。",
+                "to_dam": "ものを",
+                "ban_dich": "Nói sớm thì tôi đã giúp rồi."
+              },
+              {
+                "cau": "謝ればいいものを、彼は言い訳ばかりしている。",
+                "furigana": "{謝|あやま}ればいいものを、{彼|かれ}は{言|い}い{訳|わけ}ばかりしている。",
+                "to_dam": "ものを",
+                "ban_dich": "Xin lỗi là xong, vậy mà anh ta cứ bao biện."
+              },
+              {
+                "cau": "黙っていればよかったものを、つい口を出してしまった。",
+                "furigana": "{黙|だま}っていればよかったものを、つい{口|くち}を{出|だ}してしまった。",
+                "to_dam": "ものを",
+                "ban_dich": "Giá cứ im lặng, vậy mà tôi lại lỡ xen vào."
+              }
+            ],
+            "sac_thai": "Bất mãn, hối tiếc.",
+            "phan_biet": [
+              {
+                "mau": "～のに",
+                "khac": "Cách nói thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～こそ～が",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N こそ + vị ngữ + が"
+            ],
+            "y_nghia": "... thì đúng là..., nhưng...",
+            "cach_dung": [
+              "Công nhận một điểm rồi nêu điểm trái ngược."
+            ],
+            "vi_du": [
+              {
+                "cau": "この車はデザインこそ古いが、性能はいい。",
+                "furigana": "この{車|くるま}はデザインこそ{古|ふる}いが、{性能|せいのう}はいい。",
+                "to_dam": "こそ",
+                "ban_dich": "Xe này kiểu dáng thì cũ nhưng tính năng tốt."
+              },
+              {
+                "cau": "今回こそ負けたが、次は必ず勝つ。",
+                "furigana": "{今回|こんかい}こそ{負|ま}けたが、{次|つぎ}は{必|かなら}ず{勝|か}つ。",
+                "to_dam": "こそ",
+                "ban_dich": "Lần này thì thua, nhưng lần sau nhất định thắng."
+              },
+              {
+                "cau": "口にこそ出さないが、父は心配している。",
+                "furigana": "{口|くち}にこそ{出|だ}さないが、{父|ちち}は{心配|しんぱい}している。",
+                "to_dam": "こそ",
+                "ban_dich": "Không nói ra miệng nhưng bố đang lo."
+              }
+            ],
+            "sac_thai": "Nhượng bộ.",
+            "phan_biet": [
+              {
+                "mau": "～こそすれ",
+                "khac": "Vế sau phủ định mạnh điều ngược lại: 感謝こそすれ、恨むことはない."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～次第で（は）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N 次第で（は）",
+              "N 次第だ"
+            ],
+            "y_nghia": "Tùy vào...",
+            "cach_dung": [
+              "Kết quả thay đổi theo N.",
+              "「次第では」: trong một số trường hợp thì có thể..."
+            ],
+            "vi_du": [
+              {
+                "cau": "努力次第で、結果は変わる。",
+                "furigana": "{努力|どりょく}{次第|しだい}で、{結果|けっか}は{変|か}わる。",
+                "to_dam": "次第で",
+                "ban_dich": "Tùy nỗ lực mà kết quả thay đổi."
+              },
+              {
+                "cau": "天気次第では、中止になることもある。",
+                "furigana": "{天気|てんき}{次第|しだい}では、{中止|ちゅうし}になることもある。",
+                "to_dam": "次第では",
+                "ban_dich": "Tùy thời tiết, cũng có thể bị hủy."
+              },
+              {
+                "cau": "合格できるかどうかは、これからの勉強次第だ。",
+                "furigana": "{合格|ごうかく}できるかどうかは、これからの{勉強|べんきょう}{次第|しだい}だ。",
+                "to_dam": "次第だ",
+                "ban_dich": "Đỗ được hay không tùy vào việc học từ giờ."
+              }
+            ],
+            "sac_thai": "Dùng được cả nói và viết.",
+            "phan_biet": [
+              {
+                "mau": "V ます + 次第",
+                "khac": "\"Ngay sau khi\": 分かり次第ご連絡します."
+              },
+              {
+                "mau": "～いかんで",
+                "khac": "Cứng hơn, văn viết."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 6,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～ばかりに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + ばかりに",
+              "Aな な / N である + ばかりに",
+              "V たい + ばかりに"
+            ],
+            "y_nghia": "Chỉ vì... mà",
+            "cach_dung": [
+              "Một nguyên nhân dẫn đến kết quả xấu.",
+              "「たいばかりに」: vì quá muốn nên làm việc bất thường."
+            ],
+            "vi_du": [
+              {
+                "cau": "確認しなかったばかりに、大きなミスをした。",
+                "furigana": "{確認|かくにん}しなかったばかりに、{大|おお}きなミスをした。",
+                "to_dam": "ばかりに",
+                "ban_dich": "Chỉ vì không kiểm tra mà mắc lỗi lớn."
+              },
+              {
+                "cau": "お金がないばかりに、進学できなかった。",
+                "furigana": "お{金|かね}がないばかりに、{進学|しんがく}できなかった。",
+                "to_dam": "ばかりに",
+                "ban_dich": "Chỉ vì không có tiền mà không học lên được."
+              },
+              {
+                "cau": "彼に会いたいばかりに、遠くまで出かけた。",
+                "furigana": "{彼|かれ}に{会|あ}いたいばかりに、{遠|とお}くまで{出|で}かけた。",
+                "to_dam": "ばかりに",
+                "ban_dich": "Chỉ vì muốn gặp anh ấy mà tôi đi tận xa."
+              }
+            ],
+            "sac_thai": "Hối tiếc, than phiền.",
+            "phan_biet": [
+              {
+                "mau": "～せいで",
+                "khac": "Đổ lỗi chung, không nhấn \"chỉ một điều đó\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～ものなら",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V thể khả năng (từ điển) + ものなら",
+              "V thể ý chí + ものなら"
+            ],
+            "y_nghia": "Nếu có thể... / Hễ mà... là",
+            "cach_dung": [
+              "Khả năng + ものなら: mong muốn khó thực hiện, hoặc thách thức.",
+              "Ý chí + ものなら: lỡ làm thì hậu quả nghiêm trọng."
+            ],
+            "vi_du": [
+              {
+                "cau": "戻れるものなら、学生時代に戻りたい。",
+                "furigana": "{戻|もど}れるものなら、{学生時代|がくせいじだい}に{戻|もど}りたい。",
+                "to_dam": "ものなら",
+                "ban_dich": "Nếu quay lại được, tôi muốn về thời sinh viên."
+              },
+              {
+                "cau": "できるものなら、やってみろ。",
+                "furigana": "できるものなら、やってみろ。",
+                "to_dam": "ものなら",
+                "ban_dich": "Làm được thì làm thử xem."
+              },
+              {
+                "cau": "遅刻しようものなら、先輩にひどく叱られる。",
+                "furigana": "{遅刻|ちこく}しようものなら、{先輩|せんぱい}にひどく{叱|しか}られる。",
+                "to_dam": "ようものなら",
+                "ban_dich": "Hễ đi muộn là bị tiền bối mắng té tát."
+              }
+            ],
+            "sac_thai": "Hơi khoa trương.",
+            "phan_biet": [
+              {
+                "mau": "～なら",
+                "khac": "Giả định thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～ようがない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + ようがない"
+            ],
+            "y_nghia": "Không có cách nào...",
+            "cach_dung": [
+              "Muốn làm nhưng không có phương tiện."
+            ],
+            "vi_du": [
+              {
+                "cau": "住所が分からないので、手紙を送りようがない。",
+                "furigana": "{住所|じゅうしょ}が{分|わ}からないので、{手紙|てがみ}を{送|おく}りようがない。",
+                "to_dam": "ようがない",
+                "ban_dich": "Không biết địa chỉ nên không cách nào gửi thư."
+              },
+              {
+                "cau": "ここまで壊れたら、直しようがない。",
+                "furigana": "ここまで{壊|こわ}れたら、{直|なお}しようがない。",
+                "to_dam": "しようがない",
+                "ban_dich": "Hỏng đến thế này thì hết cách sửa."
+              },
+              {
+                "cau": "連絡先を知らないから、知らせようがない。",
+                "furigana": "{連絡先|れんらくさき}を{知|し}らないから、{知|し}らせようがない。",
+                "to_dam": "ようがない",
+                "ban_dich": "Không biết cách liên lạc nên không có cách nào báo tin."
+              }
+            ],
+            "sac_thai": "Bất lực.",
+            "phan_biet": [
+              {
+                "mau": "～ようもない",
+                "khac": "Nhấn mạnh hơn."
+              },
+              {
+                "mau": "～わけにはいかない",
+                "khac": "Không thể vì đạo lý, hoàn cảnh."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～かねない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + かねない"
+            ],
+            "y_nghia": "Có nguy cơ...",
+            "cach_dung": [
+              "Khả năng xảy ra kết quả xấu."
+            ],
+            "vi_du": [
+              {
+                "cau": "そんな運転をしていたら、事故を起こしかねない。",
+                "furigana": "そんな{運転|うんてん}をしていたら、{事故|じこ}を{起|お}こしかねない。",
+                "to_dam": "かねない",
+                "ban_dich": "Lái kiểu đó có nguy cơ gây tai nạn."
+              },
+              {
+                "cau": "説明が足りないと、誤解を招きかねない。",
+                "furigana": "{説明|せつめい}が{足|た}りないと、{誤解|ごかい}を{招|まね}きかねない。",
+                "to_dam": "かねない",
+                "ban_dich": "Giải thích thiếu dễ gây hiểu lầm."
+              },
+              {
+                "cau": "このままでは、会社は倒産しかねない。",
+                "furigana": "このままでは、{会社|かいしゃ}は{倒産|とうさん}しかねない。",
+                "to_dam": "かねない",
+                "ban_dich": "Cứ thế này công ty có nguy cơ phá sản."
+              }
+            ],
+            "sac_thai": "Cảnh báo.",
+            "phan_biet": [
+              {
+                "mau": "～かねる",
+                "khac": "Nghĩa khác: \"khó mà...\" (bài 17)."
+              },
+              {
+                "mau": "～おそれがある",
+                "khac": "Trang trọng, hay dùng trong tin tức."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～つつある",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + つつある"
+            ],
+            "y_nghia": "Đang dần...",
+            "cach_dung": [
+              "Sự thay đổi đang tiến triển."
+            ],
+            "vi_du": [
+              {
+                "cau": "景気は回復しつつある。",
+                "furigana": "{景気|けいき}は{回復|かいふく}しつつある。",
+                "to_dam": "つつある",
+                "ban_dich": "Kinh tế đang dần hồi phục."
+              },
+              {
+                "cau": "地球の気温は上昇しつつある。",
+                "furigana": "{地球|ちきゅう}の{気温|きおん}は{上昇|じょうしょう}しつつある。",
+                "to_dam": "つつある",
+                "ban_dich": "Nhiệt độ trái đất đang tăng dần."
+              },
+              {
+                "cau": "その習慣は失われつつある。",
+                "furigana": "その{習慣|しゅうかん}は{失|うしな}われつつある。",
+                "to_dam": "つつある",
+                "ban_dich": "Tập quán đó đang dần mất đi."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～ている",
+                "khac": "Với động từ chỉ biến đổi thường là kết quả đã xảy ra."
+              },
+              {
+                "mau": "～つつ (も)",
+                "khac": "\"Vừa... vừa\" hoặc \"dù... vẫn\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～こともあって",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + こともあって",
+              "Aな な / N の + こともあって"
+            ],
+            "y_nghia": "Cũng một phần vì...",
+            "cach_dung": [
+              "Nêu một trong nhiều lý do."
+            ],
+            "vi_du": [
+              {
+                "cau": "連休ということもあって、どこも混んでいた。",
+                "furigana": "{連休|れんきゅう}ということもあって、どこも{混|こ}んでいた。",
+                "to_dam": "こともあって",
+                "ban_dich": "Một phần vì là kỳ nghỉ dài nên đâu cũng đông."
+              },
+              {
+                "cau": "駅から近いこともあって、この店は人気がある。",
+                "furigana": "{駅|えき}から{近|ちか}いこともあって、この{店|みせ}は{人気|にんき}がある。",
+                "to_dam": "こともあって",
+                "ban_dich": "Một phần vì gần ga nên quán này được ưa chuộng."
+              },
+              {
+                "cau": "雨のこともあって、客は少なかった。",
+                "furigana": "{雨|あめ}のこともあって、{客|きゃく}は{少|すく}なかった。",
+                "to_dam": "こともあって",
+                "ban_dich": "Cũng vì mưa nên khách thưa."
+              }
+            ],
+            "sac_thai": "Nói giảm, khách quan.",
+            "phan_biet": [
+              {
+                "mau": "～こともあり",
+                "khac": "Cùng nghĩa, hợp văn viết."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～だけに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + だけに",
+              "Aな な / N + だけに"
+            ],
+            "y_nghia": "Chính vì... nên càng",
+            "cach_dung": [
+              "Lý do khiến mức độ kết quả cao hơn bình thường."
+            ],
+            "vi_du": [
+              {
+                "cau": "期待していただけに、失望も大きい。",
+                "furigana": "{期待|きたい}していただけに、{失望|しつぼう}も{大|おお}きい。",
+                "to_dam": "だけに",
+                "ban_dich": "Vì đã kỳ vọng nên thất vọng càng lớn."
+              },
+              {
+                "cau": "彼はプロだけに、仕事が丁寧だ。",
+                "furigana": "{彼|かれ}はプロだけに、{仕事|しごと}が{丁寧|ていねい}だ。",
+                "to_dam": "だけに",
+                "ban_dich": "Đúng là dân chuyên nên làm việc kỹ lưỡng."
+              },
+              {
+                "cau": "年が年だけに、健康が心配だ。",
+                "furigana": "{年|とし}が{年|とし}だけに、{健康|けんこう}が{心配|しんぱい}だ。",
+                "to_dam": "だけに",
+                "ban_dich": "Vì tuổi đã cao nên càng lo cho sức khỏe."
+              }
+            ],
+            "sac_thai": "Dùng cho cả điều tốt lẫn xấu.",
+            "phan_biet": [
+              {
+                "mau": "～だけあって",
+                "khac": "Chỉ dùng khen: xứng đáng với (bài 7)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 7,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～だけあって",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + だけあって",
+              "Aな な / N + だけあって"
+            ],
+            "y_nghia": "Quả không hổ là...",
+            "cach_dung": [
+              "Kết quả xứng đáng với địa vị, công sức, giá tiền.",
+              "Dùng để khen."
+            ],
+            "vi_du": [
+              {
+                "cau": "十年住んでいただけあって、彼の日本語は自然だ。",
+                "furigana": "{十年|じゅうねん}{住|す}んでいただけあって、{彼|かれ}の{日本語|にほんご}は{自然|しぜん}だ。",
+                "to_dam": "だけあって",
+                "ban_dich": "Đúng là đã sống 10 năm, tiếng Nhật của anh ấy rất tự nhiên."
+              },
+              {
+                "cau": "高いだけあって、このかばんは丈夫だ。",
+                "furigana": "{高|たか}いだけあって、このかばんは{丈夫|じょうぶ}だ。",
+                "to_dam": "だけあって",
+                "ban_dich": "Tiền nào của nấy, cái túi này rất bền."
+              },
+              {
+                "cau": "一流ホテルだけあって、サービスがいい。",
+                "furigana": "{一流|いちりゅう}ホテルだけあって、サービスがいい。",
+                "to_dam": "だけあって",
+                "ban_dich": "Đúng là khách sạn hạng nhất, phục vụ rất tốt."
+              }
+            ],
+            "sac_thai": "Thán phục.",
+            "phan_biet": [
+              {
+                "mau": "～だけに",
+                "khac": "Dùng cả cho điều xấu (bài 6)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～ものの",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + ものの",
+              "Aな な / N である + ものの"
+            ],
+            "y_nghia": "Tuy... nhưng",
+            "cach_dung": [
+              "Công nhận sự thật ở vế trước, nhưng thực tế không như mong đợi."
+            ],
+            "vi_du": [
+              {
+                "cau": "免許は取ったものの、運転する機会がない。",
+                "furigana": "{免許|めんきょ}は{取|と}ったものの、{運転|うんてん}する{機会|きかい}がない。",
+                "to_dam": "ものの",
+                "ban_dich": "Tuy lấy được bằng lái nhưng không có dịp lái."
+              },
+              {
+                "cau": "引き受けたものの、できるかどうか不安だ。",
+                "furigana": "{引|ひ}き{受|う}けたものの、できるかどうか{不安|ふあん}だ。",
+                "to_dam": "ものの",
+                "ban_dich": "Đã nhận rồi nhưng lo không biết có làm được không."
+              },
+              {
+                "cau": "体は小さいものの、力は強い。",
+                "furigana": "{体|からだ}は{小|ちい}さいものの、{力|ちから}は{強|つよ}い。",
+                "to_dam": "ものの",
+                "ban_dich": "Người tuy nhỏ nhưng rất khỏe."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～けれども",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～ものを",
+                "khac": "Tiếc nuối, trách móc (bài 5)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～とはいえ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Thể thường + とはいえ",
+              "N / Aな (だ) + とはいえ",
+              "とはいえ、～ (đầu câu)"
+            ],
+            "y_nghia": "Dẫu là... nhưng",
+            "cach_dung": [
+              "Công nhận vế trước, nhưng thực tế khác với điều người ta suy ra từ đó."
+            ],
+            "vi_du": [
+              {
+                "cau": "春とはいえ、まだ寒い。",
+                "furigana": "{春|はる}とはいえ、まだ{寒|さむ}い。",
+                "to_dam": "とはいえ",
+                "ban_dich": "Dẫu đã là xuân nhưng trời vẫn lạnh."
+              },
+              {
+                "cau": "仕事だとはいえ、毎日の残業はつらい。",
+                "furigana": "{仕事|しごと}だとはいえ、{毎日|まいにち}の{残業|ざんぎょう}はつらい。",
+                "to_dam": "とはいえ",
+                "ban_dich": "Dẫu là công việc nhưng ngày nào cũng tăng ca thì khổ."
+              },
+              {
+                "cau": "便利になった。とはいえ、問題も多い。",
+                "furigana": "{便利|べんり}になった。とはいえ、{問題|もんだい}も{多|おお}い。",
+                "to_dam": "とはいえ",
+                "ban_dich": "Đã tiện lợi hơn. Tuy vậy vẫn còn nhiều vấn đề."
+              }
+            ],
+            "sac_thai": "Văn viết, nghị luận.",
+            "phan_biet": [
+              {
+                "mau": "～といえども",
+                "khac": "Cứng hơn, \"dù là... đi nữa\"."
+              },
+              {
+                "mau": "～といっても",
+                "khac": "Giải thích rằng mức độ không như người nghe tưởng."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～どころではない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + どころではない",
+              "V る / V ている + どころではない"
+            ],
+            "y_nghia": "Không phải lúc..., không còn tâm trí để...",
+            "cach_dung": [
+              "Hoàn cảnh không cho phép làm việc đó."
+            ],
+            "vi_du": [
+              {
+                "cau": "忙しくて、旅行どころではない。",
+                "furigana": "{忙|いそが}しくて、{旅行|りょこう}どころではない。",
+                "to_dam": "どころではない",
+                "ban_dich": "Bận quá, không phải lúc nghĩ đến du lịch."
+              },
+              {
+                "cau": "熱があって、勉強するどころではなかった。",
+                "furigana": "{熱|ねつ}があって、{勉強|べんきょう}するどころではなかった。",
+                "to_dam": "どころではなかった",
+                "ban_dich": "Bị sốt nên chẳng còn đầu óc nào mà học."
+              },
+              {
+                "cau": "締め切り前で、のんびり食事しているどころではない。",
+                "furigana": "{締|し}め{切|き}り{前|まえ}で、のんびり{食事|しょくじ}しているどころではない。",
+                "to_dam": "どころではない",
+                "ban_dich": "Sát hạn rồi, không phải lúc thong thả ăn uống."
+              }
+            ],
+            "sac_thai": "Văn nói cũng dùng nhiều.",
+            "phan_biet": [
+              {
+                "mau": "～どころか",
+                "khac": "Nghĩa khác: \"đâu chỉ không..., trái lại còn\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～極まりない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Aな + 極まりない",
+              "Aな / Aい + こと + 極まりない"
+            ],
+            "y_nghia": "... hết sức, cực kỳ",
+            "cach_dung": [
+              "Mức độ đạt đến tột cùng, thường là điều tiêu cực."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼の態度は失礼極まりない。",
+                "furigana": "{彼|かれ}の{態度|たいど}は{失礼|しつれい}{極|きわ}まりない。",
+                "to_dam": "極まりない",
+                "ban_dich": "Thái độ của anh ta vô cùng thất lễ."
+              },
+              {
+                "cau": "信号無視は危険極まりない行為だ。",
+                "furigana": "{信号無視|しんごうむし}は{危険|きけん}{極|きわ}まりない{行為|こうい}だ。",
+                "to_dam": "極まりない",
+                "ban_dich": "Vượt đèn đỏ là hành vi cực kỳ nguy hiểm."
+              },
+              {
+                "cau": "一方的な中止は残念なこと極まりない。",
+                "furigana": "{一方的|いっぽうてき}な{中止|ちゅうし}は{残念|ざんねん}なこと{極|きわ}まりない。",
+                "to_dam": "極まりない",
+                "ban_dich": "Việc đơn phương hủy bỏ thật đáng tiếc vô cùng."
+              }
+            ],
+            "sac_thai": "Cứng, biểu lộ sự phê phán.",
+            "phan_biet": [
+              {
+                "mau": "～の極み",
+                "khac": "Đi sau danh từ: 感激の極み."
+              },
+              {
+                "mau": "～限りだ",
+                "khac": "Cảm xúc của người nói (bài 1)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～にもほどがある",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + にもほどがある",
+              "V る / Aい + にもほどがある"
+            ],
+            "y_nghia": "... cũng phải có giới hạn chứ",
+            "cach_dung": [
+              "Trách móc vì mức độ đã quá đáng."
+            ],
+            "vi_du": [
+              {
+                "cau": "冗談にもほどがある。",
+                "furigana": "{冗談|じょうだん}にもほどがある。",
+                "to_dam": "にもほどがある",
+                "ban_dich": "Đùa cũng phải có chừng mực chứ."
+              },
+              {
+                "cau": "人を待たせるにもほどがある。",
+                "furigana": "{人|ひと}を{待|ま}たせるにもほどがある。",
+                "to_dam": "にもほどがある",
+                "ban_dich": "Bắt người ta đợi cũng vừa phải thôi chứ."
+              },
+              {
+                "cau": "図々しいにもほどがある。",
+                "furigana": "{図々|ずうずう}しいにもほどがある。",
+                "to_dam": "にもほどがある",
+                "ban_dich": "Trơ trẽn cũng vừa vừa thôi."
+              }
+            ],
+            "sac_thai": "Bực bội; không nói thẳng với người trên.",
+            "phan_biet": [
+              {
+                "mau": "～すぎる",
+                "khac": "Chỉ nêu sự quá mức, ít cảm xúc hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～だろうに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Thể thường + だろうに",
+              "N / Aな + だろうに"
+            ],
+            "y_nghia": "Chắc là... lắm, vậy mà / Giá mà...",
+            "cach_dung": [
+              "Thương cảm, tiếc nuối hoặc trách dựa trên suy đoán."
+            ],
+            "vi_du": [
+              {
+                "cau": "一人で大変だっただろうに、彼は何も言わなかった。",
+                "furigana": "{一人|ひとり}で{大変|たいへん}だっただろうに、{彼|かれ}は{何|なに}も{言|い}わなかった。",
+                "to_dam": "だろうに",
+                "ban_dich": "Một mình chắc vất vả lắm, vậy mà anh ấy không nói gì."
+              },
+              {
+                "cau": "もっと早く出れば間に合っただろうに。",
+                "furigana": "もっと{早|はや}く{出|で}れば{間|ま}に{合|あ}っただろうに。",
+                "to_dam": "だろうに",
+                "ban_dich": "Giá đi sớm hơn thì chắc đã kịp."
+              },
+              {
+                "cau": "疲れているだろうに、手伝ってくれた。",
+                "furigana": "{疲|つか}れているだろうに、{手伝|てつだ}ってくれた。",
+                "to_dam": "だろうに",
+                "ban_dich": "Chắc đang mệt, vậy mà vẫn giúp tôi."
+              }
+            ],
+            "sac_thai": "Đồng cảm hoặc tiếc.",
+            "phan_biet": [
+              {
+                "mau": "～ものを",
+                "khac": "Trách mạnh hơn, không mang ý suy đoán."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 8,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～とあって",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Thể thường + とあって",
+              "N + とあって"
+            ],
+            "y_nghia": "Vì là (dịp đặc biệt)... nên",
+            "cach_dung": [
+              "Lý do là một tình huống đặc biệt; vế sau là hiện tượng tất yếu do người nói quan sát."
+            ],
+            "vi_du": [
+              {
+                "cau": "連休とあって、空港は大変な混雑だ。",
+                "furigana": "{連休|れんきゅう}とあって、{空港|くうこう}は{大変|たいへん}な{混雑|こんざつ}だ。",
+                "to_dam": "とあって",
+                "ban_dich": "Vì là kỳ nghỉ dài nên sân bay đông nghịt."
+              },
+              {
+                "cau": "人気歌手が来るとあって、多くのファンが集まった。",
+                "furigana": "{人気歌手|にんきかしゅ}が{来|く}るとあって、{多|おお}くのファンが{集|あつ}まった。",
+                "to_dam": "とあって",
+                "ban_dich": "Nghe tin ca sĩ nổi tiếng đến, rất đông người hâm mộ tụ tập."
+              },
+              {
+                "cau": "無料とあって、長い列ができた。",
+                "furigana": "{無料|むりょう}とあって、{長|なが}い{列|れつ}ができた。",
+                "to_dam": "とあって",
+                "ban_dich": "Vì miễn phí nên có hàng người dài."
+              }
+            ],
+            "sac_thai": "Văn tin tức. Vế sau không nói ý chí của người nói.",
+            "phan_biet": [
+              {
+                "mau": "～とあれば",
+                "khac": "\"Nếu là vì...\": 子供のためとあれば、何でもする."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～とあっては",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + とあっては",
+              "Thể thường + とあっては"
+            ],
+            "y_nghia": "Nếu (tình huống đã) là... thì",
+            "cach_dung": [
+              "Trong tình huống đặc biệt đó thì đương nhiên phải hành động hoặc khó tránh."
+            ],
+            "vi_du": [
+              {
+                "cau": "先生の頼みとあっては、断れない。",
+                "furigana": "{先生|せんせい}の{頼|たの}みとあっては、{断|ことわ}れない。",
+                "to_dam": "とあっては",
+                "ban_dich": "Thầy đã nhờ thì không thể từ chối."
+              },
+              {
+                "cau": "台風が来るとあっては、中止するしかない。",
+                "furigana": "{台風|たいふう}が{来|く}るとあっては、{中止|ちゅうし}するしかない。",
+                "to_dam": "とあっては",
+                "ban_dich": "Bão đến thì chỉ còn cách hủy."
+              },
+              {
+                "cau": "社長が出席するとあっては、欠席できない。",
+                "furigana": "{社長|しゃちょう}が{出席|しゅっせき}するとあっては、{欠席|けっせき}できない。",
+                "to_dam": "とあっては",
+                "ban_dich": "Giám đốc dự thì không thể vắng."
+              }
+            ],
+            "sac_thai": "Vế sau hay là 「～しかない」「～ないわけにはいかない」.",
+            "phan_biet": [
+              {
+                "mau": "～とあって",
+                "khac": "Kể lại lý do của một hiện tượng đã thấy."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～を皮切りに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + を皮切りに（して）"
+            ],
+            "y_nghia": "Mở đầu bằng..., sau đó liên tiếp",
+            "cach_dung": [
+              "Sau sự việc đầu tiên là một chuỗi phát triển."
+            ],
+            "vi_du": [
+              {
+                "cau": "東京公演を皮切りに、全国を回る。",
+                "furigana": "{東京公演|とうきょうこうえん}を{皮切|かわき}りに、{全国|ぜんこく}を{回|まわ}る。",
+                "to_dam": "を皮切りに",
+                "ban_dich": "Mở màn ở Tokyo rồi lưu diễn toàn quốc."
+              },
+              {
+                "cau": "一号店の成功を皮切りに、次々と出店した。",
+                "furigana": "{一号店|いちごうてん}の{成功|せいこう}を{皮切|かわき}りに、{次々|つぎつぎ}と{出店|しゅってん}した。",
+                "to_dam": "を皮切りに",
+                "ban_dich": "Từ thành công của cửa hàng đầu tiên, họ liên tiếp mở thêm."
+              },
+              {
+                "cau": "彼の発言を皮切りに、意見が続出した。",
+                "furigana": "{彼|かれ}の{発言|はつげん}を{皮切|かわき}りに、{意見|いけん}が{続出|ぞくしゅつ}した。",
+                "to_dam": "を皮切りに",
+                "ban_dich": "Sau phát biểu của anh ấy, ý kiến liên tục được đưa ra."
+              }
+            ],
+            "sac_thai": "Không dùng cho chuỗi việc xấu đi.",
+            "phan_biet": [
+              {
+                "mau": "～をきっかけに",
+                "khac": "Cái cớ dẫn đến một thay đổi, không nhất thiết thành chuỗi."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～をよそに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + をよそに"
+            ],
+            "y_nghia": "Bất chấp, mặc kệ...",
+            "cach_dung": [
+              "Phớt lờ lo lắng, phản đối, kỳ vọng của người khác."
+            ],
+            "vi_du": [
+              {
+                "cau": "親の心配をよそに、彼は遊んでばかりいる。",
+                "furigana": "{親|おや}の{心配|しんぱい}をよそに、{彼|かれ}は{遊|あそ}んでばかりいる。",
+                "to_dam": "をよそに",
+                "ban_dich": "Mặc cha mẹ lo, anh ta chỉ mải chơi."
+              },
+              {
+                "cau": "住民の反対をよそに、工事が始まった。",
+                "furigana": "{住民|じゅうみん}の{反対|はんたい}をよそに、{工事|こうじ}が{始|はじ}まった。",
+                "to_dam": "をよそに",
+                "ban_dich": "Bất chấp cư dân phản đối, công trình vẫn khởi công."
+              },
+              {
+                "cau": "不景気をよそに、その店は繁盛している。",
+                "furigana": "{不景気|ふけいき}をよそに、その{店|みせ}は{繁盛|はんじょう}している。",
+                "to_dam": "をよそに",
+                "ban_dich": "Mặc kinh tế khó khăn, quán đó vẫn đắt khách."
+              }
+            ],
+            "sac_thai": "Thường phê phán.",
+            "phan_biet": [
+              {
+                "mau": "～をものともせず",
+                "khac": "Khen ý chí vượt qua khó khăn."
+              },
+              {
+                "mau": "～もかまわず",
+                "khac": "Không để ý đến, hay dùng cho cử chỉ trước mặt người khác."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～と相まって",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + と相まって"
+            ],
+            "y_nghia": "Kết hợp với..., cộng hưởng với",
+            "cach_dung": [
+              "Hai yếu tố cùng tác động làm hiệu quả mạnh hơn."
+            ],
+            "vi_du": [
+              {
+                "cau": "好天と相まって、会場は大いににぎわった。",
+                "furigana": "{好天|こうてん}と{相|あい}まって、{会場|かいじょう}は{大|おお}いににぎわった。",
+                "to_dam": "と相まって",
+                "ban_dich": "Cộng thêm trời đẹp, hội trường rất náo nhiệt."
+              },
+              {
+                "cau": "彼の才能は努力と相まって、花開いた。",
+                "furigana": "{彼|かれ}の{才能|さいのう}は{努力|どりょく}と{相|あい}まって、{花開|はなひら}いた。",
+                "to_dam": "と相まって",
+                "ban_dich": "Tài năng cộng với nỗ lực của anh ấy đã nở hoa."
+              },
+              {
+                "cau": "円安とブームが相まって、観光客が増えた。",
+                "furigana": "{円安|えんやす}とブームが{相|あい}まって、{観光客|かんこうきゃく}が{増|ふ}えた。",
+                "to_dam": "相まって",
+                "ban_dich": "Đồng yên yếu cộng với trào lưu khiến du khách tăng."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～に加えて",
+                "khac": "Chỉ cộng thêm, không nhấn hiệu quả cộng hưởng."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～と引き換えに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + と引き換えに",
+              "V る / V た + のと引き換えに"
+            ],
+            "y_nghia": "Đổi lại..., để đổi lấy",
+            "cach_dung": [
+              "Được cái này thì phải trao hoặc mất cái khác."
+            ],
+            "vi_du": [
+              {
+                "cau": "代金と引き換えに、商品を渡す。",
+                "furigana": "{代金|だいきん}と{引|ひ}き{換|か}えに、{商品|しょうひん}を{渡|わた}す。",
+                "to_dam": "と引き換えに",
+                "ban_dich": "Giao hàng khi nhận tiền."
+              },
+              {
+                "cau": "健康と引き換えに、成功を手に入れた。",
+                "furigana": "{健康|けんこう}と{引|ひ}き{換|か}えに、{成功|せいこう}を{手|て}に{入|い}れた。",
+                "to_dam": "と引き換えに",
+                "ban_dich": "Anh ấy đạt thành công bằng cái giá là sức khỏe."
+              },
+              {
+                "cau": "自由を失うのと引き換えに、安定を得た。",
+                "furigana": "{自由|じゆう}を{失|うしな}うのと{引|ひ}き{換|か}えに、{安定|あんてい}を{得|え}た。",
+                "to_dam": "のと引き換えに",
+                "ban_dich": "Đánh đổi tự do để có sự ổn định."
+              }
+            ],
+            "sac_thai": "Trao đổi, đánh đổi.",
+            "phan_biet": [
+              {
+                "mau": "～代わりに",
+                "khac": "Rộng hơn: thay thế hoặc bù lại."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～を踏まえて",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + を踏まえて",
+              "N + を踏まえた + N"
+            ],
+            "y_nghia": "Dựa trên..., trên cơ sở",
+            "cach_dung": [
+              "Lấy thực tế, kết quả làm căn cứ để phán đoán, hành động."
+            ],
+            "vi_du": [
+              {
+                "cau": "調査結果を踏まえて、計画を立てる。",
+                "furigana": "{調査結果|ちょうさけっか}を{踏|ふ}まえて、{計画|けいかく}を{立|た}てる。",
+                "to_dam": "を踏まえて",
+                "ban_dich": "Lập kế hoạch dựa trên kết quả khảo sát."
+              },
+              {
+                "cau": "前回の反省を踏まえ、方法を変えた。",
+                "furigana": "{前回|ぜんかい}の{反省|はんせい}を{踏|ふ}まえ、{方法|ほうほう}を{変|か}えた。",
+                "to_dam": "を踏まえ",
+                "ban_dich": "Rút kinh nghiệm lần trước, chúng tôi đổi cách làm."
+              },
+              {
+                "cau": "現状を踏まえた提案が必要だ。",
+                "furigana": "{現状|げんじょう}を{踏|ふ}まえた{提案|ていあん}が{必要|ひつよう}だ。",
+                "to_dam": "を踏まえた",
+                "ban_dich": "Cần đề xuất sát với hiện trạng."
+              }
+            ],
+            "sac_thai": "Công việc, hội họp.",
+            "phan_biet": [
+              {
+                "mau": "～に基づいて",
+                "khac": "Làm đúng theo căn cứ; 踏まえて là có cân nhắc đến."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 9,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～を余儀なくされる",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + を余儀なくされる",
+              "N + を余儀なくさせる"
+            ],
+            "y_nghia": "Buộc phải...",
+            "cach_dung": [
+              "される: chủ ngữ là người bị ép.",
+              "させる: chủ ngữ là nguyên nhân gây ra."
+            ],
+            "vi_du": [
+              {
+                "cau": "台風で、大会は中止を余儀なくされた。",
+                "furigana": "{台風|たいふう}で、{大会|たいかい}は{中止|ちゅうし}を{余儀|よぎ}なくされた。",
+                "to_dam": "を余儀なくされた",
+                "ban_dich": "Do bão, đại hội buộc phải hủy."
+              },
+              {
+                "cau": "病気のため、彼は引退を余儀なくされた。",
+                "furigana": "{病気|びょうき}のため、{彼|かれ}は{引退|いんたい}を{余儀|よぎ}なくされた。",
+                "to_dam": "を余儀なくされた",
+                "ban_dich": "Vì bệnh, anh ấy buộc phải giải nghệ."
+              },
+              {
+                "cau": "資金不足が計画の変更を余儀なくさせた。",
+                "furigana": "{資金不足|しきんぶそく}が{計画|けいかく}の{変更|へんこう}を{余儀|よぎ}なくさせた。",
+                "to_dam": "を余儀なくさせた",
+                "ban_dich": "Thiếu vốn đã buộc kế hoạch phải thay đổi."
+              }
+            ],
+            "sac_thai": "Trang trọng, ngoài ý muốn.",
+            "phan_biet": [
+              {
+                "mau": "～ざるを得ない",
+                "khac": "Đi với động từ: \"đành phải\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～によるところが大きい",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + によるところが大きい"
+            ],
+            "y_nghia": "Phần lớn là nhờ / do...",
+            "cach_dung": [
+              "Nêu yếu tố đóng góp nhiều nhất."
+            ],
+            "vi_du": [
+              {
+                "cau": "今回の成功は、彼の努力によるところが大きい。",
+                "furigana": "{今回|こんかい}の{成功|せいこう}は、{彼|かれ}の{努力|どりょく}によるところが{大|おお}きい。",
+                "to_dam": "によるところが大きい",
+                "ban_dich": "Thành công lần này phần lớn nhờ nỗ lực của anh ấy."
+              },
+              {
+                "cau": "性格は環境によるところが大きい。",
+                "furigana": "{性格|せいかく}は{環境|かんきょう}によるところが{大|おお}きい。",
+                "to_dam": "によるところが大きい",
+                "ban_dich": "Tính cách phần lớn do môi trường."
+              },
+              {
+                "cau": "回復は家族の支えによるところが大きかった。",
+                "furigana": "{回復|かいふく}は{家族|かぞく}の{支|ささ}えによるところが{大|おお}きかった。",
+                "to_dam": "によるところが大きかった",
+                "ban_dich": "Hồi phục được phần lớn nhờ gia đình."
+              }
+            ],
+            "sac_thai": "Phân tích khách quan.",
+            "phan_biet": [
+              {
+                "mau": "～おかげだ",
+                "khac": "Biết ơn, văn nói."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～にして",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + にして"
+            ],
+            "y_nghia": "Đến mức... (mới / cũng), ở giai đoạn...",
+            "cach_dung": [
+              "Nhấn mạnh mốc tuổi, trình độ đặc biệt.",
+              "Còn dùng: 一瞬にして (trong chớp mắt)."
+            ],
+            "vi_du": [
+              {
+                "cau": "五十歳にして、初めて海外へ行った。",
+                "furigana": "{五十歳|ごじゅっさい}にして、{初|はじ}めて{海外|かいがい}へ{行|い}った。",
+                "to_dam": "にして",
+                "ban_dich": "Đến 50 tuổi tôi mới lần đầu ra nước ngoài."
+              },
+              {
+                "cau": "これは専門家にして解けない難問だ。",
+                "furigana": "これは{専門家|せんもんか}にして{解|と}けない{難問|なんもん}だ。",
+                "to_dam": "にして",
+                "ban_dich": "Đây là bài khó mà ngay cả chuyên gia cũng không giải được."
+              },
+              {
+                "cau": "火事で一瞬にして全てを失った。",
+                "furigana": "{火事|かじ}で{一瞬|いっしゅん}にして{全|すべ}てを{失|うしな}った。",
+                "to_dam": "にして",
+                "ban_dich": "Trong chớp mắt, hỏa hoạn cướp mất tất cả."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～にしては",
+                "khac": "Nghĩa khác: \"so với... thì (bất ngờ)\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～にして初めて",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / Vて + にして初めて"
+            ],
+            "y_nghia": "Phải đến... mới",
+            "cach_dung": [
+              "Chỉ khi đạt điều kiện, giai đoạn đó thì mới làm được."
+            ],
+            "vi_du": [
+              {
+                "cau": "親という立場にして初めて分かることがある。",
+                "furigana": "{親|おや}という{立場|たちば}にして{初|はじ}めて{分|わ}かることがある。",
+                "to_dam": "にして初めて",
+                "ban_dich": "Có điều phải ở cương vị cha mẹ mới hiểu."
+              },
+              {
+                "cau": "彼にして初めて可能な技だ。",
+                "furigana": "{彼|かれ}にして{初|はじ}めて{可能|かのう}な{技|わざ}だ。",
+                "to_dam": "にして初めて",
+                "ban_dich": "Đó là kỹ thuật chỉ anh ấy mới làm được."
+              },
+              {
+                "cau": "長年の経験を経て、四十代にして初めて認められた。",
+                "furigana": "{長年|ながねん}の{経験|けいけん}を{経|へ}て、{四十代|よんじゅうだい}にして{初|はじ}めて{認|みと}められた。",
+                "to_dam": "にして初めて",
+                "ban_dich": "Qua nhiều năm, đến tuổi 40 mới được công nhận."
+              }
+            ],
+            "sac_thai": "Trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "Vて初めて",
+                "khac": "Cách nói thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～ともなれば",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + ともなれば / ともなると",
+              "V る + ともなれば"
+            ],
+            "y_nghia": "Một khi đã là... thì",
+            "cach_dung": [
+              "Ở địa vị, thời điểm đặc biệt thì tình hình đương nhiên khác."
+            ],
+            "vi_du": [
+              {
+                "cau": "社長ともなれば、責任が重い。",
+                "furigana": "{社長|しゃちょう}ともなれば、{責任|せきにん}が{重|おも}い。",
+                "to_dam": "ともなれば",
+                "ban_dich": "Đã làm đến giám đốc thì trách nhiệm nặng."
+              },
+              {
+                "cau": "十二月ともなると、街はにぎやかになる。",
+                "furigana": "{十二月|じゅうにがつ}ともなると、{街|まち}はにぎやかになる。",
+                "to_dam": "ともなると",
+                "ban_dich": "Cứ đến tháng 12 là phố xá nhộn nhịp."
+              },
+              {
+                "cau": "海外に住むともなれば、準備が必要だ。",
+                "furigana": "{海外|かいがい}に{住|す}むともなれば、{準備|じゅんび}が{必要|ひつよう}だ。",
+                "to_dam": "ともなれば",
+                "ban_dich": "Đã ra nước ngoài sống thì cần chuẩn bị."
+              }
+            ],
+            "sac_thai": "Vế sau không dùng cho điều ngoài lẽ thường.",
+            "phan_biet": [
+              {
+                "mau": "～となると",
+                "khac": "Giả định hoặc thực tế mới xảy ra, không cần mức độ cao."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～となると",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + となると",
+              "Thể thường + となると"
+            ],
+            "y_nghia": "Nếu là... thì, hễ nói đến...",
+            "cach_dung": [
+              "Khi tình huống thành ra như vậy thì phán đoán, thái độ thay đổi."
+            ],
+            "vi_du": [
+              {
+                "cau": "引っ越すとなると、お金がかかる。",
+                "furigana": "{引|ひ}っ{越|こ}すとなると、お{金|かね}がかかる。",
+                "to_dam": "となると",
+                "ban_dich": "Nếu chuyển nhà thì tốn tiền."
+              },
+              {
+                "cau": "彼が来ないとなると、予定を変えなければならない。",
+                "furigana": "{彼|かれ}が{来|こ}ないとなると、{予定|よてい}を{変|か}えなければならない。",
+                "to_dam": "となると",
+                "ban_dich": "Nếu anh ấy không đến thì phải đổi lịch."
+              },
+              {
+                "cau": "料理のこととなると、母は話が止まらない。",
+                "furigana": "{料理|りょうり}のこととなると、{母|はは}は{話|はなし}が{止|と}まらない。",
+                "to_dam": "となると",
+                "ban_dich": "Hễ nói đến nấu ăn là mẹ tôi nói không ngừng."
+              }
+            ],
+            "sac_thai": "Dùng rộng rãi.",
+            "phan_biet": [
+              {
+                "mau": "～ともなれば",
+                "khac": "Nhấn mạnh mức độ, địa vị cao."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～にあるまじき/～としてあるまじき",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N にあるまじき + N",
+              "N としてあるまじき + N"
+            ],
+            "y_nghia": "Không thể chấp nhận ở một...",
+            "cach_dung": [
+              "Phê phán hành vi trái với tư cách, nghề nghiệp."
+            ],
+            "vi_du": [
+              {
+                "cau": "それは教師にあるまじき発言だ。",
+                "furigana": "それは{教師|きょうし}にあるまじき{発言|はつげん}だ。",
+                "to_dam": "にあるまじき",
+                "ban_dich": "Đó là phát ngôn không thể chấp nhận ở một giáo viên."
+              },
+              {
+                "cau": "警察官としてあるまじき行為だ。",
+                "furigana": "{警察官|けいさつかん}としてあるまじき{行為|こうい}だ。",
+                "to_dam": "としてあるまじき",
+                "ban_dich": "Đó là hành vi không được phép có ở cảnh sát."
+              },
+              {
+                "cau": "データの改ざんは研究者にあるまじきことだ。",
+                "furigana": "データの{改|かい}ざんは{研究者|けんきゅうしゃ}にあるまじきことだ。",
+                "to_dam": "にあるまじき",
+                "ban_dich": "Sửa đổi dữ liệu là việc nhà nghiên cứu tuyệt đối không được làm."
+              }
+            ],
+            "sac_thai": "Rất trang trọng, lên án.",
+            "phan_biet": [
+              {
+                "mau": "～べからざる",
+                "khac": "\"Không được, không thể\": 欠くべからざる = không thể thiếu."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 10,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～ごとき",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N (の) + ごとき",
+              "V (thể thường) (が)ごときに / ごとき"
+            ],
+            "y_nghia": "Cỡ như..., thứ như...",
+            "cach_dung": [
+              "Coi nhẹ người, vật được nhắc đến; nói về mình thì tỏ ý khiêm nhường."
+            ],
+            "vi_du": [
+              {
+                "cau": "お前ごときに負けるものか。",
+                "furigana": "お{前|まえ}ごときに{負|ま}けるものか。",
+                "to_dam": "ごとき",
+                "ban_dich": "Cỡ như mày mà tao thua à."
+              },
+              {
+                "cau": "私ごときがこんな賞をいただき、恐縮です。",
+                "furigana": "{私|わたし}ごときがこんな{賞|しょう}をいただき、{恐縮|きょうしゅく}です。",
+                "to_dam": "ごとき",
+                "ban_dich": "Người như tôi mà được giải này thật ngại quá."
+              },
+              {
+                "cau": "風邪ごときで休むわけにはいかない。",
+                "furigana": "{風邪|かぜ}ごときで{休|やす}むわけにはいかない。",
+                "to_dam": "ごとき",
+                "ban_dich": "Không thể nghỉ chỉ vì thứ như cảm cúm."
+              }
+            ],
+            "sac_thai": "Cổ, mạnh. Dùng cho người khác dễ thành xúc phạm.",
+            "phan_biet": [
+              {
+                "mau": "～なんか / ～など",
+                "khac": "Cách nói thông thường."
+              },
+              {
+                "mau": "～かのごとく",
+                "khac": "Nghĩa khác: \"cứ như thể\" (bài 4)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～という～",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + という + N (lặp lại cùng danh từ)"
+            ],
+            "y_nghia": "Tất cả mọi...; chính... này",
+            "cach_dung": [
+              "Nhấn mạnh toàn bộ, không trừ cái nào.",
+              "「今日という今日」: riêng lần này thì nhất quyết."
+            ],
+            "vi_du": [
+              {
+                "cau": "窓という窓が割れていた。",
+                "furigana": "{窓|まど}という{窓|まど}が{割|わ}れていた。",
+                "to_dam": "という",
+                "ban_dich": "Cửa sổ nào cũng vỡ hết."
+              },
+              {
+                "cau": "週末という週末は、仕事でつぶれた。",
+                "furigana": "{週末|しゅうまつ}という{週末|しゅうまつ}は、{仕事|しごと}でつぶれた。",
+                "to_dam": "という",
+                "ban_dich": "Cuối tuần nào cũng mất vì công việc."
+              },
+              {
+                "cau": "今日という今日は許さない。",
+                "furigana": "{今日|きょう}という{今日|きょう}は{許|ゆる}さない。",
+                "to_dam": "という",
+                "ban_dich": "Riêng hôm nay thì tôi nhất quyết không tha."
+              }
+            ],
+            "sac_thai": "Cường điệu.",
+            "phan_biet": [
+              {
+                "mau": "あらゆる～",
+                "khac": "\"Mọi loại\", trung tính."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～といったらない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + といったらない",
+              "Aい + といったらない",
+              "Aな (だ) + といったらない"
+            ],
+            "y_nghia": "... không tả nổi",
+            "cach_dung": [
+              "Mức độ cao đến mức không diễn đạt được."
+            ],
+            "vi_du": [
+              {
+                "cau": "優勝した時のうれしさといったらなかった。",
+                "furigana": "{優勝|ゆうしょう}した{時|とき}のうれしさといったらなかった。",
+                "to_dam": "といったらなかった",
+                "ban_dich": "Lúc vô địch vui không tả nổi."
+              },
+              {
+                "cau": "山頂の景色の美しさといったらない。",
+                "furigana": "{山頂|さんちょう}の{景色|けしき}の{美|うつく}しさといったらない。",
+                "to_dam": "といったらない",
+                "ban_dich": "Cảnh trên đỉnh núi đẹp không gì tả được."
+              },
+              {
+                "cau": "朝の電車の混雑といったらない。",
+                "furigana": "{朝|あさ}の{電車|でんしゃ}の{混雑|こんざつ}といったらない。",
+                "to_dam": "といったらない",
+                "ban_dich": "Tàu buổi sáng đông kinh khủng."
+              }
+            ],
+            "sac_thai": "Cảm thán, dùng cả cho điều tốt và xấu. Văn nói: ～ったらない.",
+            "phan_biet": [
+              {
+                "mau": "～といったら",
+                "khac": "\"Nói đến... thì\", mở đầu chủ đề."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～としか言いようがない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Thể thường + としか言いようがない",
+              "N / Aな (だ) + としか言いようがない"
+            ],
+            "y_nghia": "Chỉ có thể nói là...",
+            "cach_dung": [
+              "Không còn cách diễn đạt nào khác cho đánh giá này."
+            ],
+            "vi_du": [
+              {
+                "cau": "助かったのは奇跡としか言いようがない。",
+                "furigana": "{助|たす}かったのは{奇跡|きせき}としか{言|い}いようがない。",
+                "to_dam": "としか言いようがない",
+                "ban_dich": "Được cứu sống thì chỉ có thể nói là phép màu."
+              },
+              {
+                "cau": "この結果は残念としか言いようがない。",
+                "furigana": "この{結果|けっか}は{残念|ざんねん}としか{言|い}いようがない。",
+                "to_dam": "としか言いようがない",
+                "ban_dich": "Kết quả này chỉ có thể nói là đáng tiếc."
+              },
+              {
+                "cau": "彼の行動は無責任としか言いようがない。",
+                "furigana": "{彼|かれ}の{行動|こうどう}は{無責任|むせきにん}としか{言|い}いようがない。",
+                "to_dam": "としか言いようがない",
+                "ban_dich": "Hành động của anh ta chỉ có thể gọi là vô trách nhiệm."
+              }
+            ],
+            "sac_thai": "Khẳng định dứt khoát.",
+            "phan_biet": [
+              {
+                "mau": "～ようがない",
+                "khac": "Không có cách làm việc gì đó (bài 6)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～ともいうべき",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + ともいうべき + N"
+            ],
+            "y_nghia": "Có thể gọi là..., xứng là",
+            "cach_dung": [
+              "Ví một người, vật với danh xưng tiêu biểu."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は日本映画の父ともいうべき人物だ。",
+                "furigana": "{彼|かれ}は{日本映画|にほんえいが}の{父|ちち}ともいうべき{人物|じんぶつ}だ。",
+                "to_dam": "ともいうべき",
+                "ban_dich": "Ông ấy là người có thể gọi là cha đẻ điện ảnh Nhật."
+              },
+              {
+                "cau": "これは彼の代表作ともいうべき作品だ。",
+                "furigana": "これは{彼|かれ}の{代表作|だいひょうさく}ともいうべき{作品|さくひん}だ。",
+                "to_dam": "ともいうべき",
+                "ban_dich": "Đây có thể coi là tác phẩm tiêu biểu của anh ấy."
+              },
+              {
+                "cau": "富士山は日本の象徴ともいうべき山だ。",
+                "furigana": "{富士山|ふじさん}は{日本|にほん}の{象徴|しょうちょう}ともいうべき{山|やま}だ。",
+                "to_dam": "ともいうべき",
+                "ban_dich": "Núi Phú Sĩ xứng là biểu tượng của Nhật Bản."
+              }
+            ],
+            "sac_thai": "Văn viết, ca ngợi.",
+            "phan_biet": [
+              {
+                "mau": "～とも言える",
+                "khac": "Đặt cuối câu, nhận định nhẹ hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～と言っても過言ではない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Thể thường + と言っても過言ではない"
+            ],
+            "y_nghia": "Nói là... cũng không quá lời",
+            "cach_dung": [
+              "Nhấn mạnh một đánh giá mạnh."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は天才だと言っても過言ではない。",
+                "furigana": "{彼|かれ}は{天才|てんさい}だと{言|い}っても{過言|かごん}ではない。",
+                "to_dam": "と言っても過言ではない",
+                "ban_dich": "Nói anh ấy là thiên tài cũng không quá."
+              },
+              {
+                "cau": "水は命そのものだと言っても過言ではない。",
+                "furigana": "{水|みず}は{命|いのち}そのものだと{言|い}っても{過言|かごん}ではない。",
+                "to_dam": "と言っても過言ではない",
+                "ban_dich": "Nói nước chính là sự sống cũng không quá lời."
+              },
+              {
+                "cau": "この本が私の人生を変えたと言っても過言ではない。",
+                "furigana": "この{本|ほん}が{私|わたし}の{人生|じんせい}を{変|か}えたと{言|い}っても{過言|かごん}ではない。",
+                "to_dam": "と言っても過言ではない",
+                "ban_dich": "Nói cuốn sách này đã đổi đời tôi cũng không ngoa."
+              }
+            ],
+            "sac_thai": "Nghị luận, diễn thuyết.",
+            "phan_biet": [
+              {
+                "mau": "～といっても",
+                "khac": "Nghĩa ngược hướng: giảm nhẹ điều vừa nói."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～ならまだしも",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / Thể thường + ならまだしも"
+            ],
+            "y_nghia": "Nếu là... thì còn được, đằng này",
+            "cach_dung": [
+              "Vế trước còn chấp nhận được, thực tế thì tệ hơn."
+            ],
+            "vi_du": [
+              {
+                "cau": "一度ならまだしも、三度も遅刻するとは。",
+                "furigana": "{一度|いちど}ならまだしも、{三度|さんど}も{遅刻|ちこく}するとは。",
+                "to_dam": "ならまだしも",
+                "ban_dich": "Một lần thì còn được, đằng này muộn tới ba lần."
+              },
+              {
+                "cau": "子供ならまだしも、大人がそんなことをするなんて。",
+                "furigana": "{子供|こども}ならまだしも、{大人|おとな}がそんなことをするなんて。",
+                "to_dam": "ならまだしも",
+                "ban_dich": "Trẻ con thì đã đành, người lớn mà làm thế."
+              },
+              {
+                "cau": "謝るならまだしも、笑っているとは許せない。",
+                "furigana": "{謝|あやま}るならまだしも、{笑|わら}っているとは{許|ゆる}せない。",
+                "to_dam": "ならまだしも",
+                "ban_dich": "Xin lỗi thì còn được, đằng này lại cười, không thể tha."
+              }
+            ],
+            "sac_thai": "Trách móc, bất mãn.",
+            "phan_biet": [
+              {
+                "mau": "～ならともかく",
+                "khac": "Tạm gác vế trước, ít hàm ý trách hơn (bài 11)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 11,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～ならともかく",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / Thể thường + ならともかく（として）"
+            ],
+            "y_nghia": "Nếu là... thì không nói, chứ",
+            "cach_dung": [
+              "Loại trường hợp vế trước ra, để nói về trường hợp thực tế."
+            ],
+            "vi_du": [
+              {
+                "cau": "プロならともかく、素人には無理だ。",
+                "furigana": "プロならともかく、{素人|しろうと}には{無理|むり}だ。",
+                "to_dam": "ならともかく",
+                "ban_dich": "Dân chuyên thì không nói, chứ nghiệp dư thì chịu."
+              },
+              {
+                "cau": "夏ならともかく、冬に海で泳ぐなんて。",
+                "furigana": "{夏|なつ}ならともかく、{冬|ふゆ}に{海|うみ}で{泳|およ}ぐなんて。",
+                "to_dam": "ならともかく",
+                "ban_dich": "Mùa hè thì không nói, chứ mùa đông mà bơi biển."
+              },
+              {
+                "cau": "近いならともかく、こんなに遠くては歩けない。",
+                "furigana": "{近|ちか}いならともかく、こんなに{遠|とお}くては{歩|ある}けない。",
+                "to_dam": "ならともかく",
+                "ban_dich": "Gần thì còn được, xa thế này không đi bộ nổi."
+              }
+            ],
+            "sac_thai": "Văn nói và viết.",
+            "phan_biet": [
+              {
+                "mau": "～はともかく",
+                "khac": "\"Gác... sang một bên\": 値段はともかく、品質がいい."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～はどうあれ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + はどうあれ"
+            ],
+            "y_nghia": "Dù... thế nào đi nữa",
+            "cach_dung": [
+              "Vế trước ra sao cũng không đổi đánh giá ở vế sau."
+            ],
+            "vi_du": [
+              {
+                "cau": "理由はどうあれ、暴力はいけない。",
+                "furigana": "{理由|りゆう}はどうあれ、{暴力|ぼうりょく}はいけない。",
+                "to_dam": "はどうあれ",
+                "ban_dich": "Dù lý do gì, bạo lực là sai."
+              },
+              {
+                "cau": "結果はどうあれ、全力を尽くしたい。",
+                "furigana": "{結果|けっか}はどうあれ、{全力|ぜんりょく}を{尽|つ}くしたい。",
+                "to_dam": "はどうあれ",
+                "ban_dich": "Kết quả thế nào tôi cũng muốn dốc hết sức."
+              },
+              {
+                "cau": "見た目はどうあれ、味は確かだ。",
+                "furigana": "{見|み}た{目|め}はどうあれ、{味|あじ}は{確|たし}かだ。",
+                "to_dam": "はどうあれ",
+                "ban_dich": "Bề ngoài thế nào thì vị vẫn bảo đảm."
+              }
+            ],
+            "sac_thai": "Hơi cứng.",
+            "phan_biet": [
+              {
+                "mau": "～はともかく",
+                "khac": "Tạm chưa bàn đến vế trước."
+              },
+              {
+                "mau": "～がどうであれ",
+                "khac": "Cùng nghĩa."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～てからというもの",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + からというもの"
+            ],
+            "y_nghia": "Kể từ khi...",
+            "cach_dung": [
+              "Sau một mốc, có thay đổi lớn và kéo dài."
+            ],
+            "vi_du": [
+              {
+                "cau": "子供が生まれてからというもの、生活が一変した。",
+                "furigana": "{子供|こども}が{生|う}まれてからというもの、{生活|せいかつ}が{一変|いっぺん}した。",
+                "to_dam": "てからというもの",
+                "ban_dich": "Từ khi con ra đời, cuộc sống đổi hẳn."
+              },
+              {
+                "cau": "彼に出会ってからというもの、毎日が楽しい。",
+                "furigana": "{彼|かれ}に{出会|であ}ってからというもの、{毎日|まいにち}が{楽|たの}しい。",
+                "to_dam": "てからというもの",
+                "ban_dich": "Từ khi gặp anh ấy, ngày nào cũng vui."
+              },
+              {
+                "cau": "あの事故を見てからというもの、運転が怖い。",
+                "furigana": "あの{事故|じこ}を{見|み}てからというもの、{運転|うんてん}が{怖|こわ}い。",
+                "to_dam": "てからというもの",
+                "ban_dich": "Từ khi chứng kiến vụ tai nạn đó, tôi sợ lái xe."
+              }
+            ],
+            "sac_thai": "Văn viết, có cảm xúc.",
+            "phan_biet": [
+              {
+                "mau": "～てから",
+                "khac": "Chỉ trình tự thời gian đơn thuần."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～のをいいことに",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + のをいいことに",
+              "Aな な + のをいいことに",
+              "N なのをいいことに"
+            ],
+            "y_nghia": "Lợi dụng việc...",
+            "cach_dung": [
+              "Lợi dụng tình thế để làm việc không đúng."
+            ],
+            "vi_du": [
+              {
+                "cau": "親がいないのをいいことに、一日中ゲームをした。",
+                "furigana": "{親|おや}がいないのをいいことに、{一日中|いちにちじゅう}ゲームをした。",
+                "to_dam": "のをいいことに",
+                "ban_dich": "Nhân bố mẹ vắng, nó chơi game cả ngày."
+              },
+              {
+                "cau": "先生が優しいのをいいことに、宿題をしない。",
+                "furigana": "{先生|せんせい}が{優|やさ}しいのをいいことに、{宿題|しゅくだい}をしない。",
+                "to_dam": "のをいいことに",
+                "ban_dich": "Lợi dụng thầy hiền mà không làm bài tập."
+              },
+              {
+                "cau": "誰も見ていないのをいいことに、ごみを捨てた。",
+                "furigana": "{誰|だれ}も{見|み}ていないのをいいことに、ごみを{捨|す}てた。",
+                "to_dam": "のをいいことに",
+                "ban_dich": "Thấy không ai nhìn, hắn vứt rác bừa."
+              }
+            ],
+            "sac_thai": "Phê phán; không dùng để khen mình.",
+            "phan_biet": [
+              {
+                "mau": "～を機に",
+                "khac": "Tận dụng cơ hội theo hướng tích cực (bài 1)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～てこそ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + こそ"
+            ],
+            "y_nghia": "Có... thì mới",
+            "cach_dung": [
+              "Chỉ khi làm việc đó mới đạt giá trị thật."
+            ],
+            "vi_du": [
+              {
+                "cau": "実際にやってみてこそ、難しさが分かる。",
+                "furigana": "{実際|じっさい}にやってみてこそ、{難|むずか}しさが{分|わ}かる。",
+                "to_dam": "てこそ",
+                "ban_dich": "Có làm thật mới hiểu cái khó."
+              },
+              {
+                "cau": "健康を失ってこそ、その大切さに気づく。",
+                "furigana": "{健康|けんこう}を{失|うしな}ってこそ、その{大切|たいせつ}さに{気|き}づく。",
+                "to_dam": "てこそ",
+                "ban_dich": "Mất sức khỏe rồi mới nhận ra nó quý."
+              },
+              {
+                "cau": "互いに助け合ってこそ、家族だ。",
+                "furigana": "{互|たが}いに{助|たす}け{合|あ}ってこそ、{家族|かぞく}だ。",
+                "to_dam": "てこそ",
+                "ban_dich": "Biết giúp đỡ nhau mới là gia đình."
+              }
+            ],
+            "sac_thai": "Khẳng định mạnh.",
+            "phan_biet": [
+              {
+                "mau": "～てはじめて",
+                "khac": "Nhấn mạnh trình tự \"sau đó mới\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～てのこと",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + のことだ",
+              "Vて + のことではない"
+            ],
+            "y_nghia": "Là nhờ, là vì có...",
+            "cach_dung": [
+              "Giải thích điều kiện, lý do đằng sau một việc.",
+              "「～あってのことだ」 cũng hay gặp."
+            ],
+            "vi_du": [
+              {
+                "cau": "合格できたのは、先生の指導があってのことです。",
+                "furigana": "{合格|ごうかく}できたのは、{先生|せんせい}の{指導|しどう}があってのことです。",
+                "to_dam": "てのこと",
+                "ban_dich": "Đỗ được là nhờ có thầy hướng dẫn."
+              },
+              {
+                "cau": "彼が辞めたのは、よく考えてのことだ。",
+                "furigana": "{彼|かれ}が{辞|や}めたのは、よく{考|かんが}えてのことだ。",
+                "to_dam": "てのこと",
+                "ban_dich": "Anh ấy nghỉ việc là sau khi đã suy nghĩ kỹ."
+              },
+              {
+                "cau": "厳しく言うのは、君の将来を思ってのことだ。",
+                "furigana": "{厳|きび}しく{言|い}うのは、{君|きみ}の{将来|しょうらい}を{思|おも}ってのことだ。",
+                "to_dam": "てのこと",
+                "ban_dich": "Nói nghiêm là vì nghĩ cho tương lai của em."
+              }
+            ],
+            "sac_thai": "Giải thích, biện minh.",
+            "phan_biet": [
+              {
+                "mau": "N1 あっての N2",
+                "khac": "Đứng trước danh từ (bài 3)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～ないまでも",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ない + までも"
+            ],
+            "y_nghia": "Dù không đến mức... thì ít ra",
+            "cach_dung": [
+              "Không đạt mức cao nhưng ít nhất đạt mức thấp hơn."
+            ],
+            "vi_du": [
+              {
+                "cau": "毎日とは言わないまでも、週に一度は掃除してほしい。",
+                "furigana": "{毎日|まいにち}とは{言|い}わないまでも、{週|しゅう}に{一度|いちど}は{掃除|そうじ}してほしい。",
+                "to_dam": "ないまでも",
+                "ban_dich": "Không dám nói ngày nào, nhưng ít ra tuần dọn một lần."
+              },
+              {
+                "cau": "優勝できないまでも、決勝には残りたい。",
+                "furigana": "{優勝|ゆうしょう}できないまでも、{決勝|けっしょう}には{残|のこ}りたい。",
+                "to_dam": "ないまでも",
+                "ban_dich": "Không vô địch được thì cũng muốn vào chung kết."
+              },
+              {
+                "cau": "完璧とは言えないまでも、十分な出来だ。",
+                "furigana": "{完璧|かんぺき}とは{言|い}えないまでも、{十分|じゅうぶん}な{出来|でき}だ。",
+                "to_dam": "ないまでも",
+                "ban_dich": "Chưa thể gọi là hoàn hảo nhưng thế là đủ tốt."
+              }
+            ],
+            "sac_thai": "Nhượng bộ.",
+            "phan_biet": [
+              {
+                "mau": "～ないまでもない",
+                "khac": "Không phổ biến; đừng nhầm với ～までもない (bài 12)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 12,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～までもない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + までもない",
+              "V る + までもなく"
+            ],
+            "y_nghia": "Không cần phải..., khỏi phải",
+            "cach_dung": [
+              "Việc quá hiển nhiên hoặc đơn giản nên không cần làm."
+            ],
+            "vi_du": [
+              {
+                "cau": "そんなことは言うまでもない。",
+                "furigana": "そんなことは{言|い}うまでもない。",
+                "to_dam": "までもない",
+                "ban_dich": "Chuyện đó khỏi phải nói."
+              },
+              {
+                "cau": "この程度の傷なら、病院へ行くまでもない。",
+                "furigana": "この{程度|ていど}の{傷|きず}なら、{病院|びょういん}へ{行|い}くまでもない。",
+                "to_dam": "までもない",
+                "ban_dich": "Vết thương cỡ này không cần đi viện."
+              },
+              {
+                "cau": "調べるまでもなく、答えは明らかだ。",
+                "furigana": "{調|しら}べるまでもなく、{答|こた}えは{明|あき}らかだ。",
+                "to_dam": "までもなく",
+                "ban_dich": "Chẳng cần tra cũng rõ đáp án."
+              }
+            ],
+            "sac_thai": "Khẳng định sự hiển nhiên.",
+            "phan_biet": [
+              {
+                "mau": "～ほどのことではない",
+                "khac": "Chưa đến mức độ đó (bài 5)."
+              },
+              {
+                "mau": "～ことはない",
+                "khac": "Khuyên: \"không việc gì phải\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～ようにも～ない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V thể ý chí + にも + V thể khả năng phủ định"
+            ],
+            "y_nghia": "Muốn... cũng không được",
+            "cach_dung": [
+              "Có ý định nhưng hoàn cảnh không cho phép. Hai động từ giống nhau."
+            ],
+            "vi_du": [
+              {
+                "cau": "パスワードを忘れて、入ろうにも入れない。",
+                "furigana": "パスワードを{忘|わす}れて、{入|はい}ろうにも{入|はい}れない。",
+                "to_dam": "ろうにも",
+                "ban_dich": "Quên mật khẩu, muốn vào cũng không được."
+              },
+              {
+                "cau": "お金がなくて、帰ろうにも帰れない。",
+                "furigana": "お{金|かね}がなくて、{帰|かえ}ろうにも{帰|かえ}れない。",
+                "to_dam": "ろうにも",
+                "ban_dich": "Hết tiền, muốn về cũng không được."
+              },
+              {
+                "cau": "連絡先を知らないので、知らせようにも知らせられない。",
+                "furigana": "{連絡先|れんらくさき}を{知|し}らないので、{知|し}らせようにも{知|し}らせられない。",
+                "to_dam": "ようにも",
+                "ban_dich": "Không biết cách liên lạc, muốn báo cũng chịu."
+              }
+            ],
+            "sac_thai": "Bất lực.",
+            "phan_biet": [
+              {
+                "mau": "～ようがない",
+                "khac": "Không có phương pháp (bài 6)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～に～ない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + に + V thể khả năng phủ định (cùng động từ)"
+            ],
+            "y_nghia": "Muốn... mà không thể",
+            "cach_dung": [
+              "Vì lý do tâm lý, hoàn cảnh nên không thể làm dù muốn.",
+              "Đi với số ít động từ: 言う, 泣く, やめる, 笑う."
+            ],
+            "vi_du": [
+              {
+                "cau": "事情があって、本当のことは言うに言えない。",
+                "furigana": "{事情|じじょう}があって、{本当|ほんとう}のことは{言|い}うに{言|い}えない。",
+                "to_dam": "に言えない",
+                "ban_dich": "Có uẩn khúc nên muốn nói thật cũng không nói được."
+              },
+              {
+                "cau": "こんな結果では、泣くに泣けない。",
+                "furigana": "こんな{結果|けっか}では、{泣|な}くに{泣|な}けない。",
+                "to_dam": "に泣けない",
+                "ban_dich": "Kết quả thế này thì khóc cũng không nổi."
+              },
+              {
+                "cau": "後に引けず、やめるにやめられなくなった。",
+                "furigana": "{後|あと}に{引|ひ}けず、やめるにやめられなくなった。",
+                "to_dam": "にやめられなく",
+                "ban_dich": "Không lùi được, muốn bỏ cũng không bỏ nổi."
+              }
+            ],
+            "sac_thai": "Dằn vặt.",
+            "phan_biet": [
+              {
+                "mau": "～ようにも～ない",
+                "khac": "Thiên về trở ngại thực tế, khách quan."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～しかあるまい",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + しかあるまい",
+              "N + しかあるまい"
+            ],
+            "y_nghia": "Chắc chỉ còn cách...",
+            "cach_dung": [
+              "Phán đoán rằng không còn lựa chọn nào khác."
+            ],
+            "vi_du": [
+              {
+                "cau": "こうなったら、謝るしかあるまい。",
+                "furigana": "こうなったら、{謝|あやま}るしかあるまい。",
+                "to_dam": "しかあるまい",
+                "ban_dich": "Đã thế này thì chắc chỉ còn cách xin lỗi."
+              },
+              {
+                "cau": "雨がやまないなら、延期するしかあるまい。",
+                "furigana": "{雨|あめ}がやまないなら、{延期|えんき}するしかあるまい。",
+                "to_dam": "しかあるまい",
+                "ban_dich": "Mưa không dứt thì đành hoãn thôi."
+              },
+              {
+                "cau": "残る方法は手術しかあるまい。",
+                "furigana": "{残|のこ}る{方法|ほうほう}は{手術|しゅじゅつ}しかあるまい。",
+                "to_dam": "しかあるまい",
+                "ban_dich": "Cách còn lại có lẽ chỉ là phẫu thuật."
+              }
+            ],
+            "sac_thai": "Cứng, cam chịu.",
+            "phan_biet": [
+              {
+                "mau": "～しかないだろう",
+                "khac": "Cách nói thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～ないとも限らない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ない + とも限らない"
+            ],
+            "y_nghia": "Không chắc là không..., biết đâu",
+            "cach_dung": [
+              "Vẫn có khả năng xảy ra, nên đề phòng."
+            ],
+            "vi_du": [
+              {
+                "cau": "事故が起きないとも限らないので、保険に入った。",
+                "furigana": "{事故|じこ}が{起|お}きないとも{限|かぎ}らないので、{保険|ほけん}に{入|はい}った。",
+                "to_dam": "ないとも限らない",
+                "ban_dich": "Biết đâu xảy ra tai nạn nên tôi mua bảo hiểm."
+              },
+              {
+                "cau": "忘れないとも限らないから、メモしておこう。",
+                "furigana": "{忘|わす}れないとも{限|かぎ}らないから、メモしておこう。",
+                "to_dam": "ないとも限らない",
+                "ban_dich": "Biết đâu lại quên, cứ ghi lại."
+              },
+              {
+                "cau": "彼が来ないとも限らない。",
+                "furigana": "{彼|かれ}が{来|こ}ないとも{限|かぎ}らない。",
+                "to_dam": "ないとも限らない",
+                "ban_dich": "Cũng chưa chắc là anh ấy không đến."
+              }
+            ],
+            "sac_thai": "Cảnh giác.",
+            "phan_biet": [
+              {
+                "mau": "～とは限らない",
+                "khac": "\"Chưa chắc là...\" (khẳng định), khác hướng phủ định kép."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～ばいいというものではない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ば + いいというものではない",
+              "Aい ければ + いいというものではない",
+              "N / Aな なら + いいというものではない"
+            ],
+            "y_nghia": "Không phải cứ... là được",
+            "cach_dung": [
+              "Phản đối suy nghĩ đơn giản rằng đủ một điều kiện là tốt."
+            ],
+            "vi_du": [
+              {
+                "cau": "高ければいいというものではない。",
+                "furigana": "{高|たか}ければいいというものではない。",
+                "to_dam": "ればいいというものではない",
+                "ban_dich": "Không phải cứ đắt là tốt."
+              },
+              {
+                "cau": "勉強は長時間すればいいというものではない。",
+                "furigana": "{勉強|べんきょう}は{長時間|ちょうじかん}すればいいというものではない。",
+                "to_dam": "ればいいというものではない",
+                "ban_dich": "Học không phải cứ lâu là được."
+              },
+              {
+                "cau": "謝ればいいというものではない。",
+                "furigana": "{謝|あやま}ればいいというものではない。",
+                "to_dam": "ればいいというものではない",
+                "ban_dich": "Không phải cứ xin lỗi là xong."
+              }
+            ],
+            "sac_thai": "Phê bình.",
+            "phan_biet": [
+              {
+                "mau": "～というものでもない",
+                "khac": "Nhẹ hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～というものだ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Thể thường + というものだ",
+              "N / Aな + というものだ"
+            ],
+            "y_nghia": "Đúng là..., như thế mới là",
+            "cach_dung": [
+              "Đánh giá quả quyết của người nói dựa trên lẽ thường."
+            ],
+            "vi_du": [
+              {
+                "cau": "困った時に助けるのが友情というものだ。",
+                "furigana": "{困|こま}った{時|とき}に{助|たす}けるのが{友情|ゆうじょう}というものだ。",
+                "to_dam": "というものだ",
+                "ban_dich": "Giúp nhau lúc khó mới là tình bạn."
+              },
+              {
+                "cau": "一人に全部やらせるのは、不公平というものだ。",
+                "furigana": "{一人|ひとり}に{全部|ぜんぶ}やらせるのは、{不公平|ふこうへい}というものだ。",
+                "to_dam": "というものだ",
+                "ban_dich": "Bắt một người làm hết đúng là bất công."
+              },
+              {
+                "cau": "長年の夢がかなった。努力した甲斐があったというものだ。",
+                "furigana": "{長年|ながねん}の{夢|ゆめ}がかなった。{努力|どりょく}した{甲斐|かい}があったというものだ。",
+                "to_dam": "というものだ",
+                "ban_dich": "Ước mơ bao năm đã thành, thật bõ công cố gắng."
+              }
+            ],
+            "sac_thai": "Không chia quá khứ, phủ định ở というものだ.",
+            "phan_biet": [
+              {
+                "mau": "～というものではない",
+                "khac": "\"Không hẳn là\": phủ định một phần."
+              },
+              {
+                "mau": "～ものだ",
+                "khac": "Nói lẽ thường, hoài niệm, cảm thán."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 13,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～ものか",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / Aい + ものか",
+              "Aな な / N な + ものか"
+            ],
+            "y_nghia": "Nhất quyết không..., làm gì có chuyện",
+            "cach_dung": [
+              "Câu hỏi tu từ để phủ định mạnh. Văn nói: もんか."
+            ],
+            "vi_du": [
+              {
+                "cau": "あんな店、二度と行くものか。",
+                "furigana": "あんな{店|みせ}、{二度|にど}と{行|い}くものか。",
+                "to_dam": "ものか",
+                "ban_dich": "Quán như thế, tôi thề không đến lần nữa."
+              },
+              {
+                "cau": "こんなに忙しくて、楽なものか。",
+                "furigana": "こんなに{忙|いそが}しくて、{楽|らく}なものか。",
+                "to_dam": "ものか",
+                "ban_dich": "Bận thế này mà nhàn nỗi gì."
+              },
+              {
+                "cau": "彼が正直者なものか。",
+                "furigana": "{彼|かれ}が{正直者|しょうじきもの}なものか。",
+                "to_dam": "ものか",
+                "ban_dich": "Anh ta mà thật thà cái nỗi gì."
+              }
+            ],
+            "sac_thai": "Cảm xúc mạnh, thân mật.",
+            "phan_biet": [
+              {
+                "mau": "～ものだろうか",
+                "khac": "Nghi vấn thật sự, không phủ định gay gắt."
+              },
+              {
+                "mau": "～ないものか",
+                "khac": "Mong mỏi (bài 18)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～べきところを",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + べきところを（する → すべきところを）"
+            ],
+            "y_nghia": "Đáng lẽ phải..., vậy mà",
+            "cach_dung": [
+              "Thực tế khác với điều lẽ ra phải làm.",
+              "Hay dùng khi xin lỗi, cảm ơn."
+            ],
+            "vi_du": [
+              {
+                "cau": "本来なら直接お伺いすべきところを、メールで失礼いたします。",
+                "furigana": "{本来|ほんらい}なら{直接|ちょくせつ}お{伺|うかが}いすべきところを、メールで{失礼|しつれい}いたします。",
+                "to_dam": "べきところを",
+                "ban_dich": "Đáng lẽ phải đến trực tiếp, xin phép gửi email."
+              },
+              {
+                "cau": "叱られるべきところを、逆に励まされた。",
+                "furigana": "{叱|しか}られるべきところを、{逆|ぎゃく}に{励|はげ}まされた。",
+                "to_dam": "べきところを",
+                "ban_dich": "Đáng lẽ bị mắng, tôi lại được động viên."
+              },
+              {
+                "cau": "中止にすべきところを、無理に続けた。",
+                "furigana": "{中止|ちゅうし}にすべきところを、{無理|むり}に{続|つづ}けた。",
+                "to_dam": "べきところを",
+                "ban_dich": "Đáng lẽ nên hủy, vậy mà vẫn cố làm tiếp."
+              }
+            ],
+            "sac_thai": "Trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "～ところを",
+                "khac": "\"Đúng lúc đang...\": お忙しいところを (bài 17)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～べきではない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + べきではない（する → すべきではない）"
+            ],
+            "y_nghia": "Không nên...",
+            "cach_dung": [
+              "Khuyên can dựa trên đạo lý, lẽ thường."
+            ],
+            "vi_du": [
+              {
+                "cau": "人の悪口を言うべきではない。",
+                "furigana": "{人|ひと}の{悪口|わるぐち}を{言|い}うべきではない。",
+                "to_dam": "べきではない",
+                "ban_dich": "Không nên nói xấu người khác."
+              },
+              {
+                "cau": "結果だけで判断すべきではない。",
+                "furigana": "{結果|けっか}だけで{判断|はんだん}すべきではない。",
+                "to_dam": "すべきではない",
+                "ban_dich": "Không nên chỉ phán đoán qua kết quả."
+              },
+              {
+                "cau": "あの時、あんなことを言うべきではなかった。",
+                "furigana": "あの{時|とき}、あんなことを{言|い}うべきではなかった。",
+                "to_dam": "べきではなかった",
+                "ban_dich": "Lúc đó tôi không nên nói như vậy."
+              }
+            ],
+            "sac_thai": "Ý kiến mạnh; nói với người trên dễ thất lễ.",
+            "phan_biet": [
+              {
+                "mau": "～てはいけない",
+                "khac": "Cấm đoán, quy định."
+              },
+              {
+                "mau": "～ないほうがいい",
+                "khac": "Lời khuyên nhẹ."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～てはいられない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + はいられない",
+              "N で / Aな で + はいられない"
+            ],
+            "y_nghia": "Không thể cứ...",
+            "cach_dung": [
+              "Tình thế gấp, không thể tiếp tục trạng thái đó."
+            ],
+            "vi_du": [
+              {
+                "cau": "試験が近いから、遊んではいられない。",
+                "furigana": "{試験|しけん}が{近|ちか}いから、{遊|あそ}んではいられない。",
+                "to_dam": "んではいられない",
+                "ban_dich": "Sắp thi rồi, không thể cứ chơi."
+              },
+              {
+                "cau": "こんな所でじっとしてはいられない。",
+                "furigana": "こんな{所|ところ}でじっとしてはいられない。",
+                "to_dam": "てはいられない",
+                "ban_dich": "Không thể ngồi yên ở đây được."
+              },
+              {
+                "cau": "もう学生だからと甘えてはいられない。",
+                "furigana": "もう{学生|がくせい}だからと{甘|あま}えてはいられない。",
+                "to_dam": "てはいられない",
+                "ban_dich": "Không thể cứ ỷ mình là học sinh mãi."
+              }
+            ],
+            "sac_thai": "Văn nói: ～てられない.",
+            "phan_biet": [
+              {
+                "mau": "～ずにはいられない",
+                "khac": "Nghĩa khác: \"không thể không...\" (cảm xúc bộc phát)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～てもいないうちから",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + もいないうちから"
+            ],
+            "y_nghia": "Chưa... mà đã",
+            "cach_dung": [
+              "Phê phán hoặc ngạc nhiên vì làm quá sớm."
+            ],
+            "vi_du": [
+              {
+                "cau": "やってもいないうちから、無理だと言うな。",
+                "furigana": "やってもいないうちから、{無理|むり}だと{言|い}うな。",
+                "to_dam": "てもいないうちから",
+                "ban_dich": "Chưa làm mà đã nói là không được, đừng thế."
+              },
+              {
+                "cau": "結果が出てもいないうちから、喜んでいる。",
+                "furigana": "{結果|けっか}が{出|で}てもいないうちから、{喜|よろこ}んでいる。",
+                "to_dam": "てもいないうちから",
+                "ban_dich": "Chưa có kết quả mà đã mừng."
+              },
+              {
+                "cau": "読んでもいないうちから、批判するのはおかしい。",
+                "furigana": "{読|よ}んでもいないうちから、{批判|ひはん}するのはおかしい。",
+                "to_dam": "んでもいないうちから",
+                "ban_dich": "Chưa đọc đã phê bình thì thật lạ."
+              }
+            ],
+            "sac_thai": "Trách nhẹ.",
+            "phan_biet": [
+              {
+                "mau": "～ないうちに",
+                "khac": "\"Trước khi...\", không có ý trách."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～ても～きれない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "Vて + も + V ます bỏ ます + きれない"
+            ],
+            "y_nghia": "Dù có... cũng không hết",
+            "cach_dung": [
+              "Cảm xúc quá lớn, làm thế nào cũng không đủ. Hai động từ giống nhau."
+            ],
+            "vi_du": [
+              {
+                "cau": "命を救われ、感謝してもしきれない。",
+                "furigana": "{命|いのち}を{救|すく}われ、{感謝|かんしゃ}してもしきれない。",
+                "to_dam": "してもしきれない",
+                "ban_dich": "Được cứu mạng, cảm ơn bao nhiêu cũng không đủ."
+              },
+              {
+                "cau": "あのミスは悔やんでも悔やみきれない。",
+                "furigana": "あのミスは{悔|く}やんでも{悔|く}やみきれない。",
+                "to_dam": "んでも悔やみきれない",
+                "ban_dich": "Lỗi lầm đó hối hận mãi không nguôi."
+              },
+              {
+                "cau": "こんな終わり方では、死んでも死にきれない。",
+                "furigana": "こんな{終|お}わり{方|かた}では、{死|し}んでも{死|し}にきれない。",
+                "to_dam": "んでも死にきれない",
+                "ban_dich": "Kết thúc thế này thì chết cũng không nhắm mắt."
+              }
+            ],
+            "sac_thai": "Cụm thường gặp: 感謝・後悔・悔やむ.",
+            "phan_biet": [
+              {
+                "mau": "～ても～足りない",
+                "khac": "Cũng là \"bao nhiêu cũng không đủ\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～でもしたら",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + でもしたら",
+              "N + でもしたら"
+            ],
+            "y_nghia": "Lỡ mà... thì",
+            "cach_dung": [
+              "Giả định điều xấu, kèm lo lắng, cảnh báo."
+            ],
+            "vi_du": [
+              {
+                "cau": "風邪でもひいたら、大変だ。",
+                "furigana": "{風邪|かぜ}でもひいたら、{大変|たいへん}だ。",
+                "to_dam": "でもひいたら",
+                "ban_dich": "Lỡ bị cảm thì phiền lắm."
+              },
+              {
+                "cau": "落としでもしたら、壊れてしまう。",
+                "furigana": "{落|お}としでもしたら、{壊|こわ}れてしまう。",
+                "to_dam": "でもしたら",
+                "ban_dich": "Lỡ đánh rơi là hỏng ngay."
+              },
+              {
+                "cau": "親に知られでもしたら、叱られる。",
+                "furigana": "{親|おや}に{知|し}られでもしたら、{叱|しか}られる。",
+                "to_dam": "でもしたら",
+                "ban_dich": "Lỡ bố mẹ biết là bị mắng."
+              }
+            ],
+            "sac_thai": "Lo xa.",
+            "phan_biet": [
+              {
+                "mau": "～ようものなら",
+                "khac": "Hậu quả nghiêm trọng, hơi khoa trương (bài 6)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 14,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～もしない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + もしない",
+              "Aい → Aくもない"
+            ],
+            "y_nghia": "Thậm chí không...",
+            "cach_dung": [
+              "Nhấn mạnh là hoàn toàn không làm, kèm bất mãn."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は私の話を聞きもしない。",
+                "furigana": "{彼|かれ}は{私|わたし}の{話|はなし}を{聞|き}きもしない。",
+                "to_dam": "きもしない",
+                "ban_dich": "Anh ta đến nghe tôi nói cũng không."
+              },
+              {
+                "cau": "食べもしないで、まずいと言うな。",
+                "furigana": "{食|た}べもしないで、まずいと{言|い}うな。",
+                "to_dam": "べもしないで",
+                "ban_dich": "Chưa ăn thử thì đừng chê dở."
+              },
+              {
+                "cau": "調べもしないで決めつけてはいけない。",
+                "furigana": "{調|しら}べもしないで{決|き}めつけてはいけない。",
+                "to_dam": "べもしないで",
+                "ban_dich": "Không được chưa tìm hiểu đã quy kết."
+              }
+            ],
+            "sac_thai": "Trách móc.",
+            "phan_biet": [
+              {
+                "mau": "～さえしない",
+                "khac": "Nghĩa gần, trung tính hơn một chút."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～はしない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + はしない"
+            ],
+            "y_nghia": "Quyết không..., không hề",
+            "cach_dung": [
+              "Phủ định mạnh hành động đó."
+            ],
+            "vi_du": [
+              {
+                "cau": "この恩は一生忘れはしない。",
+                "furigana": "この{恩|おん}は{一生|いっしょう}{忘|わす}れはしない。",
+                "to_dam": "れはしない",
+                "ban_dich": "Ơn này cả đời tôi không quên."
+              },
+              {
+                "cau": "誰も君を責めはしないよ。",
+                "furigana": "{誰|だれ}も{君|きみ}を{責|せ}めはしないよ。",
+                "to_dam": "めはしない",
+                "ban_dich": "Không ai trách cậu đâu."
+              },
+              {
+                "cau": "待っていても、チャンスは来はしない。",
+                "furigana": "{待|ま}っていても、チャンスは{来|き}はしない。",
+                "to_dam": "はしない",
+                "ban_dich": "Cứ đợi thì cơ hội chẳng đến đâu."
+              }
+            ],
+            "sac_thai": "Khẳng định, hơi văn chương.",
+            "phan_biet": [
+              {
+                "mau": "～もしない",
+                "khac": "\"Đến việc đó cũng không làm\", có ý trách."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～はする",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + はする（が）"
+            ],
+            "y_nghia": "Có... thì có, nhưng",
+            "cach_dung": [
+              "Công nhận hành động, sau đó nêu hạn chế."
+            ],
+            "vi_du": [
+              {
+                "cau": "行きはするが、すぐ帰ります。",
+                "furigana": "{行|い}きはするが、すぐ{帰|かえ}ります。",
+                "to_dam": "きはする",
+                "ban_dich": "Đi thì đi, nhưng tôi về ngay."
+              },
+              {
+                "cau": "読みはしたが、よく分からなかった。",
+                "furigana": "{読|よ}みはしたが、よく{分|わ}からなかった。",
+                "to_dam": "みはした",
+                "ban_dich": "Đọc thì có đọc, nhưng không hiểu lắm."
+              },
+              {
+                "cau": "驚きはしたが、反対はしなかった。",
+                "furigana": "{驚|おどろ}きはしたが、{反対|はんたい}はしなかった。",
+                "to_dam": "きはした",
+                "ban_dich": "Ngạc nhiên thì có, nhưng tôi không phản đối."
+              }
+            ],
+            "sac_thai": "Nhượng bộ.",
+            "phan_biet": [
+              {
+                "mau": "～ことは～が",
+                "khac": "Cách nói thông thường: 行くことは行くが."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～すら",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N（で / に）+ すら",
+              "Vて + すら"
+            ],
+            "y_nghia": "Ngay cả...",
+            "cach_dung": [
+              "Nêu ví dụ cực đoan để suy ra những trường hợp khác."
+            ],
+            "vi_du": [
+              {
+                "cau": "忙しくて、食事する時間すらない。",
+                "furigana": "{忙|いそが}しくて、{食事|しょくじ}する{時間|じかん}すらない。",
+                "to_dam": "すら",
+                "ban_dich": "Bận đến mức thời gian ăn cũng không có."
+              },
+              {
+                "cau": "専門家ですら、予測できなかった。",
+                "furigana": "{専門家|せんもんか}ですら、{予測|よそく}できなかった。",
+                "to_dam": "ですら",
+                "ban_dich": "Ngay cả chuyên gia cũng không dự đoán được."
+              },
+              {
+                "cau": "彼は家族にすら本当のことを言わない。",
+                "furigana": "{彼|かれ}は{家族|かぞく}にすら{本当|ほんとう}のことを{言|い}わない。",
+                "to_dam": "にすら",
+                "ban_dich": "Anh ấy không nói thật ngay cả với gia đình."
+              }
+            ],
+            "sac_thai": "Văn viết, hay đi với phủ định.",
+            "phan_biet": [
+              {
+                "mau": "～さえ",
+                "khac": "Thông dụng hơn; 「さえ～ば」 (chỉ cần) không thay bằng すら."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～をも",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + をも"
+            ],
+            "y_nghia": "Đến cả...",
+            "cach_dung": [
+              "Dạng nhấn mạnh của を + も, chỉ phạm vi ảnh hưởng rất rộng."
+            ],
+            "vi_du": [
+              {
+                "cau": "その地震は隣国をも揺るがした。",
+                "furigana": "その{地震|じしん}は{隣国|りんごく}をも{揺|ゆ}るがした。",
+                "to_dam": "をも",
+                "ban_dich": "Trận động đất rung chuyển cả nước láng giềng."
+              },
+              {
+                "cau": "彼は死をも恐れない。",
+                "furigana": "{彼|かれ}は{死|し}をも{恐|おそ}れない。",
+                "to_dam": "をも",
+                "ban_dich": "Anh ấy đến cái chết cũng không sợ."
+              },
+              {
+                "cau": "彼女の歌は敵の心をも動かした。",
+                "furigana": "{彼女|かのじょ}の{歌|うた}は{敵|てき}の{心|こころ}をも{動|うご}かした。",
+                "to_dam": "をも",
+                "ban_dich": "Tiếng hát của cô làm lay động cả lòng kẻ địch."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～も",
+                "khac": "Cách nói thường, ít nhấn mạnh."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～にほかならない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + にほかならない",
+              "～からにほかならない"
+            ],
+            "y_nghia": "Chính là..., không gì khác ngoài",
+            "cach_dung": [
+              "Khẳng định chắc chắn bản chất hoặc nguyên nhân."
+            ],
+            "vi_du": [
+              {
+                "cau": "成功は努力の結果にほかならない。",
+                "furigana": "{成功|せいこう}は{努力|どりょく}の{結果|けっか}にほかならない。",
+                "to_dam": "にほかならない",
+                "ban_dich": "Thành công chính là kết quả của nỗ lực."
+              },
+              {
+                "cau": "彼が怒るのは、あなたを心配しているからにほかならない。",
+                "furigana": "{彼|かれ}が{怒|おこ}るのは、あなたを{心配|しんぱい}しているからにほかならない。",
+                "to_dam": "にほかならない",
+                "ban_dich": "Anh ấy giận chính là vì lo cho bạn."
+              },
+              {
+                "cau": "これは差別にほかならない。",
+                "furigana": "これは{差別|さべつ}にほかならない。",
+                "to_dam": "にほかならない",
+                "ban_dich": "Đây rõ ràng là phân biệt đối xử."
+              }
+            ],
+            "sac_thai": "Nghị luận.",
+            "phan_biet": [
+              {
+                "mau": "～に違いない",
+                "khac": "Suy đoán chắc chắn, chưa phải khẳng định bản chất."
+              },
+              {
+                "mau": "～にすぎない",
+                "khac": "Nghĩa đối lập về mức độ: \"chỉ là\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～ことは否めない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + ことは否めない",
+              "Aな な / N である + ことは否めない",
+              "N は否めない"
+            ],
+            "y_nghia": "Không thể phủ nhận",
+            "cach_dung": [
+              "Buộc phải thừa nhận một mặt, thường là mặt không tốt."
+            ],
+            "vi_du": [
+              {
+                "cau": "準備が足りなかったことは否めない。",
+                "furigana": "{準備|じゅんび}が{足|た}りなかったことは{否|いな}めない。",
+                "to_dam": "ことは否めない",
+                "ban_dich": "Không thể phủ nhận là chuẩn bị chưa đủ."
+              },
+              {
+                "cau": "便利だが、高いことは否めない。",
+                "furigana": "{便利|べんり}だが、{高|たか}いことは{否|いな}めない。",
+                "to_dam": "ことは否めない",
+                "ban_dich": "Tiện thật, nhưng đắt thì không chối được."
+              },
+              {
+                "cau": "計画の遅れは否めない。",
+                "furigana": "{計画|けいかく}の{遅|おく}れは{否|いな}めない。",
+                "to_dam": "は否めない",
+                "ban_dich": "Sự chậm trễ của kế hoạch là không thể phủ nhận."
+              }
+            ],
+            "sac_thai": "Trang trọng.",
+            "phan_biet": [
+              {
+                "mau": "～ざるを得ない",
+                "khac": "\"Đành phải thừa nhận/làm\": 認めざるを得ない."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 15,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～でしかない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + でしかない"
+            ],
+            "y_nghia": "Chỉ là...",
+            "cach_dung": [
+              "Đánh giá thấp: không hơn gì ngoài thế."
+            ],
+            "vi_du": [
+              {
+                "cau": "それは言い訳でしかない。",
+                "furigana": "それは{言|い}い{訳|わけ}でしかない。",
+                "to_dam": "でしかない",
+                "ban_dich": "Đó chỉ là lời bao biện."
+              },
+              {
+                "cau": "どんなに偉くても、彼も一人の人間でしかない。",
+                "furigana": "どんなに{偉|えら}くても、{彼|かれ}も{一人|ひとり}の{人間|にんげん}でしかない。",
+                "to_dam": "でしかない",
+                "ban_dich": "Dù tài giỏi đến đâu, ông ấy cũng chỉ là một con người."
+              },
+              {
+                "cau": "今の私には、夢は夢でしかない。",
+                "furigana": "{今|いま}の{私|わたし}には、{夢|ゆめ}は{夢|ゆめ}でしかない。",
+                "to_dam": "でしかない",
+                "ban_dich": "Với tôi bây giờ, ước mơ cũng chỉ là ước mơ."
+              }
+            ],
+            "sac_thai": "Phủ nhận giá trị cao hơn.",
+            "phan_biet": [
+              {
+                "mau": "～にすぎない",
+                "khac": "Gần nghĩa, đi được cả với động từ."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～にすぎまい",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / V (thể thường) + にすぎまい",
+              "N / Aな + である + にすぎまい"
+            ],
+            "y_nghia": "Chắc chỉ là...",
+            "cach_dung": [
+              "にすぎない kết hợp với suy đoán phủ định まい."
+            ],
+            "vi_du": [
+              {
+                "cau": "それは一時的な流行にすぎまい。",
+                "furigana": "それは{一時的|いちじてき}な{流行|りゅうこう}にすぎまい。",
+                "to_dam": "にすぎまい",
+                "ban_dich": "Đó chắc chỉ là trào lưu nhất thời."
+              },
+              {
+                "cau": "彼の話は噂を聞いたにすぎまい。",
+                "furigana": "{彼|かれ}の{話|はなし}は{噂|うわさ}を{聞|き}いたにすぎまい。",
+                "to_dam": "にすぎまい",
+                "ban_dich": "Chuyện anh ta kể chắc chỉ là nghe đồn."
+              },
+              {
+                "cau": "反対する人は少数にすぎまい。",
+                "furigana": "{反対|はんたい}する{人|ひと}は{少数|しょうすう}にすぎまい。",
+                "to_dam": "にすぎまい",
+                "ban_dich": "Người phản đối chắc chỉ là số ít."
+              }
+            ],
+            "sac_thai": "Văn viết, cứng.",
+            "phan_biet": [
+              {
+                "mau": "～にすぎないだろう",
+                "khac": "Cách nói thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～次第だ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V (thể thường) + 次第だ",
+              "こういう / という + 次第だ"
+            ],
+            "y_nghia": "Sự tình là..., vì thế mà",
+            "cach_dung": [
+              "Giải thích đầu đuôi dẫn đến hành động, kết quả."
+            ],
+            "vi_du": [
+              {
+                "cau": "ぜひご協力いただきたく、お願いする次第です。",
+                "furigana": "ぜひご{協力|きょうりょく}いただきたく、お{願|ねが}いする{次第|しだい}です。",
+                "to_dam": "次第です",
+                "ban_dich": "Rất mong được hợp tác nên tôi xin kính đề nghị."
+              },
+              {
+                "cau": "以上のような事情で、延期した次第です。",
+                "furigana": "{以上|いじょう}のような{事情|じじょう}で、{延期|えんき}した{次第|しだい}です。",
+                "to_dam": "次第です",
+                "ban_dich": "Vì sự tình như trên, chúng tôi đã hoãn lại."
+              },
+              {
+                "cau": "とりあえずご報告する次第です。",
+                "furigana": "とりあえずご{報告|ほうこく}する{次第|しだい}です。",
+                "to_dam": "次第です",
+                "ban_dich": "Trước mắt tôi xin báo cáo như vậy."
+              }
+            ],
+            "sac_thai": "Rất trang trọng, công việc.",
+            "phan_biet": [
+              {
+                "mau": "N 次第だ",
+                "khac": "\"Tùy vào...\" (bài 5)."
+              },
+              {
+                "mau": "V ます + 次第",
+                "khac": "\"Ngay sau khi\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～にかかっている",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + にかかっている",
+              "～かどうか + にかかっている"
+            ],
+            "y_nghia": "Phụ thuộc vào..., quyết định bởi",
+            "cach_dung": [
+              "Thành bại được định đoạt bởi một yếu tố."
+            ],
+            "vi_du": [
+              {
+                "cau": "成功は君の努力にかかっている。",
+                "furigana": "{成功|せいこう}は{君|きみ}の{努力|どりょく}にかかっている。",
+                "to_dam": "にかかっている",
+                "ban_dich": "Thành công hay không nằm ở nỗ lực của em."
+              },
+              {
+                "cau": "会社の将来は新製品にかかっている。",
+                "furigana": "{会社|かいしゃ}の{将来|しょうらい}は{新製品|しんせいひん}にかかっている。",
+                "to_dam": "にかかっている",
+                "ban_dich": "Tương lai công ty trông vào sản phẩm mới."
+              },
+              {
+                "cau": "勝てるかどうかは、最後の五分にかかっている。",
+                "furigana": "{勝|か}てるかどうかは、{最後|さいご}の{五分|ごふん}にかかっている。",
+                "to_dam": "にかかっている",
+                "ban_dich": "Thắng được không là ở năm phút cuối."
+              }
+            ],
+            "sac_thai": "Nhấn mạnh tính quyết định.",
+            "phan_biet": [
+              {
+                "mau": "～次第だ",
+                "khac": "\"Tùy vào\", trung tính hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～に至る",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N / V る + に至る",
+              "V る + に至って / に至っては"
+            ],
+            "y_nghia": "Đi đến..., tới mức",
+            "cach_dung": [
+              "Sau một quá trình thì đi tới kết quả, thường lớn."
+            ],
+            "vi_du": [
+              {
+                "cau": "長い議論の末、合意に至った。",
+                "furigana": "{長|なが}い{議論|ぎろん}の{末|すえ}、{合意|ごうい}に{至|いた}った。",
+                "to_dam": "に至った",
+                "ban_dich": "Sau tranh luận dài, hai bên đi đến thỏa thuận."
+              },
+              {
+                "cau": "会社は倒産するに至った。",
+                "furigana": "{会社|かいしゃ}は{倒産|とうさん}するに{至|いた}った。",
+                "to_dam": "に至った",
+                "ban_dich": "Công ty đã đi đến chỗ phá sản."
+              },
+              {
+                "cau": "死者が出るに至って、対策が始まった。",
+                "furigana": "{死者|ししゃ}が{出|で}るに{至|いた}って、{対策|たいさく}が{始|はじ}まった。",
+                "to_dam": "に至って",
+                "ban_dich": "Đến khi có người chết mới bắt đầu có biện pháp."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～に至っては",
+                "khac": "Còn dùng để nêu ví dụ cực đoan: 弟に至っては..."
+              },
+              {
+                "mau": "～に至るまで",
+                "khac": "\"Cho đến tận\"."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～までには至らない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "N + (に)までは至らない",
+              "V る + までには至らない"
+            ],
+            "y_nghia": "Chưa đến mức...",
+            "cach_dung": [
+              "Có tiến triển nhưng chưa đạt tới mức đó."
+            ],
+            "vi_du": [
+              {
+                "cau": "景気は上向いたが、回復というまでには至らない。",
+                "furigana": "{景気|けいき}は{上向|うわむ}いたが、{回復|かいふく}というまでには{至|いた}らない。",
+                "to_dam": "までには至らない",
+                "ban_dich": "Kinh tế khá lên nhưng chưa thể gọi là hồi phục."
+              },
+              {
+                "cau": "けがはしたが、入院するまでには至らなかった。",
+                "furigana": "けがはしたが、{入院|にゅういん}するまでには{至|いた}らなかった。",
+                "to_dam": "までには至らなかった",
+                "ban_dich": "Có bị thương nhưng chưa đến mức nhập viện."
+              },
+              {
+                "cau": "話し合ったが、解決までには至らない。",
+                "furigana": "{話|はな}し{合|あ}ったが、{解決|かいけつ}までには{至|いた}らない。",
+                "to_dam": "までには至らない",
+                "ban_dich": "Đã bàn bạc nhưng chưa đi đến giải quyết."
+              }
+            ],
+            "sac_thai": "Khách quan.",
+            "phan_biet": [
+              {
+                "mau": "～ほどではない",
+                "khac": "Văn nói, so sánh mức độ."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～までになる",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V thể khả năng + までになる"
+            ],
+            "y_nghia": "Đến được mức...",
+            "cach_dung": [
+              "Sau nỗ lực, quá trình thì đạt tới mức đáng mừng."
+            ],
+            "vi_du": [
+              {
+                "cau": "日本語で冗談が言えるまでになった。",
+                "furigana": "{日本語|にほんご}で{冗談|じょうだん}が{言|い}えるまでになった。",
+                "to_dam": "までになった",
+                "ban_dich": "Tôi đã nói đùa được bằng tiếng Nhật."
+              },
+              {
+                "cau": "手術後、一人で歩けるまでになった。",
+                "furigana": "{手術後|しゅじゅつご}、{一人|ひとり}で{歩|ある}けるまでになった。",
+                "to_dam": "までになった",
+                "ban_dich": "Sau mổ, đã đi một mình được."
+              },
+              {
+                "cau": "小さな店が、全国で知られるまでになった。",
+                "furigana": "{小|ちい}さな{店|みせ}が、{全国|ぜんこく}で{知|し}られるまでになった。",
+                "to_dam": "までになった",
+                "ban_dich": "Quán nhỏ đã được cả nước biết đến."
+              }
+            ],
+            "sac_thai": "Cảm giác thành quả.",
+            "phan_biet": [
+              {
+                "mau": "～ようになる",
+                "khac": "Chỉ sự thay đổi, không nhấn công sức."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 16,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～始末だ",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + 始末だ",
+              "この / その / あの + 始末だ"
+            ],
+            "y_nghia": "Kết cục đến nông nỗi...",
+            "cach_dung": [
+              "Sau chuỗi việc xấu, dẫn đến kết quả tệ hơn."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼は借金を重ね、ついには家まで売る始末だ。",
+                "furigana": "{彼|かれ}は{借金|しゃっきん}を{重|かさ}ね、ついには{家|いえ}まで{売|う}る{始末|しまつ}だ。",
+                "to_dam": "始末だ",
+                "ban_dich": "Anh ta nợ chồng chất, cuối cùng đến mức phải bán cả nhà."
+              },
+              {
+                "cau": "弟は注意しても聞かず、逆に怒り出す始末だ。",
+                "furigana": "{弟|おとうと}は{注意|ちゅうい}しても{聞|き}かず、{逆|ぎゃく}に{怒|おこ}り{出|だ}す{始末|しまつ}だ。",
+                "to_dam": "始末だ",
+                "ban_dich": "Em tôi nhắc không nghe, lại còn nổi cáu."
+              },
+              {
+                "cau": "無理を続けて、この始末だ。",
+                "furigana": "{無理|むり}を{続|つづ}けて、この{始末|しまつ}だ。",
+                "to_dam": "始末だ",
+                "ban_dich": "Cứ cố quá, giờ ra nông nỗi này."
+              }
+            ],
+            "sac_thai": "Chê trách.",
+            "phan_biet": [
+              {
+                "mau": "～あげく",
+                "khac": "Đứng giữa câu, theo sau là kết quả."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～ばかりだ",
+          "ghi_chu_ten": "sẵn sàng",
+          "chi_tiet": {
+            "cau_truc": [
+              "V る + ばかりだ",
+              "V る + ばかりになっている"
+            ],
+            "y_nghia": "Đã sẵn sàng, chỉ còn...",
+            "cach_dung": [
+              "Mọi thứ chuẩn bị xong, chỉ chờ làm bước cuối."
+            ],
+            "vi_du": [
+              {
+                "cau": "料理はできたので、あとは食べるばかりだ。",
+                "furigana": "{料理|りょうり}はできたので、あとは{食|た}べるばかりだ。",
+                "to_dam": "ばかりだ",
+                "ban_dich": "Món ăn xong rồi, chỉ còn ăn thôi."
+              },
+              {
+                "cau": "荷物も詰めて、出発するばかりになっている。",
+                "furigana": "{荷物|にもつ}も{詰|つ}めて、{出発|しゅっぱつ}するばかりになっている。",
+                "to_dam": "ばかりになっている",
+                "ban_dich": "Hành lý đã xếp, sẵn sàng khởi hành."
+              },
+              {
+                "cau": "原稿は完成し、印刷するばかりだ。",
+                "furigana": "{原稿|げんこう}は{完成|かんせい}し、{印刷|いんさつ}するばかりだ。",
+                "to_dam": "ばかりだ",
+                "ban_dich": "Bản thảo đã xong, chỉ còn đem in."
+              }
+            ],
+            "sac_thai": "Trạng thái chờ sẵn.",
+            "phan_biet": [
+              {
+                "mau": "～ばかりだ (xu hướng)",
+                "khac": "\"Ngày càng...\" theo hướng xấu: 悪くなるばかりだ."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～あげく（に）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V た + あげく（に）",
+              "N の + あげく（に）"
+            ],
+            "y_nghia": "Sau một hồi... rốt cuộc",
+            "cach_dung": [
+              "Sau quá trình vất vả, dài dòng thì kết quả thường không tốt."
+            ],
+            "vi_du": [
+              {
+                "cau": "さんざん悩んだあげく、進学をあきらめた。",
+                "furigana": "さんざん{悩|なや}んだあげく、{進学|しんがく}をあきらめた。",
+                "to_dam": "あげく",
+                "ban_dich": "Trăn trở mãi, rốt cuộc tôi bỏ ý định học lên."
+              },
+              {
+                "cau": "長時間待たされたあげくに、断られた。",
+                "furigana": "{長時間|ちょうじかん}{待|ま}たされたあげくに、{断|ことわ}られた。",
+                "to_dam": "あげくに",
+                "ban_dich": "Bị bắt chờ lâu, rốt cuộc lại bị từ chối."
+              },
+              {
+                "cau": "口論のあげく、二人は別れた。",
+                "furigana": "{口論|こうろん}のあげく、{二人|ふたり}は{別|わか}れた。",
+                "to_dam": "あげく",
+                "ban_dich": "Cãi vã một hồi, hai người chia tay."
+              }
+            ],
+            "sac_thai": "Tiêu cực, mệt mỏi.",
+            "phan_biet": [
+              {
+                "mau": "～末に",
+                "khac": "Trung tính, dùng cả cho kết quả tốt."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～末（に）",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V た + 末（に）",
+              "N の + 末（に）"
+            ],
+            "y_nghia": "Sau khi đã...",
+            "cach_dung": [
+              "Sau quá trình dài, cuối cùng có kết quả hoặc quyết định."
+            ],
+            "vi_du": [
+              {
+                "cau": "よく考えた末、帰国することにした。",
+                "furigana": "よく{考|かんが}えた{末|すえ}、{帰国|きこく}することにした。",
+                "to_dam": "末",
+                "ban_dich": "Suy nghĩ kỹ rồi, tôi quyết định về nước."
+              },
+              {
+                "cau": "苦労の末に、夢を実現した。",
+                "furigana": "{苦労|くろう}の{末|すえ}に、{夢|ゆめ}を{実現|じつげん}した。",
+                "to_dam": "末に",
+                "ban_dich": "Sau bao gian khổ, anh ấy đã thực hiện ước mơ."
+              },
+              {
+                "cau": "延長戦の末、勝利した。",
+                "furigana": "{延長戦|えんちょうせん}の{末|すえ}、{勝利|しょうり}した。",
+                "to_dam": "末",
+                "ban_dich": "Sau hiệp phụ, đội đã thắng."
+              }
+            ],
+            "sac_thai": "Văn viết.",
+            "phan_biet": [
+              {
+                "mau": "～あげく",
+                "khac": "Thiên về kết quả xấu."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～あまり",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V た + あまり",
+              "Aな な / N の + あまり",
+              "あまりの + N + に"
+            ],
+            "y_nghia": "Vì quá... nên",
+            "cach_dung": [
+              "Cảm xúc, mức độ quá lớn dẫn đến kết quả không bình thường."
+            ],
+            "vi_du": [
+              {
+                "cau": "緊張のあまり、声が出なかった。",
+                "furigana": "{緊張|きんちょう}のあまり、{声|こえ}が{出|で}なかった。",
+                "to_dam": "あまり",
+                "ban_dich": "Vì quá căng thẳng nên không nói ra tiếng."
+              },
+              {
+                "cau": "心配するあまり、何度も電話してしまった。",
+                "furigana": "{心配|しんぱい}するあまり、{何度|なんど}も{電話|でんわ}してしまった。",
+                "to_dam": "あまり",
+                "ban_dich": "Vì lo quá mà tôi gọi điện hết lần này đến lần khác."
+              },
+              {
+                "cau": "あまりの暑さに、倒れる人も出た。",
+                "furigana": "あまりの{暑|あつ}さに、{倒|たお}れる{人|ひと}も{出|で}た。",
+                "to_dam": "あまりの",
+                "ban_dich": "Nóng quá đến mức có người ngất."
+              }
+            ],
+            "sac_thai": "Vế sau không dùng ý chí, mệnh lệnh.",
+            "phan_biet": [
+              {
+                "mau": "～すぎて",
+                "khac": "Cách nói thông thường."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～たら～たで",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V たら + V た + で",
+              "Aい かったら + Aい かった + で",
+              "Aな なら + Aな な + で"
+            ],
+            "y_nghia": "Nếu... thì lại (có chuyện khác)",
+            "cach_dung": [
+              "Kể cả khi điều đó xảy ra thì vẫn có vấn đề hoặc cách xử lý khác. Lặp cùng một từ."
+            ],
+            "vi_du": [
+              {
+                "cau": "暇なら暇で、することがなくて困る。",
+                "furigana": "{暇|ひま}なら{暇|ひま}で、することがなくて{困|こま}る。",
+                "to_dam": "なら",
+                "ban_dich": "Rảnh thì rảnh, lại khổ vì không có gì làm."
+              },
+              {
+                "cau": "合格したらしたで、学費が心配だ。",
+                "furigana": "{合格|ごうかく}したらしたで、{学費|がくひ}が{心配|しんぱい}だ。",
+                "to_dam": "したらしたで",
+                "ban_dich": "Đỗ rồi thì lại lo học phí."
+              },
+              {
+                "cau": "雨が降ったら降ったで、家で楽しめばいい。",
+                "furigana": "{雨|あめ}が{降|ふ}ったら{降|ふ}ったで、{家|いえ}で{楽|たの}しめばいい。",
+                "to_dam": "ったら",
+                "ban_dich": "Mưa thì mưa, cứ vui ở nhà là được."
+              }
+            ],
+            "sac_thai": "Văn nói.",
+            "phan_biet": [
+              {
+                "mau": "～ば～で",
+                "khac": "Cùng nghĩa: なければないで."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～たはいいが",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V た + はいいが",
+              "V た + はいいものの"
+            ],
+            "y_nghia": "... thì tốt đấy, nhưng",
+            "cach_dung": [
+              "Làm được việc đó rồi nhưng phát sinh rắc rối."
+            ],
+            "vi_du": [
+              {
+                "cau": "新しいパソコンを買ったはいいが、使い方が分からない。",
+                "furigana": "{新|あたら}しいパソコンを{買|か}ったはいいが、{使|つか}い{方|かた}が{分|わ}からない。",
+                "to_dam": "はいいが",
+                "ban_dich": "Mua máy tính mới thì hay, nhưng không biết dùng."
+              },
+              {
+                "cau": "家を出たはいいが、財布を忘れた。",
+                "furigana": "{家|いえ}を{出|で}たはいいが、{財布|さいふ}を{忘|わす}れた。",
+                "to_dam": "はいいが",
+                "ban_dich": "Ra khỏi nhà rồi mới thấy quên ví."
+              },
+              {
+                "cau": "引き受けたはいいものの、時間がない。",
+                "furigana": "{引|ひ}き{受|う}けたはいいものの、{時間|じかん}がない。",
+                "to_dam": "はいいものの",
+                "ban_dich": "Nhận lời thì được, nhưng không có thời gian."
+              }
+            ],
+            "sac_thai": "Than phiền, tự giễu.",
+            "phan_biet": [
+              {
+                "mau": "～ものの",
+                "khac": "Trang trọng và trung tính hơn (bài 7)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 17,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～たいところだが",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + たいところだが",
+              "V てほしいところだが"
+            ],
+            "y_nghia": "Rất muốn..., nhưng",
+            "cach_dung": [
+              "Nêu mong muốn rồi cho biết hoàn cảnh không cho phép. Hay dùng để từ chối khéo."
+            ],
+            "vi_du": [
+              {
+                "cau": "ぜひ参加したいところですが、先約があります。",
+                "furigana": "ぜひ{参加|さんか}したいところですが、{先約|せんやく}があります。",
+                "to_dam": "たいところです",
+                "ban_dich": "Rất muốn tham gia nhưng tôi đã có hẹn."
+              },
+              {
+                "cau": "今すぐ帰りたいところだが、まだ仕事がある。",
+                "furigana": "{今|いま}すぐ{帰|かえ}りたいところだが、まだ{仕事|しごと}がある。",
+                "to_dam": "たいところだが",
+                "ban_dich": "Muốn về ngay nhưng còn việc."
+              },
+              {
+                "cau": "詳しく説明したいところだが、時間がない。",
+                "furigana": "{詳|くわ}しく{説明|せつめい}したいところだが、{時間|じかん}がない。",
+                "to_dam": "たいところだが",
+                "ban_dich": "Muốn giải thích kỹ nhưng không có thời gian."
+              }
+            ],
+            "sac_thai": "Lịch sự.",
+            "phan_biet": [
+              {
+                "mau": "～たいのはやまやまだが",
+                "khac": "Nhấn mạnh mong muốn hơn nữa."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～ところを",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V ている / Aい + ところを",
+              "N の + ところを"
+            ],
+            "y_nghia": "Đúng lúc đang... (mà)",
+            "cach_dung": [
+              "Dùng mở đầu lời cảm ơn, xin lỗi, nhờ vả.",
+              "Cũng dùng cho việc bị bắt gặp: 寝ているところを起こされた."
+            ],
+            "vi_du": [
+              {
+                "cau": "お忙しいところを、ありがとうございます。",
+                "furigana": "お{忙|いそが}しいところを、ありがとうございます。",
+                "to_dam": "ところを",
+                "ban_dich": "Cảm ơn anh đã dành thời gian lúc bận rộn."
+              },
+              {
+                "cau": "お休みのところを失礼します。",
+                "furigana": "お{休|やす}みのところを{失礼|しつれい}します。",
+                "to_dam": "ところを",
+                "ban_dich": "Xin lỗi vì làm phiền lúc anh đang nghỉ."
+              },
+              {
+                "cau": "サボっているところを先生に見られた。",
+                "furigana": "サボっているところを{先生|せんせい}に{見|み}られた。",
+                "to_dam": "ところを",
+                "ban_dich": "Đang trốn việc thì bị thầy bắt gặp."
+              }
+            ],
+            "sac_thai": "Lịch sự trong lời chào hỏi.",
+            "phan_biet": [
+              {
+                "mau": "～ところに",
+                "khac": "Đúng lúc đó có việc khác xen đến."
+              },
+              {
+                "mau": "～べきところを",
+                "khac": "\"Đáng lẽ phải...\" (bài 13)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～ところだった",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V ない + ところだった"
+            ],
+            "y_nghia": "Suýt nữa thì",
+            "cach_dung": [
+              "Điều (thường là xấu) suýt xảy ra nhưng đã không xảy ra."
+            ],
+            "vi_du": [
+              {
+                "cau": "もう少しで車にひかれるところだった。",
+                "furigana": "もう{少|すこ}しで{車|くるま}にひかれるところだった。",
+                "to_dam": "ところだった",
+                "ban_dich": "Suýt nữa thì bị xe đâm."
+              },
+              {
+                "cau": "危なく約束を忘れるところだった。",
+                "furigana": "{危|あぶ}なく{約束|やくそく}を{忘|わす}れるところだった。",
+                "to_dam": "ところだった",
+                "ban_dich": "Suýt nữa quên hẹn."
+              },
+              {
+                "cau": "君がいなければ、大失敗するところだった。",
+                "furigana": "{君|きみ}がいなければ、{大失敗|だいしっぱい}するところだった。",
+                "to_dam": "ところだった",
+                "ban_dich": "Không có cậu thì tôi đã thất bại lớn."
+              }
+            ],
+            "sac_thai": "Thường đi với もう少しで, 危うく.",
+            "phan_biet": [
+              {
+                "mau": "～たところだった",
+                "khac": "\"Vừa mới xong\", nghĩa khác."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～ようによっては",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + ようによっては"
+            ],
+            "y_nghia": "Tùy cách...",
+            "cach_dung": [
+              "Cách nhìn, cách làm khác nhau thì đánh giá khác nhau."
+            ],
+            "vi_du": [
+              {
+                "cau": "欠点も、考えようによっては長所になる。",
+                "furigana": "{欠点|けってん}も、{考|かんが}えようによっては{長所|ちょうしょ}になる。",
+                "to_dam": "ようによっては",
+                "ban_dich": "Khuyết điểm tùy cách nghĩ cũng thành ưu điểm."
+              },
+              {
+                "cau": "この道具は使いようによっては危険だ。",
+                "furigana": "この{道具|どうぐ}は{使|つか}いようによっては{危険|きけん}だ。",
+                "to_dam": "ようによっては",
+                "ban_dich": "Dụng cụ này tùy cách dùng có thể nguy hiểm."
+              },
+              {
+                "cau": "その言葉は、取りようによっては失礼に聞こえる。",
+                "furigana": "その{言葉|ことば}は、{取|と}りようによっては{失礼|しつれい}に{聞|き}こえる。",
+                "to_dam": "ようによっては",
+                "ban_dich": "Lời đó tùy cách hiểu nghe có thể vô lễ."
+              }
+            ],
+            "sac_thai": "Cụm hay gặp: 考えよう・見よう・使いよう・取りよう.",
+            "phan_biet": [
+              {
+                "mau": "～次第で",
+                "khac": "Đi sau danh từ (bài 5)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～得る/～得ない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + 得る（うる / える）",
+              "V ます bỏ ます + 得ない（えない）"
+            ],
+            "y_nghia": "Có thể... / Không thể nào...",
+            "cach_dung": [
+              "Nói về khả năng xảy ra, không phải năng lực cá nhân."
+            ],
+            "vi_du": [
+              {
+                "cau": "それは誰にでも起こり得ることだ。",
+                "furigana": "それは{誰|だれ}にでも{起|お}こり{得|う}ることだ。",
+                "to_dam": "得る",
+                "ban_dich": "Đó là chuyện có thể xảy ra với bất kỳ ai."
+              },
+              {
+                "cau": "彼がそんなことをするなんて、あり得ない。",
+                "furigana": "{彼|かれ}がそんなことをするなんて、あり{得|え}ない。",
+                "to_dam": "得ない",
+                "ban_dich": "Anh ấy làm chuyện đó thì không thể nào."
+              },
+              {
+                "cau": "考え得る方法はすべて試した。",
+                "furigana": "{考|かんが}え{得|う}る{方法|ほうほう}はすべて{試|ため}した。",
+                "to_dam": "得る",
+                "ban_dich": "Mọi cách nghĩ ra được đều đã thử."
+              }
+            ],
+            "sac_thai": "Thể từ điển đọc うる hoặc える; ます形, た形, ない形 đọc え.",
+            "phan_biet": [
+              {
+                "mau": "Thể khả năng",
+                "khac": "Chỉ năng lực: 泳げる. Không nói 泳ぎ得る theo nghĩa biết bơi."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～がたい",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + がたい"
+            ],
+            "y_nghia": "Khó mà...",
+            "cach_dung": [
+              "Về tâm lý khó làm, khó chấp nhận."
+            ],
+            "vi_du": [
+              {
+                "cau": "彼の話は信じがたい。",
+                "furigana": "{彼|かれ}の{話|はなし}は{信|しん}じがたい。",
+                "to_dam": "がたい",
+                "ban_dich": "Chuyện anh ta kể thật khó tin."
+              },
+              {
+                "cau": "それは許しがたい行為だ。",
+                "furigana": "それは{許|ゆる}しがたい{行為|こうい}だ。",
+                "to_dam": "がたい",
+                "ban_dich": "Đó là hành vi khó tha thứ."
+              },
+              {
+                "cau": "忘れがたい思い出ができた。",
+                "furigana": "{忘|わす}れがたい{思|おも}い{出|で}ができた。",
+                "to_dam": "がたい",
+                "ban_dich": "Tôi có được kỷ niệm khó quên."
+              }
+            ],
+            "sac_thai": "Cụm cố định: 信じ・理解し・許し・忘れ.",
+            "phan_biet": [
+              {
+                "mau": "～にくい",
+                "khac": "Khó về thao tác, tính chất vật lý."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～かねる",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + かねる"
+            ],
+            "y_nghia": "Khó có thể..., không thể",
+            "cach_dung": [
+              "Vì lập trường, hoàn cảnh nên không làm được. Dùng để từ chối lịch sự."
+            ],
+            "vi_du": [
+              {
+                "cau": "その件についてはお答えしかねます。",
+                "furigana": "その{件|けん}についてはお{答|こた}えしかねます。",
+                "to_dam": "かねます",
+                "ban_dich": "Về việc đó tôi xin phép không trả lời được."
+              },
+              {
+                "cau": "ご希望には添いかねます。",
+                "furigana": "ご{希望|きぼう}には{添|そ}いかねます。",
+                "to_dam": "かねます",
+                "ban_dich": "Chúng tôi khó đáp ứng nguyện vọng của quý khách."
+              },
+              {
+                "cau": "彼の意見には賛成しかねる。",
+                "furigana": "{彼|かれ}の{意見|いけん}には{賛成|さんせい}しかねる。",
+                "to_dam": "かねる",
+                "ban_dich": "Tôi khó tán thành ý kiến của anh ấy."
+              }
+            ],
+            "sac_thai": "Trang trọng, hay dùng trong dịch vụ.",
+            "phan_biet": [
+              {
+                "mau": "～かねない",
+                "khac": "Nghĩa khác: \"có nguy cơ\" (bài 6)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "bai": 18,
+      "so_mau": 7,
+      "mau_ngu_phap": [
+        {
+          "stt": 1,
+          "mau": "～おそれがある",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V ない + おそれがある",
+              "N の + おそれがある"
+            ],
+            "y_nghia": "E rằng..., có nguy cơ",
+            "cach_dung": [
+              "Khả năng xảy ra điều xấu."
+            ],
+            "vi_du": [
+              {
+                "cau": "大雨で川があふれるおそれがある。",
+                "furigana": "{大雨|おおあめ}で{川|かわ}があふれるおそれがある。",
+                "to_dam": "おそれがある",
+                "ban_dich": "Mưa lớn có nguy cơ làm sông tràn."
+              },
+              {
+                "cau": "津波のおそれがあります。",
+                "furigana": "{津波|つなみ}のおそれがあります。",
+                "to_dam": "おそれがあります",
+                "ban_dich": "Có nguy cơ sóng thần."
+              },
+              {
+                "cau": "このままでは間に合わないおそれがある。",
+                "furigana": "このままでは{間|ま}に{合|あ}わないおそれがある。",
+                "to_dam": "おそれがある",
+                "ban_dich": "Cứ thế này e là không kịp."
+              }
+            ],
+            "sac_thai": "Tin tức, thông báo.",
+            "phan_biet": [
+              {
+                "mau": "～かねない",
+                "khac": "Thường gắn với nguyên nhân cụ thể gây hậu quả (bài 6)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 2,
+          "mau": "～そうにない/～そうもない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + そうにない / そうもない"
+            ],
+            "y_nghia": "Khó có vẻ..., chắc không",
+            "cach_dung": [
+              "Phán đoán khả năng xảy ra rất thấp."
+            ],
+            "vi_du": [
+              {
+                "cau": "この雨はやみそうにない。",
+                "furigana": "この{雨|あめ}はやみそうにない。",
+                "to_dam": "そうにない",
+                "ban_dich": "Mưa này có vẻ chưa tạnh được."
+              },
+              {
+                "cau": "仕事が多くて、今日は帰れそうもない。",
+                "furigana": "{仕事|しごと}が{多|おお}くて、{今日|きょう}は{帰|かえ}れそうもない。",
+                "to_dam": "そうもない",
+                "ban_dich": "Việc nhiều quá, hôm nay chắc không về được."
+              },
+              {
+                "cau": "彼は簡単にはあきらめそうにない。",
+                "furigana": "{彼|かれ}は{簡単|かんたん}にはあきらめそうにない。",
+                "to_dam": "そうにない",
+                "ban_dich": "Anh ấy có vẻ không dễ bỏ cuộc."
+              }
+            ],
+            "sac_thai": "「そうもない」 nhấn mạnh hơn một chút.",
+            "phan_biet": [
+              {
+                "mau": "～なさそうだ",
+                "khac": "\"Có vẻ không...\", nhận xét trạng thái."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 3,
+          "mau": "～っこない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ます bỏ ます + っこない"
+            ],
+            "y_nghia": "Tuyệt đối không thể",
+            "cach_dung": [
+              "Phủ định mạnh khả năng, trong văn nói thân mật."
+            ],
+            "vi_du": [
+              {
+                "cau": "こんな難しい問題、解けっこない。",
+                "furigana": "こんな{難|むずか}しい{問題|もんだい}、{解|と}けっこない。",
+                "to_dam": "っこない",
+                "ban_dich": "Bài khó thế này giải sao nổi."
+              },
+              {
+                "cau": "一日で全部覚えられっこないよ。",
+                "furigana": "{一日|いちにち}で{全部|ぜんぶ}{覚|おぼ}えられっこないよ。",
+                "to_dam": "っこない",
+                "ban_dich": "Một ngày nhớ hết sao được."
+              },
+              {
+                "cau": "親に言っても、分かりっこない。",
+                "furigana": "{親|おや}に{言|い}っても、{分|わ}かりっこない。",
+                "to_dam": "っこない",
+                "ban_dich": "Có nói bố mẹ cũng chẳng hiểu đâu."
+              }
+            ],
+            "sac_thai": "Suồng sã.",
+            "phan_biet": [
+              {
+                "mau": "～はずがない",
+                "khac": "Trung tính hơn."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 4,
+          "mau": "～ないことには",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ない + ことには + phủ định",
+              "Aい くない / Aな・N でない + ことには"
+            ],
+            "y_nghia": "Nếu không... thì không thể",
+            "cach_dung": [
+              "Vế trước là điều kiện cần."
+            ],
+            "vi_du": [
+              {
+                "cau": "実物を見ないことには、何とも言えない。",
+                "furigana": "{実物|じつぶつ}を{見|み}ないことには、{何|なん}とも{言|い}えない。",
+                "to_dam": "ないことには",
+                "ban_dich": "Chưa xem vật thật thì không nói được gì."
+              },
+              {
+                "cau": "体が丈夫でないことには、この仕事は続かない。",
+                "furigana": "{体|からだ}が{丈夫|じょうぶ}でないことには、この{仕事|しごと}は{続|つづ}かない。",
+                "to_dam": "ないことには",
+                "ban_dich": "Không khỏe thì không theo nổi việc này."
+              },
+              {
+                "cau": "社長が来ないことには、会議が始められない。",
+                "furigana": "{社長|しゃちょう}が{来|こ}ないことには、{会議|かいぎ}が{始|はじ}められない。",
+                "to_dam": "ないことには",
+                "ban_dich": "Giám đốc chưa đến thì không họp được."
+              }
+            ],
+            "sac_thai": "Văn nói và viết.",
+            "phan_biet": [
+              {
+                "mau": "N なくして",
+                "khac": "Đi sau danh từ, trang trọng (bài 3)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 5,
+          "mau": "～ないものか",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V ない + ものか",
+              "V ない + ものだろうか"
+            ],
+            "y_nghia": "Không có cách nào... sao",
+            "cach_dung": [
+              "Mong mỏi mạnh mẽ thực hiện điều khó."
+            ],
+            "vi_du": [
+              {
+                "cau": "この渋滞は、何とかならないものか。",
+                "furigana": "この{渋滞|じゅうたい}は、{何|なん}とかならないものか。",
+                "to_dam": "ないものか",
+                "ban_dich": "Tắc đường này không có cách gì sao."
+              },
+              {
+                "cau": "もっと早くできないものだろうか。",
+                "furigana": "もっと{早|はや}くできないものだろうか。",
+                "to_dam": "ないものだろうか",
+                "ban_dich": "Liệu không thể làm nhanh hơn sao."
+              },
+              {
+                "cau": "平和に解決できないものか。",
+                "furigana": "{平和|へいわ}に{解決|かいけつ}できないものか。",
+                "to_dam": "ないものか",
+                "ban_dich": "Không thể giải quyết trong hòa bình sao."
+              }
+            ],
+            "sac_thai": "Đi với 何とか, どうにか.",
+            "phan_biet": [
+              {
+                "mau": "V る + ものか",
+                "khac": "Phủ định mạnh (bài 13)."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 6,
+          "mau": "～反面",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V / Aい (thể thường) + 反面",
+              "Aな な / N である + 反面"
+            ],
+            "y_nghia": "Mặt khác..., trái lại",
+            "cach_dung": [
+              "Một sự vật có hai mặt đối lập."
+            ],
+            "vi_du": [
+              {
+                "cau": "都会は便利な反面、ストレスも多い。",
+                "furigana": "{都会|とかい}は{便利|べんり}な{反面|はんめん}、ストレスも{多|おお}い。",
+                "to_dam": "反面",
+                "ban_dich": "Thành phố tiện lợi nhưng mặt khác cũng nhiều áp lực."
+              },
+              {
+                "cau": "この薬はよく効く反面、眠くなる。",
+                "furigana": "この{薬|くすり}はよく{効|き}く{反面|はんめん}、{眠|ねむ}くなる。",
+                "to_dam": "反面",
+                "ban_dich": "Thuốc này hiệu nghiệm nhưng gây buồn ngủ."
+              },
+              {
+                "cau": "彼は厳しい反面、優しいところもある。",
+                "furigana": "{彼|かれ}は{厳|きび}しい{反面|はんめん}、{優|やさ}しいところもある。",
+                "to_dam": "反面",
+                "ban_dich": "Anh ấy nghiêm khắc nhưng cũng có mặt hiền."
+              }
+            ],
+            "sac_thai": "So sánh khách quan.",
+            "phan_biet": [
+              {
+                "mau": "～一方（で）",
+                "khac": "Đối chiếu được cả hai đối tượng khác nhau."
+              }
+            ]
+          }
+        },
+        {
+          "stt": 7,
+          "mau": "～に越したことはない",
+          "ghi_chu_ten": null,
+          "chi_tiet": {
+            "cau_truc": [
+              "V る / V ない + に越したことはない",
+              "Aい / Aな (である) / N (である) + に越したことはない"
+            ],
+            "y_nghia": "Không gì bằng, ... thì vẫn hơn",
+            "cach_dung": [
+              "Theo lẽ thường thì như thế là tốt nhất."
+            ],
+            "vi_du": [
+              {
+                "cau": "お金はあるに越したことはない。",
+                "furigana": "お{金|かね}はあるに{越|こ}したことはない。",
+                "to_dam": "に越したことはない",
+                "ban_dich": "Có tiền thì vẫn hơn."
+              },
+              {
+                "cau": "用心するに越したことはない。",
+                "furigana": "{用心|ようじん}するに{越|こ}したことはない。",
+                "to_dam": "に越したことはない",
+                "ban_dich": "Cẩn thận thì vẫn hơn cả."
+              },
+              {
+                "cau": "値段は安いに越したことはない。",
+                "furigana": "{値段|ねだん}は{安|やす}いに{越|こ}したことはない。",
+                "to_dam": "に越したことはない",
+                "ban_dich": "Giá rẻ thì tốt nhất."
+              }
+            ],
+            "sac_thai": "Khuyên nhủ.",
+            "phan_biet": [
+              {
+                "mau": "～ほうがいい",
+                "khac": "Lời khuyên trực tiếp."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "tong_so_mau": 126
+}

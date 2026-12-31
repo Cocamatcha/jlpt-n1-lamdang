@@ -26,10 +26,17 @@
     guideLevel: 0,        // 0 = full guide + dot, 1 = dot only, 2 = hidden (recall)
     compareOn: false,
     penOnly: false,
+    penType: 'scriptpad', // 'scriptpad' (Mực Đen PencilKit) | 'calligraphy' (Thư pháp hiện đại) | 'fountain' | 'brush' | 'pencil'
+    penSize: 1.0,         // 0.72 (Mảnh) | 1.0 (Vừa) | 1.35 (Đậm)
+    stabilizer: 1,        // 0 (Tắt) | 1 (Vừa - Mặc định) | 2 (Mượt cao)
+    inkColor: 'auto',     // 'auto' | '#8B1E24' (Đỏ rượu CollaNote) | '#111827' | '#1D4ED8' | '#B91C1C'
     autoSpeak: true,
     soundFx: true,
     searchQuery: '',
     customItem: null,     // when user types any arbitrary Japanese word to practice
+    customDeckItems: null,
+    customDeckTitle: '',
+    returnRoute: '',
     items: [],
     index: 0,
     boxes: []
@@ -161,11 +168,14 @@
         { val: 'bjt_keigo', label: '3. Kính ngữ & Đệm thoại BJT' }
       ];
     }
+    const qLen = (typeof window.getWritingQueue === 'function') ? window.getWritingQueue().length : 0;
     const list = [
+      { val: 'queue', label: `0. 📌 Danh sách chờ luyện viết (${qLen})` },
+      ...(state.customDeckItems && state.customDeckItems.length ? [{ val: 'custom_deck', label: `★ ${state.customDeckTitle || 'Bộ đang chọn'} (${state.customDeckItems.length})` }] : []),
       { val: 'kanji31', label: '1. Chữ Hán (31 bài)' },
       { val: 'vocab31', label: '2. Từ vựng (31 bài)' }
     ];
-    if (typeof getN3ReviewData === 'function') list.push({ val: 'n3rev', label: '3. Tổng ôn N3 (Kanji & Từ vựng)' });
+    if (typeof getN3ReviewListData === 'function') list.push({ val: 'n3rev', label: '3. Tổng ôn N3 (Kanji & Từ vựng)' });
     if (typeof ensureSec2ClassData === 'function' || (window.sec2ClassCache && window.sec2ClassCache.junbi_vocab)) {
       list.push({ val: 'junbi_vocab', label: '4. 2.1 Junbi Từ vựng (930 từ)' });
     }
@@ -194,7 +204,36 @@
 
   function loadAllItemsForSource(src, les) {
     const out = [];
-    if (src === 'kanji31' && typeof store !== 'undefined' && store.kanji31) {
+    if (src === 'queue') {
+      const qList = (typeof window.getWritingQueue === 'function') ? window.getWritingQueue() : [];
+      qList.forEach((it) => {
+        out.push({
+          id: it.id,
+          jp: it.jp || '',
+          reading: it.reading || '',
+          kanaOnly: (it.reading || '').split(/[・、,\/\s]+/)[0] || '',
+          hv: it.hv || '',
+          meaning: it.meaning || '',
+          example: it.example || '',
+          extra: '',
+          tag: `📌 Chờ viết • ${it.source || 'Đã lưu'}`
+        });
+      });
+    } else if (src === 'custom_deck' && Array.isArray(state.customDeckItems)) {
+      state.customDeckItems.forEach((it, i) => {
+        out.push({
+          id: it.id || `cd_${i}`,
+          jp: it.jp || it.kanji || '',
+          reading: it.reading || '',
+          kanaOnly: (it.reading || '').split(/[・、,\/\s]+/)[0] || '',
+          hv: it.hv || '',
+          meaning: it.meaning || '',
+          example: it.example || '',
+          extra: '',
+          tag: state.customDeckTitle || 'Bộ đang chọn'
+        });
+      });
+    } else if (src === 'kanji31' && typeof store !== 'undefined' && store.kanji31) {
       const keys = les === 'ALL' ? Object.keys(store.kanji31) : [les];
       keys.forEach((k) => {
         (store.kanji31[k] || []).forEach((it) => {
@@ -234,8 +273,8 @@
           });
         });
       });
-    } else if (src === 'n3rev' && typeof getN3ReviewData === 'function') {
-      const n3 = getN3ReviewData();
+    } else if (src === 'n3rev' && typeof getN3ReviewListData === 'function') {
+      const n3 = getN3ReviewListData();
       if (les === 'ALL' || les === 'kanji') {
         (n3?.kanji || []).forEach((it) => {
           out.push({
@@ -459,52 +498,94 @@
     ctx.clearRect(0, 0, size, size);
 
     const dark = isDark();
-    const completedColor = dark ? '#F5A97F' : '#2B4218';
-    const activeColor = dark ? '#FFFFFF' : '#D97706';
+    const inkMap = {
+      auto: dark ? '#F8FAFC' : '#111111',
+      '#8B1E24': dark ? '#FCA5A5' : '#8B1E24',
+      '#111827': dark ? '#F3F4F6' : '#111827',
+      '#1D4ED8': dark ? '#60A5FA' : '#1D4ED8',
+      '#B91C1C': dark ? '#F87171' : '#B91C1C'
+    };
+    const completedColor = inkMap[state.inkColor] || inkMap.auto;
+    const activeColor = state.penType === 'pencil'
+      ? (dark ? '#E5E7EB' : '#374151')
+      : completedColor;
 
-    const drawStroke = (pts, color) => {
+    // Dựng dải mực liền mạch (Filled Variable-Width Ribbon — chuẩn Apple PencilKit / perfect-freehand)
+    // Không dùng ctx.stroke() từng đoạn rời nên tuyệt đối không có khớp nối gồ ghề hay răng cưa!
+    const drawFilledRibbon = (pts, color, sType) => {
       if (!pts || pts.length === 0) return;
-      ctx.lineCap = 'round';
-      ctx.lineJoin = 'round';
-      ctx.strokeStyle = color;
+      ctx.save();
       ctx.fillStyle = color;
+      ctx.globalAlpha = sType === 'pencil' ? 0.74 : 1.0;
 
       if (pts.length === 1) {
         ctx.beginPath();
-        ctx.arc(pts[0].x, pts[0].y, pts[0].w / 2, 0, Math.PI * 2);
+        ctx.arc(pts[0].x, pts[0].y, Math.max(1.4, pts[0].w / 2), 0, Math.PI * 2);
         ctx.fill();
+        ctx.restore();
         return;
       }
 
-      for (let i = 1; i < pts.length; i++) {
-        const p0 = pts[i - 1];
-        const p1 = pts[i];
-        const midX = (p0.x + p1.x) / 2;
-        const midY = (p0.y + p1.y) / 2;
-        ctx.beginPath();
-        ctx.lineWidth = (p0.w + p1.w) / 2;
-        if (i === 1) {
-          ctx.moveTo(p0.x, p0.y);
-          ctx.lineTo(midX, midY);
-        } else {
-          const prevMidX = (pts[i - 2].x + p0.x) / 2;
-          const prevMidY = (pts[i - 2].y + p0.y) / 2;
-          ctx.moveTo(prevMidX, prevMidY);
-          ctx.quadraticCurveTo(p0.x, p0.y, midX, midY);
-        }
-        ctx.stroke();
+      const leftPts = [];
+      const rightPts = [];
+      for (let i = 0; i < pts.length; i++) {
+        const prev = pts[Math.max(0, i - 1)];
+        const next = pts[Math.min(pts.length - 1, i + 1)];
+        const tx = next.x - prev.x;
+        const ty = next.y - prev.y;
+        const len = Math.hypot(tx, ty) || 1;
+        // Vector pháp tuyến vuông góc với hướng nét
+        const nx = -ty / len;
+        const ny = tx / len;
+        const r = Math.max(0.75, (pts[i].w || 4) / 2);
+        leftPts.push({ x: pts[i].x + nx * r, y: pts[i].y + ny * r });
+        rightPts.push({ x: pts[i].x - nx * r, y: pts[i].y - ny * r });
       }
-      const last = pts[pts.length - 1];
-      const prev = pts[pts.length - 2];
+
       ctx.beginPath();
-      ctx.lineWidth = last.w;
-      ctx.moveTo((prev.x + last.x) / 2, (prev.y + last.y) / 2);
-      ctx.lineTo(last.x, last.y);
-      ctx.stroke();
+      ctx.moveTo(leftPts[0].x, leftPts[0].y);
+      for (let i = 1; i < leftPts.length - 1; i++) {
+        const mx = (leftPts[i].x + leftPts[i + 1].x) / 2;
+        const my = (leftPts[i].y + leftPts[i + 1].y) / 2;
+        ctx.quadraticCurveTo(leftPts[i].x, leftPts[i].y, mx, my);
+      }
+      ctx.lineTo(leftPts[leftPts.length - 1].x, leftPts[leftPts.length - 1].y);
+
+      // Bo tròn đầu cuối nét (round endcap)
+      const lastP = pts[pts.length - 1];
+      const lastL = leftPts[leftPts.length - 1];
+      const lastR = rightPts[rightPts.length - 1];
+      const endAng = Math.atan2(lastL.y - lastP.y, lastL.x - lastP.x);
+      ctx.arc(lastP.x, lastP.y, Math.max(0.75, (lastP.w || 4) / 2), endAng, endAng + Math.PI, true);
+
+      ctx.lineTo(rightPts[rightPts.length - 1].x, rightPts[rightPts.length - 1].y);
+      for (let i = rightPts.length - 2; i >= 1; i--) {
+        const mx = (rightPts[i].x + rightPts[i - 1].x) / 2;
+        const my = (rightPts[i].y + rightPts[i - 1].y) / 2;
+        ctx.quadraticCurveTo(rightPts[i].x, rightPts[i].y, mx, my);
+      }
+      ctx.lineTo(rightPts[0].x, rightPts[0].y);
+
+      // Bo tròn điểm đặt bút đầu tiên
+      const firstP = pts[0];
+      const firstR = rightPts[0];
+      const startAng = Math.atan2(firstR.y - firstP.y, firstR.x - firstP.x);
+      ctx.arc(firstP.x, firstP.y, Math.max(0.75, (firstP.w || 4) / 2), startAng, startAng + Math.PI, true);
+
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    };
+
+    const drawStroke = (strokeObj, color) => {
+      const pts = Array.isArray(strokeObj) ? strokeObj : strokeObj?.pts;
+      const sType = Array.isArray(strokeObj) ? state.penType : (strokeObj?.penType || state.penType);
+      const sColor = Array.isArray(strokeObj) ? color : (strokeObj?.color || color);
+      drawFilledRibbon(pts, sColor, sType);
     };
 
     box.strokes.forEach((s) => drawStroke(s, completedColor));
-    if (box.activeStroke) drawStroke(box.activeStroke, activeColor);
+    if (box.activeStroke) drawStroke({ pts: box.activeStroke, penType: state.penType, color: activeColor }, activeColor);
   }
 
   function updateGuideSvgOverlay(boxIdx) {
@@ -590,17 +671,106 @@
       return { x: e.clientX - rect.left, y: e.clientY - rect.top };
     };
 
-    const calcWidth = (e, prevPt, nowMs) => {
-      const baseW = Math.max(7, Math.min(13, (box.cssSize || 220) * 0.048));
-      if (e.pointerType === 'pen' && typeof e.pressure === 'number' && e.pressure > 0 && e.pressure !== 0.5) {
-        return Math.max(3.5, Math.min(baseW * 1.45, baseW * (0.45 + e.pressure * 1.15)));
+    const calcWidth = (e, prevPt, nowMs, curPos) => {
+      const sizeScale = Number(state.penSize) || 1.0;
+      const baseRaw = Math.max(6.2, Math.min(12.2, (box.cssSize || 220) * 0.044)) * sizeScale;
+      const pType = state.penType || 'scriptpad';
+
+      // 🖊️ ScriptPad / Apple PencilKit Pen: Nét đen sắc nét, đầu tròn chắc, thanh mảnh nhẹ theo tốc độ & lực nhấn
+      if (pType === 'scriptpad') {
+        const spBase = baseRaw * 0.84;
+        if (!prevPt) return Math.max(2.2, spBase * 0.92);
+        const dt = Math.max(4, nowMs - (prevPt.t || nowMs));
+        const vel = Math.hypot((e.clientX - prevPt.cx), (e.clientY - prevPt.cy)) / dt;
+        const hasPres = (e.pointerType === 'pen' && typeof e.pressure === 'number' && e.pressure > 0 && e.pressure !== 0.5);
+        const presF = hasPres ? (0.76 + e.pressure * 0.44) : 1.0;
+        const velF = Math.max(0.72, Math.min(1.08, 1.05 - vel * 0.16));
+        const target = Math.max(2.0, Math.min(spBase * 1.25, spBase * velF * presF));
+        return prevPt.w * 0.70 + target * 0.30;
       }
-      if (!prevPt) return baseW;
+
+      if (pType === 'ballpoint') {
+        return baseRaw * 0.78;
+      }
+      if (pType === 'pencil') {
+        const pr = (e.pointerType === 'pen' && e.pressure > 0 && e.pressure !== 0.5) ? (0.75 + e.pressure * 0.45) : 1;
+        return Math.max(2.0, baseRaw * 0.52 * pr);
+      }
+
+      // ✨ Thư pháp hiện đại (CollaNote Modern Calligraphy):
+      // Nét đi xuống (downstroke) đậm sắc nét, nét đi lên/ngang (upstroke) mảnh thanh thoát — hoạt động đẹp trên MỌI hệ máy (chuột, cảm ứng, bút thường & Apple Pencil)!
+      if (pType === 'calligraphy') {
+        const calBase = baseRaw * 0.76;
+        if (!prevPt) return Math.max(1.8, calBase * 0.62);
+        const dx = (curPos ? curPos.x : 0) - prevPt.x;
+        const dy = (curPos ? curPos.y : 0) - prevPt.y;
+        const stepDist = Math.max(0.5, Math.hypot(dx, dy));
+        // downFactor: 1.0 khi đi thẳng xuống, 0.42 khi đi ngang, 0.15 khi đi thẳng lên
+        const dirSin = dy / stepDist;
+        const downFactor = dirSin >= 0
+          ? (0.45 + dirSin * 0.85)   // 0.45 (ngang) -> 1.30 (xuống đậm)
+          : (0.45 + dirSin * 0.23);  // 0.45 (ngang) -> 0.22 (lên mảnh)
+        const dt = Math.max(4, nowMs - (prevPt.t || nowMs));
+        const vel = Math.hypot((e.clientX - prevPt.cx), (e.clientY - prevPt.cy)) / dt;
+        const velBonus = Math.max(0.76, Math.min(1.12, 1.06 - vel * 0.18));
+        const hasRealPressure = (e.pointerType === 'pen' && typeof e.pressure === 'number' && e.pressure > 0 && e.pressure !== 0.5);
+        const presFactor = hasRealPressure ? (0.68 + e.pressure * 0.65) : 1.0;
+        const target = Math.max(1.5, Math.min(calBase * 1.55, calBase * downFactor * velBonus * presFactor));
+        return prevPt.w * 0.64 + target * 0.36;
+      }
+
+      const minF = pType === 'brush' ? 0.36 : 0.54;
+      const maxF = pType === 'brush' ? 1.52 : 1.24;
+      const velK = pType === 'brush' ? 0.42 : 0.26;
+      const baseW = pType === 'brush' ? baseRaw * 1.15 : baseRaw;
+
+      if (e.pointerType === 'pen' && typeof e.pressure === 'number' && e.pressure > 0 && e.pressure !== 0.5) {
+        const target = Math.max(baseW * minF, Math.min(baseW * maxF, baseW * (minF + e.pressure * (maxF - minF + 0.15))));
+        return prevPt ? (prevPt.w * 0.55 + target * 0.45) : target;
+      }
+      if (!prevPt) return baseW * (pType === 'brush' ? 1.05 : 0.96);
       const dt = Math.max(4, nowMs - (prevPt.t || nowMs));
       const dist = Math.hypot((e.clientX - prevPt.cx), (e.clientY - prevPt.cy));
       const vel = dist / dt;
-      const factor = Math.max(0.58, Math.min(1.18, 1.15 - vel * 0.28));
-      return prevPt.w * 0.65 + (baseW * factor) * 0.35;
+      const factor = Math.max(minF, Math.min(maxF, (pType === 'brush' ? 1.3 : 1.14) - vel * velK));
+      return prevPt.w * 0.72 + (baseW * factor) * 0.28;
+    };
+
+    // Làm mượt nét sau khi nhấc bút (Chaikin smoothing + vuốt đầu/đuôi nét kiểu CollaNote)
+    const polishCompletedStroke = (rawPts, pType) => {
+      if (!rawPts || rawPts.length < 3) return rawPts;
+      let pts = rawPts;
+      const passes = state.stabilizer >= 2 ? 2 : (state.stabilizer === 1 ? 1 : 0);
+      for (let p = 0; p < passes; p++) {
+        const next = [pts[0]];
+        for (let i = 1; i < pts.length - 1; i++) {
+          const prev = pts[i - 1];
+          const cur = pts[i];
+          const nxt = pts[i + 1];
+          next.push({
+            ...cur,
+            x: prev.x * 0.22 + cur.x * 0.56 + nxt.x * 0.22,
+            y: prev.y * 0.22 + cur.y * 0.56 + nxt.y * 0.22,
+            w: prev.w * 0.25 + cur.w * 0.5 + nxt.w * 0.25
+          });
+        }
+        next.push(pts[pts.length - 1]);
+        pts = next;
+      }
+      // Vuốt nhọn đầu & đuôi nét cho ScriptPad, Thư pháp hiện đại, Bút lông & Bút máy
+      if ((pType === 'scriptpad' || pType === 'calligraphy' || pType === 'brush' || pType === 'fountain') && pts.length >= 5) {
+        const tailLen = Math.min(5, Math.floor(pts.length / 3));
+        const minTail = pType === 'calligraphy' ? 0.30 : (pType === 'brush' ? 0.35 : (pType === 'scriptpad' ? 0.52 : 0.62));
+        for (let k = 0; k < tailLen; k++) {
+          const idx = pts.length - 1 - k;
+          const ratio = minTail + ((k / tailLen) * (1 - minTail));
+          pts[idx] = { ...pts[idx], w: Math.max(1.2, pts[idx].w * ratio) };
+        }
+        if (pType === 'calligraphy') {
+          pts[0] = { ...pts[0], w: Math.max(1.3, pts[0].w * 0.65) };
+        }
+      }
+      return pts;
     };
 
     canvas.addEventListener('pointerdown', (e) => {
@@ -610,7 +780,7 @@
       try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
       const pos = getPos(e);
       const now = performance.now();
-      const w = calcWidth(e, null, now);
+      const w = calcWidth(e, null, now, pos);
       box.pointerId = e.pointerId;
       box.activeStroke = [{ x: pos.x, y: pos.y, w, t: now, cx: e.clientX, cy: e.clientY }];
       redrawBoxCanvas(boxIdx);
@@ -619,23 +789,46 @@
     canvas.addEventListener('pointermove', (e) => {
       if (!box.activeStroke || box.pointerId !== e.pointerId) return;
       e.preventDefault();
-      const events = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : [e];
-      const list = events && events.length ? events : [e];
+      let list = [e];
+      try {
+        if (typeof e.getCoalescedEvents === 'function') {
+          const ce = e.getCoalescedEvents();
+          if (ce && ce.length) list = ce;
+        }
+      } catch (_) {}
+      const stab = Number(state.stabilizer);
+      const baseAlpha = stab === 2 ? 0.28 : (stab === 1 ? 0.45 : 1.0);
+      const minDist = stab === 2 ? 2.6 : (stab === 1 ? 2.0 : 1.2);
       for (let i = 0; i < list.length; i++) {
         const ev = list[i];
-        const pos = getPos(ev);
+        const rawPos = getPos(ev);
         const prev = box.activeStroke[box.activeStroke.length - 1];
-        if (Math.hypot(pos.x - prev.x, pos.y - prev.y) < 1.5) continue;
+        const rawDist = Math.hypot(rawPos.x - prev.x, rawPos.y - prev.y);
+        // One-Euro Adaptive: kéo chậm -> lọc mạnh triệt run; kéo nhanh/bẻ góc -> tăng alpha giữ nguyên góc vuông sắc bén!
+        const speedBoost = Math.min(0.42, rawDist * 0.028);
+        const alpha = stab === 0 ? 1.0 : Math.min(0.92, baseAlpha + speedBoost);
+        const sx = prev.x + (rawPos.x - prev.x) * alpha;
+        const sy = prev.y + (rawPos.y - prev.y) * alpha;
+        if (Math.hypot(sx - prev.x, sy - prev.y) < minDist) continue;
         const now = performance.now();
-        const w = calcWidth(ev, prev, now);
-        box.activeStroke.push({ x: pos.x, y: pos.y, w, t: now, cx: ev.clientX, cy: ev.clientY });
+        const w = calcWidth(ev, prev, now, { x: sx, y: sy });
+        box.activeStroke.push({ x: sx, y: sy, w, t: now, cx: ev.clientX, cy: ev.clientY });
       }
       redrawBoxCanvas(boxIdx);
     }, { passive: false });
 
     const finishStroke = (e) => {
       if (!box.activeStroke || (e && box.pointerId !== e.pointerId)) return;
-      box.strokes.push(box.activeStroke);
+      const dark = isDark();
+      const inkMap = {
+        auto: dark ? '#F8FAFC' : '#111111',
+        '#8B1E24': dark ? '#FCA5A5' : '#8B1E24',
+        '#111827': dark ? '#F3F4F6' : '#111827',
+        '#1D4ED8': dark ? '#60A5FA' : '#1D4ED8',
+        '#B91C1C': dark ? '#F87171' : '#B91C1C'
+      };
+      const polished = polishCompletedStroke(box.activeStroke, state.penType);
+      box.strokes.push({ pts: polished, penType: state.penType, color: inkMap[state.inkColor] || inkMap.auto });
       box.activeStroke = null;
       box.pointerId = null;
       redrawBoxCanvas(boxIdx);
@@ -758,7 +951,10 @@
         <div class="bento-card p-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2.5">
             <div class="flex flex-wrap items-center gap-2">
-              <span class="px-2.5 py-1 rounded-full ${isDark() ? 'bg-purple-500/25 text-purple-200 border-purple-400/40' : 'bg-purple-500/20 text-purple-900 border-purple-400/40'} border text-[11px] font-black">✍️ LUYỆN VIẾT RIÊNG (ADMIN)</span>
+              ${state.returnRoute ? `
+                <button type="button" onclick="KanjiWritingStudio.goBackToStudy()" class="pill-btn px-3 py-1.5 text-xs font-extrabold bg-white hover:bg-[#EEF1DC] border border-[#445E27]/25 text-[#1F261A]">← Quay lại bài học</button>
+              ` : ''}
+              <span class="px-2.5 py-1 rounded-full ${isDark() ? 'bg-purple-500/25 text-purple-200 border-purple-400/40' : 'bg-purple-500/20 text-purple-900 border-purple-400/40'} border text-[11px] font-black">✍️ LUYỆN VIẾT</span>
               <select onchange="KanjiWritingStudio.setSource(this.value)" class="px-3 py-1.5 rounded-full bg-white border border-[#445E27]/25 text-xs font-extrabold text-[#1F261A]">
                 ${getAvailableSources().map((s) => `<option value="${s.val}" ${state.source === s.val ? 'selected' : ''}>${s.label}</option>`).join('')}
               </select>
@@ -768,6 +964,9 @@
                 </select>
               ` : ''}
               <button type="button" onclick="KanjiWritingStudio.toggleFilterTodo()" class="pill-btn px-2.5 py-1 text-[11px] font-extrabold ${state.filterMode === 'todo' ? 'bg-amber-500 text-[#1A2416]' : 'bg-white border border-[#445E27]/25 text-[#1F261A]'}">${state.filterMode === 'todo' ? 'Đang lọc: Chưa viết' : 'Lọc: Tất cả'}</button>
+              ${state.source === 'queue' && scopeTotal > 0 ? `
+                <button type="button" onclick="KanjiWritingStudio.clearDoneFromQueue()" class="pill-btn px-2.5 py-1 text-[11px] font-extrabold bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-200">🧹 Dọn chữ đã viết</button>
+              ` : ''}
             </div>
 
             <div class="flex flex-wrap items-center gap-1.5">
@@ -777,6 +976,46 @@
               <button type="button" onclick="KanjiWritingStudio.toggleCompare()" class="pill-btn px-3 py-1.5 text-xs font-extrabold ${state.compareOn ? 'bg-amber-500 text-[#1A2416]' : 'bg-white border border-[#445E27]/25 text-[#1F261A]'}">⚖️ So sánh</button>
               <button type="button" onclick="KanjiWritingStudio.togglePenOnly()" class="pill-btn px-3 py-1.5 text-xs font-extrabold ${state.penOnly ? 'bg-indigo-600 text-white' : 'bg-white border border-[#445E27]/25 text-[#1F261A]'}">✋ ${state.penOnly ? 'Chỉ Apple Pencil' : 'Mọi bút & cảm ứng'}</button>
               <button type="button" onclick="KanjiWritingStudio.toggleAutoSpeak()" class="pill-btn px-2.5 py-1.5 text-xs font-extrabold ${state.autoSpeak ? 'bg-emerald-600 text-white' : 'bg-white border border-[#445E27]/25 text-[#1F261A]'}">🔊 ${state.autoSpeak ? 'Tự đọc' : 'Tắt'}</button>
+              <button type="button" onclick="KanjiWritingStudio.openPdfSheetBuilder()" class="pill-btn px-3 py-1.5 text-xs font-extrabold bg-sky-600 hover:bg-sky-700 text-white shadow-sm" title="Chọn chữ / từ vựng và xuất phiếu PDF luyện viết in giấy A4">🖨️ Tạo phiếu PDF</button>
+            </div>
+          </div>
+
+          <!-- CollaNote-Style Pen Toolbar (Loại bút • Cỡ nét • Chống run • Màu mực) -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#445E27]/12">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-black opacity-75">Bút:</span>
+              ${[
+                ['scriptpad', '🖊️ ScriptPad (Mượt)'],
+                ['calligraphy', '✨ Thư pháp hiện đại'],
+                ['fountain', '✒️ Bút máy'],
+                ['brush', '🖌️ Bút lông'],
+                ['pencil', '✏️ Bút chì']
+              ].map(([k, lbl]) => `
+                <button type="button" onclick="KanjiWritingStudio.setPenType('${k}')" class="pill-btn px-2.5 py-1 text-[11px] font-extrabold ${state.penType === k ? 'forest-pill-btn' : 'bg-white border border-[#445E27]/20 text-[#1F261A]'}">${lbl}</button>
+              `).join('')}
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <select onchange="KanjiWritingStudio.setPenSize(this.value)" class="px-2.5 py-1 rounded-full bg-white border border-[#445E27]/25 text-[11px] font-extrabold text-[#1F261A]" title="Cỡ nét bút">
+                <option value="0.72" ${state.penSize <= 0.8 ? 'selected' : ''}>Cỡ: Mảnh</option>
+                <option value="1" ${state.penSize > 0.8 && state.penSize < 1.2 ? 'selected' : ''}>Cỡ: Vừa</option>
+                <option value="1.35" ${state.penSize >= 1.2 ? 'selected' : ''}>Cỡ: Đậm</option>
+              </select>
+              <select onchange="KanjiWritingStudio.setStabilizer(this.value)" class="px-2.5 py-1 rounded-full bg-white border border-[#445E27]/25 text-[11px] font-extrabold text-[#1F261A]" title="Chống run nét kiểu CollaNote">
+                <option value="0" ${state.stabilizer === 0 ? 'selected' : ''}>Chống run: Tắt</option>
+                <option value="1" ${state.stabilizer === 1 ? 'selected' : ''}>Chống run: Vừa ✓</option>
+                <option value="2" ${state.stabilizer === 2 ? 'selected' : ''}>Chống run: Mượt cao</option>
+              </select>
+              <div class="inline-flex items-center gap-1 pl-1">
+                ${[
+                  ['auto', '#2B4218', 'Mực chuẩn'],
+                  ['#8B1E24', '#8B1E24', 'Đỏ rượu CollaNote'],
+                  ['#111827', '#111827', 'Mực đen'],
+                  ['#1D4ED8', '#1D4ED8', 'Mực xanh'],
+                  ['#B91C1C', '#B91C1C', 'Đỏ son']
+                ].map(([val, hex, tip]) => `
+                  <button type="button" onclick="KanjiWritingStudio.setInkColor('${val}')" title="${tip}" class="w-5 h-5 rounded-full border-2 transition ${state.inkColor === val ? 'scale-110 ring-2 ring-amber-400 border-white' : 'border-black/20 opacity-75 hover:opacity-100'}" style="background:${hex};"></button>
+                `).join('')}
+              </div>
             </div>
           </div>
 
@@ -913,6 +1152,24 @@
   }
 
   window.KanjiWritingStudio = {
+    openPdfSheetBuilder(defaultSource) {
+      const src = defaultSource || (state.source === 'vocab31' ? 'vocab31' : 'kanji31');
+      if (window.LamDangWritingSheet && typeof window.LamDangWritingSheet.open === 'function') {
+        return window.LamDangWritingSheet.open(src);
+      }
+      const old = document.getElementById('ld-writing-sheet-script');
+      if (old) old.remove();
+      const sc = document.createElement('script');
+      sc.id = 'ld-writing-sheet-script';
+      sc.src = './data/writing_sheet_builder.js?v=1';
+      sc.onload = () => {
+        if (window.LamDangWritingSheet) window.LamDangWritingSheet.open(src);
+      };
+      sc.onerror = () => {
+        if (typeof showToast === 'function') showToast('Không thể tải Trình tạo phiếu PDF.', 'error');
+      };
+      document.body.appendChild(sc);
+    },
     getStatsSummary() {
       const wp = getWritingProgress();
       const doneCount = Object.keys(wp.completed || {}).length;
@@ -927,14 +1184,69 @@
         if (typeof navigateTo === 'function') navigateTo('home', false);
         return;
       }
+      const launch = window._pendingWritingLaunch || null;
+      window._pendingWritingLaunch = null;
+
       const wp = getWritingProgress();
-      const avail = getAvailableSources();
-      const defaultSrc = avail[0] ? avail[0].val : 'kanji31';
-      state.source = avail.some((s) => s.val === wp.lastSource) ? wp.lastSource : defaultSrc;
-      state.lesson = wp.lastLesson || ((state.source === 'kanji31' || state.source === 'vocab31') ? '1' : 'ALL');
-      state.customItem = null;
+      if (wp.penCfg) {
+        if (wp.penCfg.penType) state.penType = wp.penCfg.penType;
+        if (wp.penCfg.penSize) state.penSize = Number(wp.penCfg.penSize) || 1.0;
+        if (typeof wp.penCfg.stabilizer === 'number') state.stabilizer = wp.penCfg.stabilizer;
+        if (wp.penCfg.inkColor) state.inkColor = wp.penCfg.inkColor;
+      }
+      state.returnRoute = (launch && launch.returnRoute) ? launch.returnRoute : '';
+
+      if (launch && Array.isArray(launch.customItems) && launch.customItems.length) {
+        state.customDeckItems = launch.customItems;
+        state.customDeckTitle = launch.title || 'Bộ đang chọn';
+        state.source = 'custom_deck';
+        state.lesson = 'ALL';
+        state.customItem = null;
+      } else if (launch && launch.item) {
+        const avail0 = getAvailableSources();
+        const def0 = avail0.find((s) => s.val === 'kanji31') ? 'kanji31' : (avail0[0]?.val || 'kanji31');
+        state.source = avail0.some((s) => s.val === wp.lastSource) ? wp.lastSource : def0;
+        state.lesson = wp.lastLesson || ((state.source === 'kanji31' || state.source === 'vocab31') ? '1' : 'ALL');
+        state.customItem = {
+          id: launch.item.id || ('custom_' + launch.item.jp),
+          jp: launch.item.jp || '',
+          reading: launch.item.reading || '',
+          kanaOnly: (launch.item.reading || '').split(/[・、,\/\s]+/)[0] || '',
+          hv: launch.item.hv || '',
+          meaning: launch.item.meaning || '',
+          example: launch.item.example || '',
+          extra: '',
+          tag: launch.item.source || 'Luyện viết trực tiếp'
+        };
+      } else if (launch && launch.source) {
+        state.source = launch.source;
+        state.lesson = launch.lesson ? String(launch.lesson) : ((launch.source === 'kanji31' || launch.source === 'vocab31') ? '1' : 'ALL');
+        state.customItem = null;
+        if (launch.source === 'junbi_vocab' && !(window.sec2ClassCache && window.sec2ClassCache.junbi_vocab) && typeof ensureSec2ClassData === 'function') {
+          ensureSec2ClassData('junbi_vocab').then(() => { loadItemsForCurrentSelection(true); renderStudio(); }).catch(() => {});
+        }
+      } else {
+        const avail = getAvailableSources();
+        const defaultSrc = avail.find((s) => s.val === 'kanji31') ? 'kanji31' : (avail[0] ? avail[0].val : 'kanji31');
+        state.source = avail.some((s) => s.val === wp.lastSource) ? wp.lastSource : defaultSrc;
+        state.lesson = wp.lastLesson || ((state.source === 'kanji31' || state.source === 'vocab31') ? '1' : 'ALL');
+        state.customItem = null;
+      }
       loadItemsForCurrentSelection(true);
       renderStudio();
+    },
+    goBackToStudy() {
+      const target = state.returnRoute || 'home';
+      state.returnRoute = '';
+      if (typeof navigateTo === 'function') navigateTo(target, false);
+    },
+    clearDoneFromQueue() {
+      if (typeof window.clearDoneWritingQueue === 'function') {
+        const removed = window.clearDoneWritingQueue();
+        loadItemsForCurrentSelection(true);
+        renderStudio();
+        if (typeof showToast === 'function') showToast(removed > 0 ? `🧹 Đã dọn ${removed} chữ đã viết xong khỏi danh sách chờ.` : 'Chưa có chữ nào viết xong trong danh sách chờ.', 'info');
+      }
     },
     unmount() {
       state.boxes.forEach((b) => { if (b.replayTimer) clearInterval(b.replayTimer); });
@@ -1033,6 +1345,34 @@
     },
     setScriptMode(mode) {
       state.scriptMode = mode === 'kana' ? 'kana' : 'kanji';
+      renderStudio();
+    },
+    setPenType(t) {
+      state.penType = t || 'fountain';
+      const wp = getWritingProgress();
+      wp.penCfg = { penType: state.penType, penSize: state.penSize, stabilizer: state.stabilizer, inkColor: state.inkColor };
+      saveWritingProgress(wp);
+      renderStudio();
+    },
+    setPenSize(v) {
+      state.penSize = Number(v) || 1.0;
+      const wp = getWritingProgress();
+      wp.penCfg = { penType: state.penType, penSize: state.penSize, stabilizer: state.stabilizer, inkColor: state.inkColor };
+      saveWritingProgress(wp);
+      renderStudio();
+    },
+    setStabilizer(v) {
+      state.stabilizer = Math.max(0, Math.min(2, Number(v) || 0));
+      const wp = getWritingProgress();
+      wp.penCfg = { penType: state.penType, penSize: state.penSize, stabilizer: state.stabilizer, inkColor: state.inkColor };
+      saveWritingProgress(wp);
+      renderStudio();
+    },
+    setInkColor(c) {
+      state.inkColor = c || 'auto';
+      const wp = getWritingProgress();
+      wp.penCfg = { penType: state.penType, penSize: state.penSize, stabilizer: state.stabilizer, inkColor: state.inkColor };
+      saveWritingProgress(wp);
       renderStudio();
     },
     cycleGuide() {
